@@ -1,0 +1,224 @@
+{
+  "corpus_version": "2026.12.16-1",
+  "generated_at": "2026-12-17T12:50:56+00:00",
+  "total_chunks": 2338,
+  "evidence_chunks": 2274,
+  "aux_chunks": 30,
+  "clause_index_chunks": 34,
+  "metadata_fields": [
+    "tier",
+    "standard_no",
+    "title",
+    "status",
+    "clause",
+    "section_path",
+    "page_start",
+    "page_end",
+    "table_no",
+    "source_url",
+    "corpus_version"
+  ],
+  "required_fields": [
+    "tier",
+    "standard_no",
+    "page_start",
+    "page_end",
+    "source_url",
+    "corpus_version"
+  ],
+  "metadata_missing_rates": {
+    "tier": 0.0,
+    "standard_no": 0.0,
+    "title": 0.0,
+    "status": 0.0,
+    "clause": 0.674508,
+    "section_path": 0.0,
+    "page_start": 0.0,
+    "page_end": 0.0,
+    "table_no": 0.961506,
+    "source_url": 0.0,
+    "corpus_version": 0.0
+  },
+  "required_fields_missing_rates": {
+    "tier": 0.0,
+    "standard_no": 0.0,
+    "page_start": 0.0,
+    "page_end": 0.0,
+    "source_url": 0.0,
+    "corpus_version": 0.0
+  },
+  "clause_empty_rate": 0.674508,
+  "table_no_empty_rate": 0.961506,
+  "collections": {
+    "standards_full": {
+      "tier": "A",
+      "chunks": 809,
+      "evidence_chunks": 775,
+      "clause_index_chunks": 34,
+      "avg_chars": 178.5,
+      "metadata_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "title": 0.0,
+        "status": 0.0,
+        "clause": 0.286774,
+        "section_path": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "table_no": 0.909765,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "required_fields_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "clause_empty_rate": 0.286774,
+      "table_no_empty_rate": 0.909765
+    },
+    "amendments": {
+      "tier": "B",
+      "chunks": 182,
+      "evidence_chunks": 182,
+      "clause_index_chunks": 0,
+      "avg_chars": 209.9,
+      "metadata_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "title": 0.0,
+        "status": 0.0,
+        "clause": 0.087912,
+        "section_path": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "table_no": 0.906593,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "required_fields_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "clause_empty_rate": 0.087912,
+      "table_no_empty_rate": 0.906593
+    },
+    "catalog": {
+      "tier": "C",
+      "chunks": 1317,
+      "evidence_chunks": 1317,
+      "clause_index_chunks": 0,
+      "avg_chars": 36.6,
+      "metadata_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "title": 0.0,
+        "status": 0.0,
+        "clause": 1.0,
+        "section_path": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "table_no": 1.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "required_fields_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "clause_empty_rate": 1.0,
+      "table_no_empty_rate": 1.0
+    },
+    "aux": {
+      "tier": "D",
+      "chunks": 30,
+      "evidence_chunks": 0,
+      "clause_index_chunks": 0,
+      "avg_chars": 295.4,
+      "metadata_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "title": 0.0,
+        "status": 0.0,
+        "clause": 0.4,
+        "section_path": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "table_no": 1.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "required_fields_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "clause_empty_rate": 0.4,
+      "table_no_empty_rate": 1.0
+    },
+    "rail_crag": {
+      "tier": "legacy",
+      "chunks": 0,
+      "evidence_chunks": 0,
+      "clause_index_chunks": 0,
+      "avg_chars": 0.0,
+      "metadata_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "title": 0.0,
+        "status": 0.0,
+        "clause": 0.0,
+        "section_path": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "table_no": 0.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "required_fields_missing_rates": {
+        "tier": 0.0,
+        "standard_no": 0.0,
+        "page_start": 0.0,
+        "page_end": 0.0,
+        "source_url": 0.0,
+        "corpus_version": 0.0
+      },
+      "clause_empty_rate": 0.0,
+      "table_no_empty_rate": 0.0
+    }
+  },
+  "parse_failures": [],
+  "determinism": {
+    "hnsw_space": "l2",
+    "search_ef": 2000,
+    "construction_ef": 200,
+    "M": 16,
+    "num_threads": 1,
+    "random_seed": {
+      "python_hash_seed": 0,
+      "hnsw": "chromadb 1.4.1/HNSW does not expose a seed parameter; determinism comes from single-threaded construction, fixed ef/search_ef, content-addressed chunk ids and sorted insertion"
+    },
+    "rerun_rule": "同配置（同一索引、同一评测集）连跑两次，HitRate@5 与 MRR 必须完全一致",
+    "verified_by": "scripts/ci_gate.py"
+  },
+  "notes": [
+    "A/B/C 的 page_start/page_end 来自 <!-- page:N --> 锚点；D 级无页码锚点，按单页文本记 1，不作为证据。",
+    "clause_index 为附录“条款编号索引”块，默认检索与证据计数均排除，仅通过 clause_index_chunks() 用于条款号→页码路由。",
+    "Chroma metadata 不接受 null；无法解析的 clause/table_no 以空字符串存储，并在本报告中计入空值率。",
+    "同一 corpus_version 重复入库按内容 SHA1 幂等；版本变化时先写入新版本，再删除旧 corpus_version。"
+  ]
+}

@@ -1,0 +1,785 @@
+{
+  "standard_no": "GB/T 16904.1-2006",
+  "source_file": "markdown/GB-T16904.1-2006.md",
+  "body_start_offset": 1286,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1286,
+        1351
+      ],
+      "own_text_span": [
+        1286,
+        1351
+      ],
+      "first_sentence": "范围本部分规定了标准轨距铁路机车车辆限界检查的环境条件、限界检查的操作和记录。",
+      "line_start": 72,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1351,
+        1524
+      ],
+      "own_text_span": [
+        1351,
+        1524
+      ],
+      "first_sentence": "规范性引用文件下列文件中的条款通过GB/T16904的本部分的引用而成为本部分的条款。",
+      "line_start": 76,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "机车车辆限界检查条件",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1524,
+        2413
+      ],
+      "own_text_span": [
+        1524,
+        1536
+      ],
+      "first_sentence": "机车车辆限界检查条件",
+      "line_start": 84,
+      "fixed_title": "机车车辆限界检查条件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "环境条件",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1536,
+        1546
+      ],
+      "own_text_span": [
+        1536,
+        1546
+      ],
+      "first_sentence": "环境条件",
+      "line_start": 86,
+      "parent_title": "机车车辆限界检查条件",
+      "parent_first_sentence": "机车车辆限界检查条件"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "对被检机车车辆的要求",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "3",
+      "children": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+        "3.2.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1546,
+        2413
+      ],
+      "own_text_span": [
+        1546,
+        1561
+      ],
+      "first_sentence": "对被检机车车辆的要求",
+      "line_start": 88,
+      "parent_title": "机车车辆限界检查条件",
+      "parent_first_sentence": "机车车辆限界检查条件"
+    },
+    {
+      "clause_no": "3.2.1",
+      "node_type": "clause",
+      "title": "被检机车车辆（以下简称被检车）的设计制造应符合GB146.1的各项有关要求",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1561,
+        1607
+      ],
+      "own_text_span": [
+        1561,
+        1607
+      ],
+      "first_sentence": "被检机车车辆（以下简称被检车）的设计制造应符合GB146.1的各项有关要求。",
+      "line_start": 89,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    {
+      "clause_no": "3.2.2",
+      "node_type": "clause",
+      "title": "对被检车需要调整的机构（如机车的排障器、撒砂管、受电弓等)进行调整",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1607,
+        1649
+      ],
+      "own_text_span": [
+        1607,
+        1649
+      ],
+      "first_sentence": "对被检车需要调整的机构（如机车的排障器、撒砂管、受电弓等)进行调整。",
+      "line_start": 90,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    {
+      "clause_no": "3.2.3",
+      "node_type": "clause",
+      "title": "被检车应在以下状态下分别进行检查",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1649,
+        2292
+      ],
+      "own_text_span": [
+        1649,
+        2292
+      ],
+      "first_sentence": "被检车应在以下状态下分别进行检查：",
+      "line_start": 91,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    {
+      "clause_no": "3.2.5",
+      "node_type": "clause",
+      "title": "做例行试验的被检车，,其上部限界检查应在空车状态下进行，,其下部限界检查和侧向间隙检查可做简化检查，即在空车状态下进行下部限界检查，但应计人重车状态下车辆的弹簧",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2292,
+        2413
+      ],
+      "own_text_span": [
+        2292,
+        2413
+      ],
+      "first_sentence": "做例行试验的被检车，,其上部限界检查应在空车状态下进行，,其下部限界检查和侧向间隙检查可做简化检查，即在空车状态下进行下部限界检查，但应计人重车状态下车辆的弹簧压缩量、车体因载重引起的变形量以及零部件垂直方向的磨耗限值。",
+      "line_start": 131,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "限界检查的操作",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2413,
+        2581
+      ],
+      "own_text_span": [
+        2413,
+        2423
+      ],
+      "first_sentence": "限界检查的操作",
+      "line_start": 135,
+      "fixed_title": "限界检查的操作",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "符合3.2规定的被检车，以小于 5 km/h 速度通过标准轨距铁路机车车辆限界规（以下简称",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2423,
+        2484
+      ],
+      "own_text_span": [
+        2423,
+        2484
+      ],
+      "first_sentence": "符合3.2规定的被检车，以小于 5 km/h 速度通过标准轨距铁路机车车辆限界规（以下简称：",
+      "line_start": 137,
+      "parent_title": "限界检查的操作",
+      "parent_first_sentence": "限界检查的操作"
+    },
+    {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "被检车以下列方式通过",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2484,
+        2554
+      ],
+      "own_text_span": [
+        2484,
+        2554
+      ],
+      "first_sentence": "被检车以下列方式通过：",
+      "line_start": 139,
+      "parent_title": "限界检查的操作",
+      "parent_first_sentence": "限界检查的操作"
+    },
+    {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "限界检查结果，可直接观察或通过显示屏观察",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2554,
+        2581
+      ],
+      "own_text_span": [
+        2554,
+        2581
+      ],
+      "first_sentence": "限界检查结果，可直接观察或通过显示屏观察。",
+      "line_start": 144,
+      "parent_title": "限界检查的操作",
+      "parent_first_sentence": "限界检查的操作"
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "限界检查记录",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2581,
+        2697
+      ],
+      "own_text_span": [
+        2581,
+        2589
+      ],
+      "first_sentence": "限界检查记录",
+      "line_start": 146,
+      "fixed_title": "限界检查记录",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "限界检查记录应包括",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2589,
+        2665
+      ],
+      "own_text_span": [
+        2589,
+        2665
+      ],
+      "first_sentence": "限界检查记录应包括：",
+      "line_start": 148,
+      "parent_title": "限界检查记录",
+      "parent_first_sentence": "限界检查记录"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "检查结果由检查单位存档备案并记录在机车车辆的履历簿上",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2665,
+        2697
+      ],
+      "own_text_span": [
+        2665,
+        2697
+      ],
+      "first_sentence": "检查结果由检查单位存档备案并记录在机车车辆的履历簿上",
+      "line_start": 154,
+      "parent_title": "限界检查记录",
+      "parent_first_sentence": "限界检查记录"
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1286,
+        1351
+      ],
+      "own_text_span": [
+        1286,
+        1351
+      ],
+      "first_sentence": "范围本部分规定了标准轨距铁路机车车辆限界检查的环境条件、限界检查的操作和记录。",
+      "line_start": 72,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1351,
+        1524
+      ],
+      "own_text_span": [
+        1351,
+        1524
+      ],
+      "first_sentence": "规范性引用文件下列文件中的条款通过GB/T16904的本部分的引用而成为本部分的条款。",
+      "line_start": 76,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "机车车辆限界检查条件",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1524,
+        2413
+      ],
+      "own_text_span": [
+        1524,
+        1536
+      ],
+      "first_sentence": "机车车辆限界检查条件",
+      "line_start": 84,
+      "fixed_title": "机车车辆限界检查条件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "环境条件",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1536,
+        1546
+      ],
+      "own_text_span": [
+        1536,
+        1546
+      ],
+      "first_sentence": "环境条件",
+      "line_start": 86,
+      "parent_title": "机车车辆限界检查条件",
+      "parent_first_sentence": "机车车辆限界检查条件"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "对被检机车车辆的要求",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "3",
+      "children": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+        "3.2.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1546,
+        2413
+      ],
+      "own_text_span": [
+        1546,
+        1561
+      ],
+      "first_sentence": "对被检机车车辆的要求",
+      "line_start": 88,
+      "parent_title": "机车车辆限界检查条件",
+      "parent_first_sentence": "机车车辆限界检查条件"
+    },
+    "3.2.1": {
+      "clause_no": "3.2.1",
+      "node_type": "clause",
+      "title": "被检机车车辆（以下简称被检车）的设计制造应符合GB146.1的各项有关要求",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1561,
+        1607
+      ],
+      "own_text_span": [
+        1561,
+        1607
+      ],
+      "first_sentence": "被检机车车辆（以下简称被检车）的设计制造应符合GB146.1的各项有关要求。",
+      "line_start": 89,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    "3.2.2": {
+      "clause_no": "3.2.2",
+      "node_type": "clause",
+      "title": "对被检车需要调整的机构（如机车的排障器、撒砂管、受电弓等)进行调整",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1607,
+        1649
+      ],
+      "own_text_span": [
+        1607,
+        1649
+      ],
+      "first_sentence": "对被检车需要调整的机构（如机车的排障器、撒砂管、受电弓等)进行调整。",
+      "line_start": 90,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    "3.2.3": {
+      "clause_no": "3.2.3",
+      "node_type": "clause",
+      "title": "被检车应在以下状态下分别进行检查",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1649,
+        2292
+      ],
+      "own_text_span": [
+        1649,
+        2292
+      ],
+      "first_sentence": "被检车应在以下状态下分别进行检查：",
+      "line_start": 91,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    "3.2.5": {
+      "clause_no": "3.2.5",
+      "node_type": "clause",
+      "title": "做例行试验的被检车，,其上部限界检查应在空车状态下进行，,其下部限界检查和侧向间隙检查可做简化检查，即在空车状态下进行下部限界检查，但应计人重车状态下车辆的弹簧",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2292,
+        2413
+      ],
+      "own_text_span": [
+        2292,
+        2413
+      ],
+      "first_sentence": "做例行试验的被检车，,其上部限界检查应在空车状态下进行，,其下部限界检查和侧向间隙检查可做简化检查，即在空车状态下进行下部限界检查，但应计人重车状态下车辆的弹簧压缩量、车体因载重引起的变形量以及零部件垂直方向的磨耗限值。",
+      "line_start": 131,
+      "parent_title": "对被检机车车辆的要求",
+      "parent_first_sentence": "对被检机车车辆的要求"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "限界检查的操作",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2413,
+        2581
+      ],
+      "own_text_span": [
+        2413,
+        2423
+      ],
+      "first_sentence": "限界检查的操作",
+      "line_start": 135,
+      "fixed_title": "限界检查的操作",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "4.1": {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "符合3.2规定的被检车，以小于 5 km/h 速度通过标准轨距铁路机车车辆限界规（以下简称",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2423,
+        2484
+      ],
+      "own_text_span": [
+        2423,
+        2484
+      ],
+      "first_sentence": "符合3.2规定的被检车，以小于 5 km/h 速度通过标准轨距铁路机车车辆限界规（以下简称：",
+      "line_start": 137,
+      "parent_title": "限界检查的操作",
+      "parent_first_sentence": "限界检查的操作"
+    },
+    "4.2": {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "被检车以下列方式通过",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2484,
+        2554
+      ],
+      "own_text_span": [
+        2484,
+        2554
+      ],
+      "first_sentence": "被检车以下列方式通过：",
+      "line_start": 139,
+      "parent_title": "限界检查的操作",
+      "parent_first_sentence": "限界检查的操作"
+    },
+    "4.3": {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "限界检查结果，可直接观察或通过显示屏观察",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2554,
+        2581
+      ],
+      "own_text_span": [
+        2554,
+        2581
+      ],
+      "first_sentence": "限界检查结果，可直接观察或通过显示屏观察。",
+      "line_start": 144,
+      "parent_title": "限界检查的操作",
+      "parent_first_sentence": "限界检查的操作"
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "限界检查记录",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2581,
+        2697
+      ],
+      "own_text_span": [
+        2581,
+        2589
+      ],
+      "first_sentence": "限界检查记录",
+      "line_start": 146,
+      "fixed_title": "限界检查记录",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "限界检查记录应包括",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2589,
+        2665
+      ],
+      "own_text_span": [
+        2589,
+        2665
+      ],
+      "first_sentence": "限界检查记录应包括：",
+      "line_start": 148,
+      "parent_title": "限界检查记录",
+      "parent_first_sentence": "限界检查记录"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "检查结果由检查单位存档备案并记录在机车车辆的履历簿上",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2665,
+        2697
+      ],
+      "own_text_span": [
+        2665,
+        2697
+      ],
+      "first_sentence": "检查结果由检查单位存档备案并记录在机车车辆的履历簿上",
+      "line_start": 154,
+      "parent_title": "限界检查记录",
+      "parent_first_sentence": "限界检查记录"
+    }
+  }
+}

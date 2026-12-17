@@ -1,0 +1,4743 @@
+{
+  "standard_no": "GB/T 37439-2019",
+  "source_file": "markdown/GB-T37439-2019.md",
+  "body_start_offset": 670,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 2,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        670,
+        1290
+      ],
+      "own_text_span": [
+        670,
+        1290
+      ],
+      "first_sentence": "范围规范性引用文件| 3 | 技术要求 |  |  ||---|---|---|---||  | 检验方法 |  | 10 || 5 | 检验规则· |  | 10 ||  | 标志与制造技术证明书 |  | 19 || 7 | 储存及运输",
+      "line_start": 44,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1290,
+        2412
+      ],
+      "own_text_span": [
+        1290,
+        2412
+      ],
+      "first_sentence": "规范性引用文件下列文件对于本文件的应用是必不可少的。",
+      "line_start": 86,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 5,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2412,
+        11965
+      ],
+      "own_text_span": [
+        2412,
+        2419
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 126,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "产品类型及基本要求",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [
+        "3.1.1",
+        "3.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2419,
+        2487
+      ],
+      "own_text_span": [
+        2419,
+        2433
+      ],
+      "first_sentence": "产品类型及基本要求",
+      "line_start": 128,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "3.1.1",
+      "node_type": "clause",
+      "title": "预制梁包括预应力混凝土箱梁、多片式T梁及其他截面形式梁",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2433,
+        2467
+      ],
+      "own_text_span": [
+        2433,
+        2467
+      ],
+      "first_sentence": "预制梁包括预应力混凝土箱梁、多片式T梁及其他截面形式梁",
+      "line_start": 129,
+      "parent_title": "产品类型及基本要求",
+      "parent_first_sentence": "产品类型及基本要求"
+    },
+    {
+      "clause_no": "3.1.2",
+      "node_type": "clause",
+      "title": "预制梁应按批准的图纸制造",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2467,
+        2487
+      ],
+      "own_text_span": [
+        2467,
+        2487
+      ],
+      "first_sentence": "预制梁应按批准的图纸制造。",
+      "line_start": 130,
+      "parent_title": "产品类型及基本要求",
+      "parent_first_sentence": "产品类型及基本要求"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "原材料要求",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "3",
+      "children": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+        "3.2.4",
+        "3.2.5",
+        "3.2.6",
+        "3.2.7",
+        "3.2.8",
+        "3.2.9",
+        "3.2.10",
+        "3.2.11",
+        "3.2.12",
+        "3.2.13",
+        "3.2.14",
+        "3.2.15",
+        "3.2.16",
+        "3.2.17",
+        "3.2.18",
+        "3.2.19",
+        "3.2.20"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2487,
+        4122
+      ],
+      "own_text_span": [
+        2487,
+        2498
+      ],
+      "first_sentence": "原材料要求",
+      "line_start": 131,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "3.2.1",
+      "node_type": "clause",
+      "title": "原材料应有供应商提供的出厂检验合格证书",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2498,
+        2525
+      ],
+      "own_text_span": [
+        2498,
+        2525
+      ],
+      "first_sentence": "原材料应有供应商提供的出厂检验合格证书。",
+      "line_start": 133,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.2",
+      "node_type": "clause",
+      "title": "水泥应采用品质稳定、强度等级不低于42.5级的硅酸盐或普通硅酸盐水泥",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2525,
+        2676
+      ],
+      "own_text_span": [
+        2525,
+        2676
+      ],
+      "first_sentence": "水泥应采用品质稳定、强度等级不低于42.5级的硅酸盐或普通硅酸盐水泥。",
+      "line_start": 134,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.3",
+      "node_type": "clause",
+      "title": "细骨料应采用硬质洁净的天然河砂,细度模数应为2.6～3.2,含泥量不应大于 2.0%,泥块含量不应大于 0.5%,其余技术要求应符合 TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2676,
+        2765
+      ],
+      "own_text_span": [
+        2676,
+        2765
+      ],
+      "first_sentence": "细骨料应采用硬质洁净的天然河砂,细度模数应为2.6～3.2,含泥量不应大于 2.0%,泥块含量不应大于 0.5%,其余技术要求应符合 TB/T 3275 的规定。",
+      "line_start": 137,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.4",
+      "node_type": "clause",
+      "title": "粗骨料应为坚硬耐久的岩碎石，压碎指标不应大于10%，母岩抗压强度与梁体混凝土设计强度之比应大于2,含泥量不应大于0.5%,泥块含量不应大于0.2%,针片状颗粒含",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2765,
+        2887
+      ],
+      "own_text_span": [
+        2765,
+        2887
+      ],
+      "first_sentence": "粗骨料应为坚硬耐久的岩碎石，压碎指标不应大于10%，母岩抗压强度与梁体混凝土设计强度之比应大于2,含泥量不应大于0.5%,泥块含量不应大于0.2%,针片状颗粒含量不应大于 5%,其余技术要求应符合 TB/T 3275 的规定。",
+      "line_start": 139,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.5",
+      "node_type": "clause",
+      "title": "选用的骨料在试生产前应进行碱活性试验，应优先采用非活性骨料",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2887,
+        3055
+      ],
+      "own_text_span": [
+        2887,
+        3055
+      ],
+      "first_sentence": "选用的骨料在试生产前应进行碱活性试验，应优先采用非活性骨料。",
+      "line_start": 142,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.6",
+      "node_type": "clause",
+      "title": "减水剂及引气剂的技术要求应符合TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3055,
+        3091
+      ],
+      "own_text_span": [
+        3055,
+        3091
+      ],
+      "first_sentence": "减水剂及引气剂的技术要求应符合TB/T 3275 的规定。",
+      "line_start": 146,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.7",
+      "node_type": "clause",
+      "title": "400 m²/kg～500 m²/kg 外,其余性能指标应符合 TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3091,
+        3144
+      ],
+      "own_text_span": [
+        3091,
+        3144
+      ],
+      "first_sentence": "400 m²/kg～500 m²/kg 外,其余性能指标应符合 TB/T 3275 的规定。",
+      "line_start": 147,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.8",
+      "node_type": "clause",
+      "title": "混凝土拌和及养护用水应符合 TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3144,
+        3179
+      ],
+      "own_text_span": [
+        3144,
+        3179
+      ],
+      "first_sentence": "混凝土拌和及养护用水应符合 TB/T 3275 的规定。",
+      "line_start": 149,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.9",
+      "node_type": "clause",
+      "title": "混凝土（含封锚混凝土及防水层保护层混凝土）中各种原材料引入的氯离子含量不应超过胶凝材料总量的0.06%,SO3含量不应超过胶凝材料总量的4.0%",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3179,
+        3260
+      ],
+      "own_text_span": [
+        3179,
+        3260
+      ],
+      "first_sentence": "混凝土（含封锚混凝土及防水层保护层混凝土）中各种原材料引入的氯离子含量不应超过胶凝材料总量的0.06%,SO3含量不应超过胶凝材料总量的4.0%。",
+      "line_start": 150,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.10",
+      "node_type": "clause",
+      "title": "压浆材料不应使用碱含量超过0.75%的膨胀剂或以铝粉为膨胀源的膨胀剂，不应掺人含氯盐类、亚硝酸盐类或其他对预应力筋有腐蚀作用的外加剂",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3260,
+        3335
+      ],
+      "own_text_span": [
+        3260,
+        3335
+      ],
+      "first_sentence": "压浆材料不应使用碱含量超过0.75%的膨胀剂或以铝粉为膨胀源的膨胀剂，不应掺人含氯盐类、亚硝酸盐类或其他对预应力筋有腐蚀作用的外加剂",
+      "line_start": 152,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.11",
+      "node_type": "clause",
+      "title": "预应力钢绞线的各项性能除应符合GB/T5224的规定外，钢绞线弹性模量的差值尚应满足同批不大于 5GPa、各批不大于 10GPa 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3335,
+        3413
+      ],
+      "own_text_span": [
+        3335,
+        3413
+      ],
+      "first_sentence": "预应力钢绞线的各项性能除应符合GB/T5224的规定外，钢绞线弹性模量的差值尚应满足同批不大于 5GPa、各批不大于 10GPa 的规定。",
+      "line_start": 154,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.12",
+      "node_type": "clause",
+      "title": "钢筋性能除应符合GB/T 1499.1、GB/T 1499.2 的规定外，每延米重量与公称重量偏差应小于3.0%,HRB400钢筋碳当量应不大于 0.50%，H",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3413,
+        3545
+      ],
+      "own_text_span": [
+        3413,
+        3545
+      ],
+      "first_sentence": "钢筋性能除应符合GB/T 1499.1、GB/T 1499.2 的规定外，每延米重量与公称重量偏差应小于3.0%,HRB400钢筋碳当量应不大于 0.50%，HRB500钢筋碳当量应不大于 0.52%。",
+      "line_start": 156,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.13",
+      "node_type": "clause",
+      "title": "钢配件用普通碳素钢应符合 GB/T 700 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3545,
+        3579
+      ],
+      "own_text_span": [
+        3545,
+        3579
+      ],
+      "first_sentence": "钢配件用普通碳素钢应符合 GB/T 700 的规定。",
+      "line_start": 159,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.14",
+      "node_type": "clause",
+      "title": "锚具、夹具和连接器应符合 TB/T 3193 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3579,
+        3614
+      ],
+      "own_text_span": [
+        3579,
+        3614
+      ],
+      "first_sentence": "锚具、夹具和连接器应符合 TB/T 3193 的规定。",
+      "line_start": 160,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.15",
+      "node_type": "clause",
+      "title": "桥面和梁端的防水材料应符合 TB/T 2965 的规定,并满足设计要求",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3614,
+        3658
+      ],
+      "own_text_span": [
+        3614,
+        3658
+      ],
+      "first_sentence": "桥面和梁端的防水材料应符合 TB/T 2965 的规定,并满足设计要求。",
+      "line_start": 161,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.16",
+      "node_type": "clause",
+      "title": "防水层的保护层应采用聚丙烯腈纤维或聚丙烯纤维网 C40 细石混凝土，并符合 TB/T 2965 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3658,
+        3719
+      ],
+      "own_text_span": [
+        3658,
+        3719
+      ],
+      "first_sentence": "防水层的保护层应采用聚丙烯腈纤维或聚丙烯纤维网 C40 细石混凝土，并符合 TB/T 2965 的规定。",
+      "line_start": 162,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.17",
+      "node_type": "clause",
+      "title": "预应力筋预留管道应采用抽拔橡胶棒或金属波纹管成孔",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3719,
+        3768
+      ],
+      "own_text_span": [
+        3719,
+        3768
+      ],
+      "first_sentence": "预应力筋预留管道应采用抽拔橡胶棒或金属波纹管成孔。",
+      "line_start": 164,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.18",
+      "node_type": "clause",
+      "title": "金属波纹管性能应符合JG225 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3768,
+        3796
+      ],
+      "own_text_span": [
+        3768,
+        3796
+      ],
+      "first_sentence": "金属波纹管性能应符合JG225 的规定。",
+      "line_start": 165,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.19",
+      "node_type": "clause",
+      "title": "抽拔橡胶棒应无表面裂口、表面热胶粒、胶层海绵",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3796,
+        4008
+      ],
+      "own_text_span": [
+        3796,
+        4008
+      ],
+      "first_sentence": "抽拔橡胶棒应无表面裂口、表面热胶粒、胶层海绵。",
+      "line_start": 166,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.2.20",
+      "node_type": "clause",
+      "title": "泄水管及管盖应采用 PVC-U 材料,聚氯乙烯含量不应低于 80%,其性能应符合 GB/T 20221 的规定",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4008,
+        4122
+      ],
+      "own_text_span": [
+        4008,
+        4122
+      ],
+      "first_sentence": "泄水管及管盖应采用 PVC-U 材料,聚氯乙烯含量不应低于 80%,其性能应符合 GB/T 20221 的规定。",
+      "line_start": 177,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "主要工艺技术要求",
+      "page_start": 6,
+      "page_end": 10,
+      "parent": "3",
+      "children": [
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.4",
+        "3.3.5",
+        "3.3.6",
+        "3.3.7",
+        "3.3.8",
+        "3.3.9",
+        "3.3.10",
+        "3.3.11",
+        "3.3.12",
+        "3.3.13",
+        "3.3.15",
+        "3.3.16",
+        "3.3.17",
+        "3.3.18",
+        "3.3.19",
+        "3.3.20",
+        "3.3.21"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4122,
+        9746
+      ],
+      "own_text_span": [
+        4122,
+        4135
+      ],
+      "first_sentence": "主要工艺技术要求",
+      "line_start": 179,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "3.3.1",
+      "node_type": "clause",
+      "title": "钢配件要求如下",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4135,
+        4446
+      ],
+      "own_text_span": [
+        4135,
+        4446
+      ],
+      "first_sentence": "钢配件要求如下：",
+      "line_start": 180,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.2",
+      "node_type": "clause",
+      "title": "模板要求如下",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "3.3",
+      "children": [
+        "表1(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4446,
+        5243
+      ],
+      "own_text_span": [
+        4446,
+        5002
+      ],
+      "first_sentence": "模板要求如下：",
+      "line_start": 190,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "表1(续)",
+      "node_type": "table",
+      "title": "(续)| 序号 |  | 项目 | 极限偏差 ||---|---|---|---|| 13 | 横隔板中心位置偏差 |  | 5 mm || 14 | 端模板预",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5002,
+        5243
+      ],
+      "own_text_span": [
+        5002,
+        5243
+      ],
+      "first_sentence": "(续)| 序号 |  | 项目 | 极限偏差 ||---|---|---|---|| 13 | 横隔板中心位置偏差 |  | 5 mm || 14 | 端模板预留孔偏离设计位置 |  | 3 mm || 15 | 端模板锚穴预设角度偏差 |",
+      "line_start": 222,
+      "parent_title": "模板要求如下",
+      "parent_first_sentence": "模板要求如下："
+    },
+    {
+      "clause_no": "3.3.3",
+      "node_type": "clause",
+      "title": "预应力钢绞线进场后应对每批次取样，在弹性模量和静力力学性能试验合格后方可使用",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5243,
+        5289
+      ],
+      "own_text_span": [
+        5243,
+        5289
+      ],
+      "first_sentence": "预应力钢绞线进场后应对每批次取样，在弹性模量和静力力学性能试验合格后方可使用。",
+      "line_start": 234,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.4",
+      "node_type": "clause",
+      "title": "预留管道、预应力筋及钢筋位置应符合表 2 的要求",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5289,
+        5768
+      ],
+      "own_text_span": [
+        5289,
+        5768
+      ],
+      "first_sentence": "预留管道、预应力筋及钢筋位置应符合表 2 的要求。",
+      "line_start": 235,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.5",
+      "node_type": "clause",
+      "title": "混凝土灌筑工艺要求如下",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5768,
+        6953
+      ],
+      "own_text_span": [
+        5768,
+        6953
+      ],
+      "first_sentence": "混凝土灌筑工艺要求如下：",
+      "line_start": 252,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.6",
+      "node_type": "clause",
+      "title": "预制梁混凝土养护要求如下",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6953,
+        7412
+      ],
+      "own_text_span": [
+        6953,
+        7412
+      ],
+      "first_sentence": "预制梁混凝土养护要求如下：",
+      "line_start": 291,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.7",
+      "node_type": "clause",
+      "title": "预制梁拆模要求如下",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7412,
+        7612
+      ],
+      "own_text_span": [
+        7412,
+        7612
+      ],
+      "first_sentence": "预制梁拆模要求如下：",
+      "line_start": 304,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.8",
+      "node_type": "clause",
+      "title": "预制梁预应力筋成束及穿束要求如下",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7612,
+        7701
+      ],
+      "own_text_span": [
+        7612,
+        7701
+      ],
+      "first_sentence": "预制梁预应力筋成束及穿束要求如下：",
+      "line_start": 310,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.9",
+      "node_type": "clause",
+      "title": "预制梁预应力筋张拉要求如下",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7701,
+        8216
+      ],
+      "own_text_span": [
+        7701,
+        8216
+      ],
+      "first_sentence": "预制梁预应力筋张拉要求如下：",
+      "line_start": 314,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.10",
+      "node_type": "clause",
+      "title": "预应力施工宜采用自动控制张拉系统，其技术要求应符合相关规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8216,
+        8254
+      ],
+      "own_text_span": [
+        8216,
+        8254
+      ],
+      "first_sentence": "预应力施工宜采用自动控制张拉系统，其技术要求应符合相关规定。",
+      "line_start": 335,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.11",
+      "node_type": "clause",
+      "title": "张拉用千斤顶的校正系数不应大于 1.05,油压表的精度不应低于 1.0级",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8254,
+        8417
+      ],
+      "own_text_span": [
+        8254,
+        8417
+      ],
+      "first_sentence": "张拉用千斤顶的校正系数不应大于 1.05,油压表的精度不应低于 1.0级。",
+      "line_start": 336,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.12",
+      "node_type": "clause",
+      "title": "预应力锚具、夹具和连接器进场后，应按表5要求的批次、数量、项目进行抽样检验，并符合TB/T 3193 的规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8417,
+        8481
+      ],
+      "own_text_span": [
+        8417,
+        8481
+      ],
+      "first_sentence": "预应力锚具、夹具和连接器进场后，应按表5要求的批次、数量、项目进行抽样检验，并符合TB/T 3193 的规定。",
+      "line_start": 340,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.13",
+      "node_type": "clause",
+      "title": "预制梁试生产期间，应至少对两件梁体进行管道摩阻、锚口及喇叭口摩阻等预应力瞬时损失测试，确定预应力的实际损失，必要时应由设计单位对张拉控制应力进行调整",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8481,
+        8650
+      ],
+      "own_text_span": [
+        8481,
+        8650
+      ],
+      "first_sentence": "预制梁试生产期间，应至少对两件梁体进行管道摩阻、锚口及喇叭口摩阻等预应力瞬时损失测试，确定预应力的实际损失，必要时应由设计单位对张拉控制应力进行调整。",
+      "line_start": 342,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.15",
+      "node_type": "clause",
+      "title": "预施应力值以张拉力读数为主，以预应力筋伸长值做校核",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8650,
+        8729
+      ],
+      "own_text_span": [
+        8650,
+        8729
+      ],
+      "first_sentence": "预施应力值以张拉力读数为主，以预应力筋伸长值做校核。",
+      "line_start": 347,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.16",
+      "node_type": "clause",
+      "title": "预制梁终张拉完成时应实测梁体弹性上拱，终张拉前、后在理论支距下的实测上拱值T梁、箱梁分别不宜大于 1.05 倍、1.10 倍设计计算值",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8729,
+        8806
+      ],
+      "own_text_span": [
+        8729,
+        8806
+      ],
+      "first_sentence": "预制梁终张拉完成时应实测梁体弹性上拱，终张拉前、后在理论支距下的实测上拱值T梁、箱梁分别不宜大于 1.05 倍、1.10 倍设计计算值。",
+      "line_start": 350,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.17",
+      "node_type": "clause",
+      "title": "预制梁在终张拉时及24 h后，断丝及滑丝数量不应超过预应力钢丝总数的 0.5%，并不应处于梁的同一侧，且一束内断丝不应超过一丝",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8806,
+        8879
+      ],
+      "own_text_span": [
+        8806,
+        8879
+      ],
+      "first_sentence": "预制梁在终张拉时及24 h后，断丝及滑丝数量不应超过预应力钢丝总数的 0.5%，并不应处于梁的同一侧，且一束内断丝不应超过一丝。",
+      "line_start": 352,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.18",
+      "node_type": "clause",
+      "title": "管道压浆要求如下",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8879,
+        9424
+      ],
+      "own_text_span": [
+        8879,
+        9424
+      ],
+      "first_sentence": "管道压浆要求如下：",
+      "line_start": 354,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.19",
+      "node_type": "clause",
+      "title": "预制梁预应力筋封锚要求如下",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9424,
+        9643
+      ],
+      "own_text_span": [
+        9424,
+        9643
+      ],
+      "first_sentence": "预制梁预应力筋封锚要求如下：",
+      "line_start": 375,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.20",
+      "node_type": "clause",
+      "title": "防水层保护层中纤维掺量应符合TB/T 2965 的规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9643,
+        9716
+      ],
+      "own_text_span": [
+        9643,
+        9716
+      ],
+      "first_sentence": "防水层保护层中纤维掺量应符合TB/T 2965 的规定。",
+      "line_start": 382,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.3.21",
+      "node_type": "clause",
+      "title": "泄水管、挡水台与桥面防水层间应密封、不渗水",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9716,
+        9746
+      ],
+      "own_text_span": [
+        9716,
+        9746
+      ],
+      "first_sentence": "泄水管、挡水台与桥面防水层间应密封、不渗水。",
+      "line_start": 384,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "质量要求",
+      "page_start": 10,
+      "page_end": 13,
+      "parent": "3",
+      "children": [
+        "3.4.1",
+        "3.4.2",
+        "3.4.3",
+        "3.4.4",
+        "3.4.5",
+        "3.4.6",
+        "3.4.7",
+        "3.4.8"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9746,
+        11965
+      ],
+      "own_text_span": [
+        9746,
+        9755
+      ],
+      "first_sentence": "质量要求",
+      "line_start": 385,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "3.4.1",
+      "node_type": "clause",
+      "title": "混凝土强度和弹性模量应符合设计要求",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9755,
+        9780
+      ],
+      "own_text_span": [
+        9755,
+        9780
+      ],
+      "first_sentence": "混凝土强度和弹性模量应符合设计要求。",
+      "line_start": 386,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.2",
+      "node_type": "clause",
+      "title": "管道压浆浆体性能应符合表 3的要求",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9780,
+        10354
+      ],
+      "own_text_span": [
+        9780,
+        10354
+      ],
+      "first_sentence": "管道压浆浆体性能应符合表 3的要求。",
+      "line_start": 387,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.3",
+      "node_type": "clause",
+      "title": "梁体混凝土及封锚混凝土抗冻性试件在 200 次冻融循环后,重量损失不应超过 5%、相对动弹性模量不应低于80%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10354,
+        10471
+      ],
+      "own_text_span": [
+        10354,
+        10471
+      ],
+      "first_sentence": "梁体混凝土及封锚混凝土抗冻性试件在 200 次冻融循环后,重量损失不应超过 5%、相对动弹性模量不应低于80%。",
+      "line_start": 412,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.4",
+      "node_type": "clause",
+      "title": "混凝土电通量不应大于 1 000 C<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10471,
+        10542
+      ],
+      "own_text_span": [
+        10471,
+        10542
+      ],
+      "first_sentence": "混凝土电通量不应大于 1 000 C<!-- page:",
+      "line_start": 415,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.5",
+      "node_type": "clause",
+      "title": "预制梁成品的混凝土保护层厚度在90%保证率下不应小于设计值",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10542,
+        10641
+      ],
+      "own_text_span": [
+        10542,
+        10641
+      ],
+      "first_sentence": "预制梁成品的混凝土保护层厚度在90%保证率下不应小于设计值。",
+      "line_start": 422,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.6",
+      "node_type": "clause",
+      "title": "预制梁静载弯曲抗裂安全系数不应小于1.20",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10641,
+        10670
+      ],
+      "own_text_span": [
+        10641,
+        10670
+      ],
+      "first_sentence": "预制梁静载弯曲抗裂安全系数不应小于1.20。",
+      "line_start": 424,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.7",
+      "node_type": "clause",
+      "title": "预制梁的静载试验的静活载挠度应符合TB/T 2092的规定,并满足设计要求",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10670,
+        10715
+      ],
+      "own_text_span": [
+        10670,
+        10715
+      ],
+      "first_sentence": "预制梁的静载试验的静活载挠度应符合TB/T 2092的规定,并满足设计要求。",
+      "line_start": 425,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "3.4.8",
+      "node_type": "clause",
+      "title": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求",
+      "page_start": 11,
+      "page_end": 13,
+      "parent": "3.4",
+      "children": [
+        "表4(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10715,
+        11965
+      ],
+      "own_text_span": [
+        10715,
+        11418
+      ],
+      "first_sentence": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求。",
+      "line_start": 426,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    {
+      "clause_no": "表4(续)",
+      "node_type": "table",
+      "title": "(续)项次项目质量要求说明梁跨中、梁两端的顶板顶底面、底板顶底面、两腹保护层厚度在 90%保证率下不小于设计值板内外侧面、梁两端面、3 20 点挡墙侧面和顶面各",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "3.4.8",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        11418,
+        11965
+      ],
+      "own_text_span": [
+        11418,
+        11965
+      ],
+      "first_sentence": "(续)项次项目质量要求说明梁跨中、梁两端的顶板顶底面、底板顶底面、两腹保护层厚度在 90%保证率下不小于设计值板内外侧面、梁两端面、3 20 点挡墙侧面和顶面各检查L/4、跨中、3L/4 和底板顶面平整度<10 mm/m梁两端桥面预留钢筋偏",
+      "line_start": 479,
+      "parent_title": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求",
+      "parent_first_sentence": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求。"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "检验方法",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "4.10",
+        "4.11"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        11965,
+        12380
+      ],
+      "own_text_span": [
+        11965,
+        11972
+      ],
+      "first_sentence": "检验方法",
+      "line_start": 531,
+      "fixed_title": "检验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "梁体外观及外形尺寸采用目视检查或仪器测量",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11972,
+        11998
+      ],
+      "own_text_span": [
+        11972,
+        11998
+      ],
+      "first_sentence": "梁体外观及外形尺寸采用目视检查或仪器测量。",
+      "line_start": 533,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "混凝土原材料的检验按TB/T 3275 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11998,
+        12031
+      ],
+      "own_text_span": [
+        11998,
+        12031
+      ],
+      "first_sentence": "混凝土原材料的检验按TB/T 3275 规定的方法进行。",
+      "line_start": 534,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "混凝土强度和梁体弹性模量试验按GB/T 50081规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12031,
+        12069
+      ],
+      "own_text_span": [
+        12031,
+        12069
+      ],
+      "first_sentence": "混凝土强度和梁体弹性模量试验按GB/T 50081规定的方法进行。",
+      "line_start": 535,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.4",
+      "node_type": "clause",
+      "title": "混凝土抗冻性试验按 GB/T 50082 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12069,
+        12103
+      ],
+      "own_text_span": [
+        12069,
+        12103
+      ],
+      "first_sentence": "混凝土抗冻性试验按 GB/T 50082 规定的方法进行。",
+      "line_start": 536,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.5",
+      "node_type": "clause",
+      "title": "混凝土电通量试验按GB/T 50082规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12103,
+        12135
+      ],
+      "own_text_span": [
+        12103,
+        12135
+      ],
+      "first_sentence": "混凝土电通量试验按GB/T 50082规定的方法进行。",
+      "line_start": 537,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.6",
+      "node_type": "clause",
+      "title": "混凝土的碱含量计算按TB/T 3275 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12135,
+        12168
+      ],
+      "own_text_span": [
+        12135,
+        12168
+      ],
+      "first_sentence": "混凝土的碱含量计算按TB/T 3275 规定的方法进行。",
+      "line_start": 538,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.7",
+      "node_type": "clause",
+      "title": "骨料碱活性试验按 TB/T 2922.1、TB/T 2922.3、TB/T 2922.4、TB/T 2922.5 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12168,
+        12238
+      ],
+      "own_text_span": [
+        12168,
+        12238
+      ],
+      "first_sentence": "骨料碱活性试验按 TB/T 2922.1、TB/T 2922.3、TB/T 2922.4、TB/T 2922.5 规定的方法进行。",
+      "line_start": 539,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.8",
+      "node_type": "clause",
+      "title": "静载弯曲抗裂性及挠度试验按TB/T 2092 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12238,
+        12274
+      ],
+      "own_text_span": [
+        12238,
+        12274
+      ],
+      "first_sentence": "静载弯曲抗裂性及挠度试验按TB/T 2092 规定的方法进行。",
+      "line_start": 540,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.9",
+      "node_type": "clause",
+      "title": "预埋金属件防腐处理试验按 TB/T 3274 及JB/T 5067 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12274,
+        12321
+      ],
+      "own_text_span": [
+        12274,
+        12321
+      ],
+      "first_sentence": "预埋金属件防腐处理试验按 TB/T 3274 及JB/T 5067 规定的方法进行。",
+      "line_start": 541,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.10",
+      "node_type": "clause",
+      "title": "防水层及保护层检验按TB/T 2965 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12321,
+        12355
+      ],
+      "own_text_span": [
+        12321,
+        12355
+      ],
+      "first_sentence": "防水层及保护层检验按TB/T 2965 规定的方法进行。",
+      "line_start": 542,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "4.11",
+      "node_type": "clause",
+      "title": "管道压浆材料的检验方法应符合附录B",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12355,
+        12380
+      ],
+      "own_text_span": [
+        12355,
+        12380
+      ],
+      "first_sentence": "管道压浆材料的检验方法应符合附录B。",
+      "line_start": 543,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 13,
+      "page_end": 22,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        12380,
+        18566
+      ],
+      "own_text_span": [
+        12380,
+        12388
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 545,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "检验分类原材料和配件检验分常规检验和型式检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12388,
+        12434
+      ],
+      "own_text_span": [
+        12388,
+        12434
+      ],
+      "first_sentence": "检验分类原材料和配件检验分常规检验和型式检验；",
+      "line_start": 547,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "原材料和配件检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [
+        "5.2.1",
+        "5.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12434,
+        12551
+      ],
+      "own_text_span": [
+        12434,
+        12447
+      ],
+      "first_sentence": "原材料和配件检验",
+      "line_start": 550,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "5.2.1",
+      "node_type": "clause",
+      "title": "每批原材料或配件进场时应检查质量证明文件",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12447,
+        12521
+      ],
+      "own_text_span": [
+        12447,
+        12521
+      ],
+      "first_sentence": "每批原材料或配件进场时应检查质量证明文件。",
+      "line_start": 551,
+      "parent_title": "原材料和配件检验",
+      "parent_first_sentence": "原材料和配件检验"
+    },
+    {
+      "clause_no": "5.2.2",
+      "node_type": "clause",
+      "title": "原材料和配件检验项目、检验频次应符合表5规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12521,
+        12551
+      ],
+      "own_text_span": [
+        12521,
+        12551
+      ],
+      "first_sentence": "原材料和配件检验项目、检验频次应符合表5规定。",
+      "line_start": 553,
+      "parent_title": "原材料和配件检验",
+      "parent_first_sentence": "原材料和配件检验"
+    },
+    {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "预制梁检验预制梁出场检验和型式检验项目、检验频次应符合表6规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12551,
+        12590
+      ],
+      "own_text_span": [
+        12551,
+        12590
+      ],
+      "first_sentence": "预制梁检验预制梁出场检验和型式检验项目、检验频次应符合表6规定。",
+      "line_start": 554,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "型式检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [
+        "5.4.1",
+        "5.4.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12590,
+        12735
+      ],
+      "own_text_span": [
+        12590,
+        12599
+      ],
+      "first_sentence": "型式检验",
+      "line_start": 557,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "5.4.1",
+      "node_type": "clause",
+      "title": "有下列情况之一时，应进行型式检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12599,
+        12712
+      ],
+      "own_text_span": [
+        12599,
+        12712
+      ],
+      "first_sentence": "有下列情况之一时，应进行型式检验：",
+      "line_start": 558,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "5.4.2",
+      "node_type": "clause",
+      "title": "预制梁型式检验项目见表5、表6",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12712,
+        12735
+      ],
+      "own_text_span": [
+        12712,
+        12735
+      ],
+      "first_sentence": "预制梁型式检验项目见表5、表6。",
+      "line_start": 564,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "page_start": 13,
+      "page_end": 22,
+      "parent": "5",
+      "children": [
+        "表5",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表6",
+        "表6(续)"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12735,
+        18566
+      ],
+      "own_text_span": [
+        12735,
+        12880
+      ],
+      "first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验：",
+      "line_start": 565,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "表5",
+      "node_type": "table",
+      "title": "预制梁原材料和配件检验项目和检验频次序号项目常规检验型式检验比表面积凝结时间安定性强度每批散装水泥不大于 500 t或烧失量袋装水泥不大于200 t的同厂任何新",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12880,
+        13361
+      ],
+      "own_text_span": [
+        12880,
+        13361
+      ],
+      "first_sentence": "预制梁原材料和配件检验项目和检验频次序号项目常规检验型式检验比表面积凝结时间安定性强度每批散装水泥不大于 500 t或烧失量袋装水泥不大于200 t的同厂任何新选货源或使用同厂家、1 水泥游离 CaO 含量家、同品种、同编号、同出厂日同规格",
+      "line_start": 577,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验pH值不溶物含量可溶物含量任何新水源或同一水源的涨4 养护水拌和及硫酸盐含量氯化物含量水季节或使用同一水源达12个月者碱含量凝结时",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13361,
+        13909
+      ],
+      "own_text_span": [
+        13361,
+        13909
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验pH值不溶物含量可溶物含量任何新水源或同一水源的涨4 养护水拌和及硫酸盐含量氯化物含量水季节或使用同一水源达12个月者碱含量凝结时间差抗压强度比（28d)减水率泌水率比压力泌水率比含气量抗压强度比任何新选货源或",
+      "line_start": 623,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验密度比表面积烧失量流动度比8 矿渣粉磨细SO",
+      "page_start": 16,
+      "page_end": 17,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13909,
+        14416
+      ],
+      "own_text_span": [
+        13909,
+        14416
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验密度比表面积烧失量流动度比8 矿渣粉磨细SO:",
+      "line_start": 674,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验钢绞线最大力0.2%屈服力弹性模量每批不大于30 t同厂家、同品12 钢绞线任何新选厂家最大力总伸长率种、同规格、同批号钢绞线直径",
+      "page_start": 17,
+      "page_end": 18,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14416,
+        14926
+      ],
+      "own_text_span": [
+        14416,
+        14926
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验钢绞线最大力0.2%屈服力弹性模量每批不大于30 t同厂家、同品12 钢绞线任何新选厂家最大力总伸长率种、同规格、同批号钢绞线直径应力松弛性能外观及外形尺寸硬度每批不大于5000套的同厂锚固效率系数13 锚具家",
+      "line_start": 717,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验外观（包括颜色）拉伸强度相对变热老化率化处断裂伸长率相对变化率低温弯折性拉伸强度相对变氯化聚人工化率每批不大于8000 m²同厂家",
+      "page_start": 18,
+      "page_end": 19,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14926,
+        15434
+      ],
+      "own_text_span": [
+        14926,
+        15434
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验外观（包括颜色）拉伸强度相对变热老化率化处断裂伸长率相对变化率低温弯折性拉伸强度相对变氯化聚人工化率每批不大于8000 m²同厂家、16 乙烯卷气候同品种、同批号氯化聚乙烯任何新选厂家断裂伸长率相对加速卷材变化",
+      "line_start": 773,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验不透水性固体含量涂膜表干、实干时间潮湿基面黏结强度直接用与混凝土黏结强度每批以甲组分不大于 15 t(乙于防水撕裂强度组分以按产品",
+      "page_start": 19,
+      "page_end": 20,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        15434,
+        16181
+      ],
+      "own_text_span": [
+        15434,
+        16181
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验不透水性固体含量涂膜表干、实干时间潮湿基面黏结强度直接用与混凝土黏结强度每批以甲组分不大于 15 t(乙于防水撕裂强度组分以按产品重量配比相应18 层的聚任何新选厂家与混凝土剥离强度的重量）同厂家、同品种、同批",
+      "line_start": 829,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验卷材与水泥基胶黏剂黏结强度/MPa水泥基胶黏剂与基层黏结强度/MPa冻融循环强度损失/%21 水泥基(50次）质量损失/%每批不大",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16181,
+        16620
+      ],
+      "own_text_span": [
+        16181,
+        16620
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验卷材与水泥基胶黏剂黏结强度/MPa水泥基胶黏剂与基层黏结强度/MPa冻融循环强度损失/%21 水泥基(50次）质量损失/%每批不大于 40 t同厂家、同品任何新选厂家胶黏剂种、同批号水泥胶无处理压缩剪切热老化处",
+      "line_start": 888,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验最大峰时拉力|  | 高聚物 |  | 强度变化率 | 每批不大于8000 m²同厂家、 |  ||---|---|---|---",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16620,
+        17084
+      ],
+      "own_text_span": [
+        16620,
+        17084
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验最大峰时拉力|  | 高聚物 |  | 强度变化率 | 每批不大于8000 m²同厂家、 |  ||---|---|---|---|---|---||  | 改性沥 | 耐化学 |  |  |  || 22 |",
+      "line_start": 938,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表6",
+      "node_type": "table",
+      "title": "预制梁出场检验和型式检验项目和检验频次| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 1 | 模板安装 |  ",
+      "page_start": 21,
+      "page_end": 22,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17084,
+        17577
+      ],
+      "own_text_span": [
+        17084,
+        17577
+      ],
+      "first_sentence": "预制梁出场检验和型式检验项目和检验频次| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 1 | 模板安装 |  | 每次模板拼装 |  ||  | 端模板预留孔偏离设计位置 |  | 每个预留",
+      "line_start": 973,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "表6(续)",
+      "node_type": "table",
+      "title": "(续)| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 13 |  | 升温速度 | 每 60 min 一次 |",
+      "page_start": 22,
+      "page_end": 22,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17577,
+        18566
+      ],
+      "own_text_span": [
+        17577,
+        18566
+      ],
+      "first_sentence": "(续)| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 13 |  | 升温速度 | 每 60 min 一次 |  || 14 | 蒸养 | 恒温时梁体芯部混凝土温度 | 每 60 min 一",
+      "line_start": 998,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "标志与制造技术证明书",
+      "page_start": 22,
+      "page_end": 23,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18566,
+        18740
+      ],
+      "own_text_span": [
+        18566,
+        18580
+      ],
+      "first_sentence": "标志与制造技术证明书",
+      "line_start": 1050,
+      "fixed_title": "标志与制造技术证明书",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "检验合格后的预制梁，应出具制造技术证明书，制造技术证明书格式参见附录C19<!-- page",
+      "page_start": 22,
+      "page_end": 23,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18580,
+        18668
+      ],
+      "own_text_span": [
+        18580,
+        18668
+      ],
+      "first_sentence": "检验合格后的预制梁，应出具制造技术证明书，制造技术证明书格式参见附录C19<!-- page:",
+      "line_start": 1052,
+      "parent_title": "标志与制造技术证明书",
+      "parent_first_sentence": "标志与制造技术证明书"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "预制梁均应设置桥牌",
+      "page_start": 23,
+      "page_end": 23,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18668,
+        18740
+      ],
+      "own_text_span": [
+        18668,
+        18740
+      ],
+      "first_sentence": "预制梁均应设置桥牌。",
+      "line_start": 1060,
+      "parent_title": "标志与制造技术证明书",
+      "parent_first_sentence": "标志与制造技术证明书"
+    },
+    {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "储存及运输",
+      "page_start": 23,
+      "page_end": 24,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18740,
+        18916
+      ],
+      "own_text_span": [
+        18740,
+        18749
+      ],
+      "first_sentence": "储存及运输",
+      "line_start": 1063,
+      "fixed_title": "储存及运输",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "预制梁在制梁场内运输、存梁及出场装运时,梁端容许悬出长度应符合设计要求",
+      "page_start": 23,
+      "page_end": 23,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18749,
+        18790
+      ],
+      "own_text_span": [
+        18749,
+        18790
+      ],
+      "first_sentence": "预制梁在制梁场内运输、存梁及出场装运时,梁端容许悬出长度应符合设计要求。",
+      "line_start": 1065,
+      "parent_title": "储存及运输",
+      "parent_first_sentence": "储存及运输"
+    },
+    {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "预制箱梁在制梁场内运输、起落梁和出场装运、落梁均应采用联动液压装置或三点平面支撑方式不平整量(两对角支点高程之和的差)不应超过 2 mm",
+      "page_start": 23,
+      "page_end": 24,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18790,
+        18916
+      ],
+      "own_text_span": [
+        18790,
+        18916
+      ],
+      "first_sentence": "预制箱梁在制梁场内运输、起落梁和出场装运、落梁均应采用联动液压装置或三点平面支撑方式不平整量(两对角支点高程之和的差)不应超过 2 mm。",
+      "line_start": 1066,
+      "parent_title": "储存及运输",
+      "parent_first_sentence": "储存及运输"
+    },
+    {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1",
+      "page_start": 24,
+      "page_end": 25,
+      "parent": null,
+      "children": [
+        "表A.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18916,
+        20107
+      ],
+      "own_text_span": [
+        18916,
+        18977
+      ],
+      "first_sentence": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1。",
+      "line_start": 1077,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "表A.1",
+      "node_type": "table",
+      "title": "预制后张法预应力混凝土简支梁混凝土试件数量桥面保护层梁体混凝土梁体混凝土封锚混凝土混凝土强度试件强度试件弹性模量试件强度试件试件种类|  |  |  |  | ",
+      "page_start": 24,
+      "page_end": 25,
+      "parent": "附录A",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18977,
+        20107
+      ],
+      "own_text_span": [
+        18977,
+        20107
+      ],
+      "first_sentence": "预制后张法预应力混凝土简支梁混凝土试件数量桥面保护层梁体混凝土梁体混凝土封锚混凝土混凝土强度试件强度试件弹性模量试件强度试件试件种类|  |  |  |  |  | 标准养护 |  |  | 标准养护 |  |  |  |  |  ||--",
+      "line_start": 1083,
+      "parent_title": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1",
+      "parent_first_sentence": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1。"
+    },
+    {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "（规范性附录）管道压浆材料试验方法B.1浆体制备管道压浆料试验时,称取 3 kg 压浆料粉剂,放人搅拌锅中,倒人80%的拌合水，慢速搅拌 2 min,搅拌均匀后",
+      "page_start": 25,
+      "page_end": 31,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        20107,
+        23108
+      ],
+      "own_text_span": [
+        20107,
+        23108
+      ],
+      "first_sentence": "（规范性附录）管道压浆材料试验方法B.1浆体制备管道压浆料试验时,称取 3 kg 压浆料粉剂,放人搅拌锅中,倒人80%的拌合水，慢速搅拌 2 min,搅拌均匀后，快速搅拌 1 min;",
+      "line_start": 1131,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "（资料性附录）制造技术证明书示例图C.1～图 C.5 给出了制造技术证明书的示例许可证号产品编号制造日期生产许可 QS 标志XXX制梁厂 (场)铁路后张法预应力",
+      "page_start": 31,
+      "page_end": 35,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        23108,
+        26808
+      ],
+      "own_text_span": [
+        23108,
+        26808
+      ],
+      "first_sentence": "（资料性附录）制造技术证明书示例图C.1～图 C.5 给出了制造技术证明书的示例许可证号产品编号制造日期生产许可 QS 标志XXX制梁厂 (场)铁路后张法预应力混凝土简支梁制造技术证明书桥梁跨度：",
+      "line_start": 1350,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 2,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        670,
+        1290
+      ],
+      "own_text_span": [
+        670,
+        1290
+      ],
+      "first_sentence": "范围规范性引用文件| 3 | 技术要求 |  |  ||---|---|---|---||  | 检验方法 |  | 10 || 5 | 检验规则· |  | 10 ||  | 标志与制造技术证明书 |  | 19 || 7 | 储存及运输",
+      "line_start": 44,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1290,
+        2412
+      ],
+      "own_text_span": [
+        1290,
+        2412
+      ],
+      "first_sentence": "规范性引用文件下列文件对于本文件的应用是必不可少的。",
+      "line_start": 86,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 5,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2412,
+        11965
+      ],
+      "own_text_span": [
+        2412,
+        2419
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 126,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "产品类型及基本要求",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [
+        "3.1.1",
+        "3.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2419,
+        2487
+      ],
+      "own_text_span": [
+        2419,
+        2433
+      ],
+      "first_sentence": "产品类型及基本要求",
+      "line_start": 128,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "3.1.1": {
+      "clause_no": "3.1.1",
+      "node_type": "clause",
+      "title": "预制梁包括预应力混凝土箱梁、多片式T梁及其他截面形式梁",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2433,
+        2467
+      ],
+      "own_text_span": [
+        2433,
+        2467
+      ],
+      "first_sentence": "预制梁包括预应力混凝土箱梁、多片式T梁及其他截面形式梁",
+      "line_start": 129,
+      "parent_title": "产品类型及基本要求",
+      "parent_first_sentence": "产品类型及基本要求"
+    },
+    "3.1.2": {
+      "clause_no": "3.1.2",
+      "node_type": "clause",
+      "title": "预制梁应按批准的图纸制造",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2467,
+        2487
+      ],
+      "own_text_span": [
+        2467,
+        2487
+      ],
+      "first_sentence": "预制梁应按批准的图纸制造。",
+      "line_start": 130,
+      "parent_title": "产品类型及基本要求",
+      "parent_first_sentence": "产品类型及基本要求"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "原材料要求",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "3",
+      "children": [
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+        "3.2.4",
+        "3.2.5",
+        "3.2.6",
+        "3.2.7",
+        "3.2.8",
+        "3.2.9",
+        "3.2.10",
+        "3.2.11",
+        "3.2.12",
+        "3.2.13",
+        "3.2.14",
+        "3.2.15",
+        "3.2.16",
+        "3.2.17",
+        "3.2.18",
+        "3.2.19",
+        "3.2.20"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2487,
+        4122
+      ],
+      "own_text_span": [
+        2487,
+        2498
+      ],
+      "first_sentence": "原材料要求",
+      "line_start": 131,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "3.2.1": {
+      "clause_no": "3.2.1",
+      "node_type": "clause",
+      "title": "原材料应有供应商提供的出厂检验合格证书",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2498,
+        2525
+      ],
+      "own_text_span": [
+        2498,
+        2525
+      ],
+      "first_sentence": "原材料应有供应商提供的出厂检验合格证书。",
+      "line_start": 133,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.2": {
+      "clause_no": "3.2.2",
+      "node_type": "clause",
+      "title": "水泥应采用品质稳定、强度等级不低于42.5级的硅酸盐或普通硅酸盐水泥",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2525,
+        2676
+      ],
+      "own_text_span": [
+        2525,
+        2676
+      ],
+      "first_sentence": "水泥应采用品质稳定、强度等级不低于42.5级的硅酸盐或普通硅酸盐水泥。",
+      "line_start": 134,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.3": {
+      "clause_no": "3.2.3",
+      "node_type": "clause",
+      "title": "细骨料应采用硬质洁净的天然河砂,细度模数应为2.6～3.2,含泥量不应大于 2.0%,泥块含量不应大于 0.5%,其余技术要求应符合 TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2676,
+        2765
+      ],
+      "own_text_span": [
+        2676,
+        2765
+      ],
+      "first_sentence": "细骨料应采用硬质洁净的天然河砂,细度模数应为2.6～3.2,含泥量不应大于 2.0%,泥块含量不应大于 0.5%,其余技术要求应符合 TB/T 3275 的规定。",
+      "line_start": 137,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.4": {
+      "clause_no": "3.2.4",
+      "node_type": "clause",
+      "title": "粗骨料应为坚硬耐久的岩碎石，压碎指标不应大于10%，母岩抗压强度与梁体混凝土设计强度之比应大于2,含泥量不应大于0.5%,泥块含量不应大于0.2%,针片状颗粒含",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2765,
+        2887
+      ],
+      "own_text_span": [
+        2765,
+        2887
+      ],
+      "first_sentence": "粗骨料应为坚硬耐久的岩碎石，压碎指标不应大于10%，母岩抗压强度与梁体混凝土设计强度之比应大于2,含泥量不应大于0.5%,泥块含量不应大于0.2%,针片状颗粒含量不应大于 5%,其余技术要求应符合 TB/T 3275 的规定。",
+      "line_start": 139,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.5": {
+      "clause_no": "3.2.5",
+      "node_type": "clause",
+      "title": "选用的骨料在试生产前应进行碱活性试验，应优先采用非活性骨料",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2887,
+        3055
+      ],
+      "own_text_span": [
+        2887,
+        3055
+      ],
+      "first_sentence": "选用的骨料在试生产前应进行碱活性试验，应优先采用非活性骨料。",
+      "line_start": 142,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.6": {
+      "clause_no": "3.2.6",
+      "node_type": "clause",
+      "title": "减水剂及引气剂的技术要求应符合TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3055,
+        3091
+      ],
+      "own_text_span": [
+        3055,
+        3091
+      ],
+      "first_sentence": "减水剂及引气剂的技术要求应符合TB/T 3275 的规定。",
+      "line_start": 146,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.7": {
+      "clause_no": "3.2.7",
+      "node_type": "clause",
+      "title": "400 m²/kg～500 m²/kg 外,其余性能指标应符合 TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3091,
+        3144
+      ],
+      "own_text_span": [
+        3091,
+        3144
+      ],
+      "first_sentence": "400 m²/kg～500 m²/kg 外,其余性能指标应符合 TB/T 3275 的规定。",
+      "line_start": 147,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.8": {
+      "clause_no": "3.2.8",
+      "node_type": "clause",
+      "title": "混凝土拌和及养护用水应符合 TB/T 3275 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3144,
+        3179
+      ],
+      "own_text_span": [
+        3144,
+        3179
+      ],
+      "first_sentence": "混凝土拌和及养护用水应符合 TB/T 3275 的规定。",
+      "line_start": 149,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.9": {
+      "clause_no": "3.2.9",
+      "node_type": "clause",
+      "title": "混凝土（含封锚混凝土及防水层保护层混凝土）中各种原材料引入的氯离子含量不应超过胶凝材料总量的0.06%,SO3含量不应超过胶凝材料总量的4.0%",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3179,
+        3260
+      ],
+      "own_text_span": [
+        3179,
+        3260
+      ],
+      "first_sentence": "混凝土（含封锚混凝土及防水层保护层混凝土）中各种原材料引入的氯离子含量不应超过胶凝材料总量的0.06%,SO3含量不应超过胶凝材料总量的4.0%。",
+      "line_start": 150,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.10": {
+      "clause_no": "3.2.10",
+      "node_type": "clause",
+      "title": "压浆材料不应使用碱含量超过0.75%的膨胀剂或以铝粉为膨胀源的膨胀剂，不应掺人含氯盐类、亚硝酸盐类或其他对预应力筋有腐蚀作用的外加剂",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3260,
+        3335
+      ],
+      "own_text_span": [
+        3260,
+        3335
+      ],
+      "first_sentence": "压浆材料不应使用碱含量超过0.75%的膨胀剂或以铝粉为膨胀源的膨胀剂，不应掺人含氯盐类、亚硝酸盐类或其他对预应力筋有腐蚀作用的外加剂",
+      "line_start": 152,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.11": {
+      "clause_no": "3.2.11",
+      "node_type": "clause",
+      "title": "预应力钢绞线的各项性能除应符合GB/T5224的规定外，钢绞线弹性模量的差值尚应满足同批不大于 5GPa、各批不大于 10GPa 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3335,
+        3413
+      ],
+      "own_text_span": [
+        3335,
+        3413
+      ],
+      "first_sentence": "预应力钢绞线的各项性能除应符合GB/T5224的规定外，钢绞线弹性模量的差值尚应满足同批不大于 5GPa、各批不大于 10GPa 的规定。",
+      "line_start": 154,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.12": {
+      "clause_no": "3.2.12",
+      "node_type": "clause",
+      "title": "钢筋性能除应符合GB/T 1499.1、GB/T 1499.2 的规定外，每延米重量与公称重量偏差应小于3.0%,HRB400钢筋碳当量应不大于 0.50%，H",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3413,
+        3545
+      ],
+      "own_text_span": [
+        3413,
+        3545
+      ],
+      "first_sentence": "钢筋性能除应符合GB/T 1499.1、GB/T 1499.2 的规定外，每延米重量与公称重量偏差应小于3.0%,HRB400钢筋碳当量应不大于 0.50%，HRB500钢筋碳当量应不大于 0.52%。",
+      "line_start": 156,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.13": {
+      "clause_no": "3.2.13",
+      "node_type": "clause",
+      "title": "钢配件用普通碳素钢应符合 GB/T 700 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3545,
+        3579
+      ],
+      "own_text_span": [
+        3545,
+        3579
+      ],
+      "first_sentence": "钢配件用普通碳素钢应符合 GB/T 700 的规定。",
+      "line_start": 159,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.14": {
+      "clause_no": "3.2.14",
+      "node_type": "clause",
+      "title": "锚具、夹具和连接器应符合 TB/T 3193 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3579,
+        3614
+      ],
+      "own_text_span": [
+        3579,
+        3614
+      ],
+      "first_sentence": "锚具、夹具和连接器应符合 TB/T 3193 的规定。",
+      "line_start": 160,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.15": {
+      "clause_no": "3.2.15",
+      "node_type": "clause",
+      "title": "桥面和梁端的防水材料应符合 TB/T 2965 的规定,并满足设计要求",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3614,
+        3658
+      ],
+      "own_text_span": [
+        3614,
+        3658
+      ],
+      "first_sentence": "桥面和梁端的防水材料应符合 TB/T 2965 的规定,并满足设计要求。",
+      "line_start": 161,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.16": {
+      "clause_no": "3.2.16",
+      "node_type": "clause",
+      "title": "防水层的保护层应采用聚丙烯腈纤维或聚丙烯纤维网 C40 细石混凝土，并符合 TB/T 2965 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3658,
+        3719
+      ],
+      "own_text_span": [
+        3658,
+        3719
+      ],
+      "first_sentence": "防水层的保护层应采用聚丙烯腈纤维或聚丙烯纤维网 C40 细石混凝土，并符合 TB/T 2965 的规定。",
+      "line_start": 162,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.17": {
+      "clause_no": "3.2.17",
+      "node_type": "clause",
+      "title": "预应力筋预留管道应采用抽拔橡胶棒或金属波纹管成孔",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3719,
+        3768
+      ],
+      "own_text_span": [
+        3719,
+        3768
+      ],
+      "first_sentence": "预应力筋预留管道应采用抽拔橡胶棒或金属波纹管成孔。",
+      "line_start": 164,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.18": {
+      "clause_no": "3.2.18",
+      "node_type": "clause",
+      "title": "金属波纹管性能应符合JG225 的规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3768,
+        3796
+      ],
+      "own_text_span": [
+        3768,
+        3796
+      ],
+      "first_sentence": "金属波纹管性能应符合JG225 的规定。",
+      "line_start": 165,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.19": {
+      "clause_no": "3.2.19",
+      "node_type": "clause",
+      "title": "抽拔橡胶棒应无表面裂口、表面热胶粒、胶层海绵",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3796,
+        4008
+      ],
+      "own_text_span": [
+        3796,
+        4008
+      ],
+      "first_sentence": "抽拔橡胶棒应无表面裂口、表面热胶粒、胶层海绵。",
+      "line_start": 166,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.2.20": {
+      "clause_no": "3.2.20",
+      "node_type": "clause",
+      "title": "泄水管及管盖应采用 PVC-U 材料,聚氯乙烯含量不应低于 80%,其性能应符合 GB/T 20221 的规定",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "3.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4008,
+        4122
+      ],
+      "own_text_span": [
+        4008,
+        4122
+      ],
+      "first_sentence": "泄水管及管盖应采用 PVC-U 材料,聚氯乙烯含量不应低于 80%,其性能应符合 GB/T 20221 的规定。",
+      "line_start": 177,
+      "parent_title": "原材料要求",
+      "parent_first_sentence": "原材料要求"
+    },
+    "3.3": {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "主要工艺技术要求",
+      "page_start": 6,
+      "page_end": 10,
+      "parent": "3",
+      "children": [
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.4",
+        "3.3.5",
+        "3.3.6",
+        "3.3.7",
+        "3.3.8",
+        "3.3.9",
+        "3.3.10",
+        "3.3.11",
+        "3.3.12",
+        "3.3.13",
+        "3.3.15",
+        "3.3.16",
+        "3.3.17",
+        "3.3.18",
+        "3.3.19",
+        "3.3.20",
+        "3.3.21"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4122,
+        9746
+      ],
+      "own_text_span": [
+        4122,
+        4135
+      ],
+      "first_sentence": "主要工艺技术要求",
+      "line_start": 179,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "3.3.1": {
+      "clause_no": "3.3.1",
+      "node_type": "clause",
+      "title": "钢配件要求如下",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4135,
+        4446
+      ],
+      "own_text_span": [
+        4135,
+        4446
+      ],
+      "first_sentence": "钢配件要求如下：",
+      "line_start": 180,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.2": {
+      "clause_no": "3.3.2",
+      "node_type": "clause",
+      "title": "模板要求如下",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "3.3",
+      "children": [
+        "表1(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4446,
+        5243
+      ],
+      "own_text_span": [
+        4446,
+        5002
+      ],
+      "first_sentence": "模板要求如下：",
+      "line_start": 190,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "表1(续)": {
+      "clause_no": "表1(续)",
+      "node_type": "table",
+      "title": "(续)| 序号 |  | 项目 | 极限偏差 ||---|---|---|---|| 13 | 横隔板中心位置偏差 |  | 5 mm || 14 | 端模板预",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5002,
+        5243
+      ],
+      "own_text_span": [
+        5002,
+        5243
+      ],
+      "first_sentence": "(续)| 序号 |  | 项目 | 极限偏差 ||---|---|---|---|| 13 | 横隔板中心位置偏差 |  | 5 mm || 14 | 端模板预留孔偏离设计位置 |  | 3 mm || 15 | 端模板锚穴预设角度偏差 |",
+      "line_start": 222,
+      "parent_title": "模板要求如下",
+      "parent_first_sentence": "模板要求如下："
+    },
+    "3.3.3": {
+      "clause_no": "3.3.3",
+      "node_type": "clause",
+      "title": "预应力钢绞线进场后应对每批次取样，在弹性模量和静力力学性能试验合格后方可使用",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5243,
+        5289
+      ],
+      "own_text_span": [
+        5243,
+        5289
+      ],
+      "first_sentence": "预应力钢绞线进场后应对每批次取样，在弹性模量和静力力学性能试验合格后方可使用。",
+      "line_start": 234,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.4": {
+      "clause_no": "3.3.4",
+      "node_type": "clause",
+      "title": "预留管道、预应力筋及钢筋位置应符合表 2 的要求",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5289,
+        5768
+      ],
+      "own_text_span": [
+        5289,
+        5768
+      ],
+      "first_sentence": "预留管道、预应力筋及钢筋位置应符合表 2 的要求。",
+      "line_start": 235,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.5": {
+      "clause_no": "3.3.5",
+      "node_type": "clause",
+      "title": "混凝土灌筑工艺要求如下",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5768,
+        6953
+      ],
+      "own_text_span": [
+        5768,
+        6953
+      ],
+      "first_sentence": "混凝土灌筑工艺要求如下：",
+      "line_start": 252,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.6": {
+      "clause_no": "3.3.6",
+      "node_type": "clause",
+      "title": "预制梁混凝土养护要求如下",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6953,
+        7412
+      ],
+      "own_text_span": [
+        6953,
+        7412
+      ],
+      "first_sentence": "预制梁混凝土养护要求如下：",
+      "line_start": 291,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.7": {
+      "clause_no": "3.3.7",
+      "node_type": "clause",
+      "title": "预制梁拆模要求如下",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7412,
+        7612
+      ],
+      "own_text_span": [
+        7412,
+        7612
+      ],
+      "first_sentence": "预制梁拆模要求如下：",
+      "line_start": 304,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.8": {
+      "clause_no": "3.3.8",
+      "node_type": "clause",
+      "title": "预制梁预应力筋成束及穿束要求如下",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7612,
+        7701
+      ],
+      "own_text_span": [
+        7612,
+        7701
+      ],
+      "first_sentence": "预制梁预应力筋成束及穿束要求如下：",
+      "line_start": 310,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.9": {
+      "clause_no": "3.3.9",
+      "node_type": "clause",
+      "title": "预制梁预应力筋张拉要求如下",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7701,
+        8216
+      ],
+      "own_text_span": [
+        7701,
+        8216
+      ],
+      "first_sentence": "预制梁预应力筋张拉要求如下：",
+      "line_start": 314,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.10": {
+      "clause_no": "3.3.10",
+      "node_type": "clause",
+      "title": "预应力施工宜采用自动控制张拉系统，其技术要求应符合相关规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8216,
+        8254
+      ],
+      "own_text_span": [
+        8216,
+        8254
+      ],
+      "first_sentence": "预应力施工宜采用自动控制张拉系统，其技术要求应符合相关规定。",
+      "line_start": 335,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.11": {
+      "clause_no": "3.3.11",
+      "node_type": "clause",
+      "title": "张拉用千斤顶的校正系数不应大于 1.05,油压表的精度不应低于 1.0级",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8254,
+        8417
+      ],
+      "own_text_span": [
+        8254,
+        8417
+      ],
+      "first_sentence": "张拉用千斤顶的校正系数不应大于 1.05,油压表的精度不应低于 1.0级。",
+      "line_start": 336,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.12": {
+      "clause_no": "3.3.12",
+      "node_type": "clause",
+      "title": "预应力锚具、夹具和连接器进场后，应按表5要求的批次、数量、项目进行抽样检验，并符合TB/T 3193 的规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8417,
+        8481
+      ],
+      "own_text_span": [
+        8417,
+        8481
+      ],
+      "first_sentence": "预应力锚具、夹具和连接器进场后，应按表5要求的批次、数量、项目进行抽样检验，并符合TB/T 3193 的规定。",
+      "line_start": 340,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.13": {
+      "clause_no": "3.3.13",
+      "node_type": "clause",
+      "title": "预制梁试生产期间，应至少对两件梁体进行管道摩阻、锚口及喇叭口摩阻等预应力瞬时损失测试，确定预应力的实际损失，必要时应由设计单位对张拉控制应力进行调整",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8481,
+        8650
+      ],
+      "own_text_span": [
+        8481,
+        8650
+      ],
+      "first_sentence": "预制梁试生产期间，应至少对两件梁体进行管道摩阻、锚口及喇叭口摩阻等预应力瞬时损失测试，确定预应力的实际损失，必要时应由设计单位对张拉控制应力进行调整。",
+      "line_start": 342,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.15": {
+      "clause_no": "3.3.15",
+      "node_type": "clause",
+      "title": "预施应力值以张拉力读数为主，以预应力筋伸长值做校核",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8650,
+        8729
+      ],
+      "own_text_span": [
+        8650,
+        8729
+      ],
+      "first_sentence": "预施应力值以张拉力读数为主，以预应力筋伸长值做校核。",
+      "line_start": 347,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.16": {
+      "clause_no": "3.3.16",
+      "node_type": "clause",
+      "title": "预制梁终张拉完成时应实测梁体弹性上拱，终张拉前、后在理论支距下的实测上拱值T梁、箱梁分别不宜大于 1.05 倍、1.10 倍设计计算值",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8729,
+        8806
+      ],
+      "own_text_span": [
+        8729,
+        8806
+      ],
+      "first_sentence": "预制梁终张拉完成时应实测梁体弹性上拱，终张拉前、后在理论支距下的实测上拱值T梁、箱梁分别不宜大于 1.05 倍、1.10 倍设计计算值。",
+      "line_start": 350,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.17": {
+      "clause_no": "3.3.17",
+      "node_type": "clause",
+      "title": "预制梁在终张拉时及24 h后，断丝及滑丝数量不应超过预应力钢丝总数的 0.5%，并不应处于梁的同一侧，且一束内断丝不应超过一丝",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8806,
+        8879
+      ],
+      "own_text_span": [
+        8806,
+        8879
+      ],
+      "first_sentence": "预制梁在终张拉时及24 h后，断丝及滑丝数量不应超过预应力钢丝总数的 0.5%，并不应处于梁的同一侧，且一束内断丝不应超过一丝。",
+      "line_start": 352,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.18": {
+      "clause_no": "3.3.18",
+      "node_type": "clause",
+      "title": "管道压浆要求如下",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8879,
+        9424
+      ],
+      "own_text_span": [
+        8879,
+        9424
+      ],
+      "first_sentence": "管道压浆要求如下：",
+      "line_start": 354,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.19": {
+      "clause_no": "3.3.19",
+      "node_type": "clause",
+      "title": "预制梁预应力筋封锚要求如下",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9424,
+        9643
+      ],
+      "own_text_span": [
+        9424,
+        9643
+      ],
+      "first_sentence": "预制梁预应力筋封锚要求如下：",
+      "line_start": 375,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.20": {
+      "clause_no": "3.3.20",
+      "node_type": "clause",
+      "title": "防水层保护层中纤维掺量应符合TB/T 2965 的规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9643,
+        9716
+      ],
+      "own_text_span": [
+        9643,
+        9716
+      ],
+      "first_sentence": "防水层保护层中纤维掺量应符合TB/T 2965 的规定。",
+      "line_start": 382,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.3.21": {
+      "clause_no": "3.3.21",
+      "node_type": "clause",
+      "title": "泄水管、挡水台与桥面防水层间应密封、不渗水",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9716,
+        9746
+      ],
+      "own_text_span": [
+        9716,
+        9746
+      ],
+      "first_sentence": "泄水管、挡水台与桥面防水层间应密封、不渗水。",
+      "line_start": 384,
+      "parent_title": "主要工艺技术要求",
+      "parent_first_sentence": "主要工艺技术要求"
+    },
+    "3.4": {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "质量要求",
+      "page_start": 10,
+      "page_end": 13,
+      "parent": "3",
+      "children": [
+        "3.4.1",
+        "3.4.2",
+        "3.4.3",
+        "3.4.4",
+        "3.4.5",
+        "3.4.6",
+        "3.4.7",
+        "3.4.8"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9746,
+        11965
+      ],
+      "own_text_span": [
+        9746,
+        9755
+      ],
+      "first_sentence": "质量要求",
+      "line_start": 385,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "3.4.1": {
+      "clause_no": "3.4.1",
+      "node_type": "clause",
+      "title": "混凝土强度和弹性模量应符合设计要求",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9755,
+        9780
+      ],
+      "own_text_span": [
+        9755,
+        9780
+      ],
+      "first_sentence": "混凝土强度和弹性模量应符合设计要求。",
+      "line_start": 386,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.2": {
+      "clause_no": "3.4.2",
+      "node_type": "clause",
+      "title": "管道压浆浆体性能应符合表 3的要求",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9780,
+        10354
+      ],
+      "own_text_span": [
+        9780,
+        10354
+      ],
+      "first_sentence": "管道压浆浆体性能应符合表 3的要求。",
+      "line_start": 387,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.3": {
+      "clause_no": "3.4.3",
+      "node_type": "clause",
+      "title": "梁体混凝土及封锚混凝土抗冻性试件在 200 次冻融循环后,重量损失不应超过 5%、相对动弹性模量不应低于80%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10354,
+        10471
+      ],
+      "own_text_span": [
+        10354,
+        10471
+      ],
+      "first_sentence": "梁体混凝土及封锚混凝土抗冻性试件在 200 次冻融循环后,重量损失不应超过 5%、相对动弹性模量不应低于80%。",
+      "line_start": 412,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.4": {
+      "clause_no": "3.4.4",
+      "node_type": "clause",
+      "title": "混凝土电通量不应大于 1 000 C<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10471,
+        10542
+      ],
+      "own_text_span": [
+        10471,
+        10542
+      ],
+      "first_sentence": "混凝土电通量不应大于 1 000 C<!-- page:",
+      "line_start": 415,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.5": {
+      "clause_no": "3.4.5",
+      "node_type": "clause",
+      "title": "预制梁成品的混凝土保护层厚度在90%保证率下不应小于设计值",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10542,
+        10641
+      ],
+      "own_text_span": [
+        10542,
+        10641
+      ],
+      "first_sentence": "预制梁成品的混凝土保护层厚度在90%保证率下不应小于设计值。",
+      "line_start": 422,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.6": {
+      "clause_no": "3.4.6",
+      "node_type": "clause",
+      "title": "预制梁静载弯曲抗裂安全系数不应小于1.20",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10641,
+        10670
+      ],
+      "own_text_span": [
+        10641,
+        10670
+      ],
+      "first_sentence": "预制梁静载弯曲抗裂安全系数不应小于1.20。",
+      "line_start": 424,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.7": {
+      "clause_no": "3.4.7",
+      "node_type": "clause",
+      "title": "预制梁的静载试验的静活载挠度应符合TB/T 2092的规定,并满足设计要求",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "3.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10670,
+        10715
+      ],
+      "own_text_span": [
+        10670,
+        10715
+      ],
+      "first_sentence": "预制梁的静载试验的静活载挠度应符合TB/T 2092的规定,并满足设计要求。",
+      "line_start": 425,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "3.4.8": {
+      "clause_no": "3.4.8",
+      "node_type": "clause",
+      "title": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求",
+      "page_start": 11,
+      "page_end": 13,
+      "parent": "3.4",
+      "children": [
+        "表4(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10715,
+        11965
+      ],
+      "own_text_span": [
+        10715,
+        11418
+      ],
+      "first_sentence": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求。",
+      "line_start": 426,
+      "parent_title": "质量要求",
+      "parent_first_sentence": "质量要求"
+    },
+    "表4(续)": {
+      "clause_no": "表4(续)",
+      "node_type": "table",
+      "title": "(续)项次项目质量要求说明梁跨中、梁两端的顶板顶底面、底板顶底面、两腹保护层厚度在 90%保证率下不小于设计值板内外侧面、梁两端面、3 20 点挡墙侧面和顶面各",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "3.4.8",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        11418,
+        11965
+      ],
+      "own_text_span": [
+        11418,
+        11965
+      ],
+      "first_sentence": "(续)项次项目质量要求说明梁跨中、梁两端的顶板顶底面、底板顶底面、两腹保护层厚度在 90%保证率下不小于设计值板内外侧面、梁两端面、3 20 点挡墙侧面和顶面各检查L/4、跨中、3L/4 和底板顶面平整度<10 mm/m梁两端桥面预留钢筋偏",
+      "line_start": 479,
+      "parent_title": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求",
+      "parent_first_sentence": "预制梁的外观、尺寸偏差及其他质量要求应符合表4 的要求。"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "检验方法",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7",
+        "4.8",
+        "4.9",
+        "4.10",
+        "4.11"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        11965,
+        12380
+      ],
+      "own_text_span": [
+        11965,
+        11972
+      ],
+      "first_sentence": "检验方法",
+      "line_start": 531,
+      "fixed_title": "检验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "4.1": {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "梁体外观及外形尺寸采用目视检查或仪器测量",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11972,
+        11998
+      ],
+      "own_text_span": [
+        11972,
+        11998
+      ],
+      "first_sentence": "梁体外观及外形尺寸采用目视检查或仪器测量。",
+      "line_start": 533,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.2": {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "混凝土原材料的检验按TB/T 3275 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11998,
+        12031
+      ],
+      "own_text_span": [
+        11998,
+        12031
+      ],
+      "first_sentence": "混凝土原材料的检验按TB/T 3275 规定的方法进行。",
+      "line_start": 534,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.3": {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "混凝土强度和梁体弹性模量试验按GB/T 50081规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12031,
+        12069
+      ],
+      "own_text_span": [
+        12031,
+        12069
+      ],
+      "first_sentence": "混凝土强度和梁体弹性模量试验按GB/T 50081规定的方法进行。",
+      "line_start": 535,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.4": {
+      "clause_no": "4.4",
+      "node_type": "clause",
+      "title": "混凝土抗冻性试验按 GB/T 50082 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12069,
+        12103
+      ],
+      "own_text_span": [
+        12069,
+        12103
+      ],
+      "first_sentence": "混凝土抗冻性试验按 GB/T 50082 规定的方法进行。",
+      "line_start": 536,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.5": {
+      "clause_no": "4.5",
+      "node_type": "clause",
+      "title": "混凝土电通量试验按GB/T 50082规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12103,
+        12135
+      ],
+      "own_text_span": [
+        12103,
+        12135
+      ],
+      "first_sentence": "混凝土电通量试验按GB/T 50082规定的方法进行。",
+      "line_start": 537,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.6": {
+      "clause_no": "4.6",
+      "node_type": "clause",
+      "title": "混凝土的碱含量计算按TB/T 3275 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12135,
+        12168
+      ],
+      "own_text_span": [
+        12135,
+        12168
+      ],
+      "first_sentence": "混凝土的碱含量计算按TB/T 3275 规定的方法进行。",
+      "line_start": 538,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.7": {
+      "clause_no": "4.7",
+      "node_type": "clause",
+      "title": "骨料碱活性试验按 TB/T 2922.1、TB/T 2922.3、TB/T 2922.4、TB/T 2922.5 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12168,
+        12238
+      ],
+      "own_text_span": [
+        12168,
+        12238
+      ],
+      "first_sentence": "骨料碱活性试验按 TB/T 2922.1、TB/T 2922.3、TB/T 2922.4、TB/T 2922.5 规定的方法进行。",
+      "line_start": 539,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.8": {
+      "clause_no": "4.8",
+      "node_type": "clause",
+      "title": "静载弯曲抗裂性及挠度试验按TB/T 2092 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12238,
+        12274
+      ],
+      "own_text_span": [
+        12238,
+        12274
+      ],
+      "first_sentence": "静载弯曲抗裂性及挠度试验按TB/T 2092 规定的方法进行。",
+      "line_start": 540,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.9": {
+      "clause_no": "4.9",
+      "node_type": "clause",
+      "title": "预埋金属件防腐处理试验按 TB/T 3274 及JB/T 5067 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12274,
+        12321
+      ],
+      "own_text_span": [
+        12274,
+        12321
+      ],
+      "first_sentence": "预埋金属件防腐处理试验按 TB/T 3274 及JB/T 5067 规定的方法进行。",
+      "line_start": 541,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.10": {
+      "clause_no": "4.10",
+      "node_type": "clause",
+      "title": "防水层及保护层检验按TB/T 2965 规定的方法进行",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12321,
+        12355
+      ],
+      "own_text_span": [
+        12321,
+        12355
+      ],
+      "first_sentence": "防水层及保护层检验按TB/T 2965 规定的方法进行。",
+      "line_start": 542,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "4.11": {
+      "clause_no": "4.11",
+      "node_type": "clause",
+      "title": "管道压浆材料的检验方法应符合附录B",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12355,
+        12380
+      ],
+      "own_text_span": [
+        12355,
+        12380
+      ],
+      "first_sentence": "管道压浆材料的检验方法应符合附录B。",
+      "line_start": 543,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 13,
+      "page_end": 22,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        12380,
+        18566
+      ],
+      "own_text_span": [
+        12380,
+        12388
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 545,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "检验分类原材料和配件检验分常规检验和型式检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12388,
+        12434
+      ],
+      "own_text_span": [
+        12388,
+        12434
+      ],
+      "first_sentence": "检验分类原材料和配件检验分常规检验和型式检验；",
+      "line_start": 547,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "原材料和配件检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [
+        "5.2.1",
+        "5.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12434,
+        12551
+      ],
+      "own_text_span": [
+        12434,
+        12447
+      ],
+      "first_sentence": "原材料和配件检验",
+      "line_start": 550,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "5.2.1": {
+      "clause_no": "5.2.1",
+      "node_type": "clause",
+      "title": "每批原材料或配件进场时应检查质量证明文件",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12447,
+        12521
+      ],
+      "own_text_span": [
+        12447,
+        12521
+      ],
+      "first_sentence": "每批原材料或配件进场时应检查质量证明文件。",
+      "line_start": 551,
+      "parent_title": "原材料和配件检验",
+      "parent_first_sentence": "原材料和配件检验"
+    },
+    "5.2.2": {
+      "clause_no": "5.2.2",
+      "node_type": "clause",
+      "title": "原材料和配件检验项目、检验频次应符合表5规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12521,
+        12551
+      ],
+      "own_text_span": [
+        12521,
+        12551
+      ],
+      "first_sentence": "原材料和配件检验项目、检验频次应符合表5规定。",
+      "line_start": 553,
+      "parent_title": "原材料和配件检验",
+      "parent_first_sentence": "原材料和配件检验"
+    },
+    "5.3": {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "预制梁检验预制梁出场检验和型式检验项目、检验频次应符合表6规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12551,
+        12590
+      ],
+      "own_text_span": [
+        12551,
+        12590
+      ],
+      "first_sentence": "预制梁检验预制梁出场检验和型式检验项目、检验频次应符合表6规定。",
+      "line_start": 554,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "5.4": {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "型式检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5",
+      "children": [
+        "5.4.1",
+        "5.4.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12590,
+        12735
+      ],
+      "own_text_span": [
+        12590,
+        12599
+      ],
+      "first_sentence": "型式检验",
+      "line_start": 557,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "5.4.1": {
+      "clause_no": "5.4.1",
+      "node_type": "clause",
+      "title": "有下列情况之一时，应进行型式检验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12599,
+        12712
+      ],
+      "own_text_span": [
+        12599,
+        12712
+      ],
+      "first_sentence": "有下列情况之一时，应进行型式检验：",
+      "line_start": 558,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "5.4.2": {
+      "clause_no": "5.4.2",
+      "node_type": "clause",
+      "title": "预制梁型式检验项目见表5、表6",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12712,
+        12735
+      ],
+      "own_text_span": [
+        12712,
+        12735
+      ],
+      "first_sentence": "预制梁型式检验项目见表5、表6。",
+      "line_start": 564,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "5.5": {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "page_start": 13,
+      "page_end": 22,
+      "parent": "5",
+      "children": [
+        "表5",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表5(续)",
+        "表6",
+        "表6(续)"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12735,
+        18566
+      ],
+      "own_text_span": [
+        12735,
+        12880
+      ],
+      "first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验：",
+      "line_start": 565,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "表5": {
+      "clause_no": "表5",
+      "node_type": "table",
+      "title": "预制梁原材料和配件检验项目和检验频次序号项目常规检验型式检验比表面积凝结时间安定性强度每批散装水泥不大于 500 t或烧失量袋装水泥不大于200 t的同厂任何新",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12880,
+        13361
+      ],
+      "own_text_span": [
+        12880,
+        13361
+      ],
+      "first_sentence": "预制梁原材料和配件检验项目和检验频次序号项目常规检验型式检验比表面积凝结时间安定性强度每批散装水泥不大于 500 t或烧失量袋装水泥不大于200 t的同厂任何新选货源或使用同厂家、1 水泥游离 CaO 含量家、同品种、同编号、同出厂日同规格",
+      "line_start": 577,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    "表5(续)": {
+      "clause_no": "表5(续)",
+      "node_type": "table",
+      "title": "(续)序号项目常规检验型式检验pH值不溶物含量可溶物含量任何新水源或同一水源的涨4 养护水拌和及硫酸盐含量氯化物含量水季节或使用同一水源达12个月者碱含量凝结时",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13361,
+        13909
+      ],
+      "own_text_span": [
+        13361,
+        13909
+      ],
+      "first_sentence": "(续)序号项目常规检验型式检验pH值不溶物含量可溶物含量任何新水源或同一水源的涨4 养护水拌和及硫酸盐含量氯化物含量水季节或使用同一水源达12个月者碱含量凝结时间差抗压强度比（28d)减水率泌水率比压力泌水率比含气量抗压强度比任何新选货源或",
+      "line_start": 623,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    "表6": {
+      "clause_no": "表6",
+      "node_type": "table",
+      "title": "预制梁出场检验和型式检验项目和检验频次| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 1 | 模板安装 |  ",
+      "page_start": 21,
+      "page_end": 22,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17084,
+        17577
+      ],
+      "own_text_span": [
+        17084,
+        17577
+      ],
+      "first_sentence": "预制梁出场检验和型式检验项目和检验频次| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 1 | 模板安装 |  | 每次模板拼装 |  ||  | 端模板预留孔偏离设计位置 |  | 每个预留",
+      "line_start": 973,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    "表6(续)": {
+      "clause_no": "表6(续)",
+      "node_type": "table",
+      "title": "(续)| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 13 |  | 升温速度 | 每 60 min 一次 |",
+      "page_start": 22,
+      "page_end": 22,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17577,
+        18566
+      ],
+      "own_text_span": [
+        17577,
+        18566
+      ],
+      "first_sentence": "(续)| 序号 |  | 检验项目 |  | 检验频次 ||---|---|---|---|---|| 13 |  | 升温速度 | 每 60 min 一次 |  || 14 | 蒸养 | 恒温时梁体芯部混凝土温度 | 每 60 min 一",
+      "line_start": 998,
+      "parent_title": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验",
+      "parent_first_sentence": "静载弯曲试验当有下列情况时，应进行静载弯曲抗裂性及挠度试验："
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "标志与制造技术证明书",
+      "page_start": 22,
+      "page_end": 23,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18566,
+        18740
+      ],
+      "own_text_span": [
+        18566,
+        18580
+      ],
+      "first_sentence": "标志与制造技术证明书",
+      "line_start": 1050,
+      "fixed_title": "标志与制造技术证明书",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "检验合格后的预制梁，应出具制造技术证明书，制造技术证明书格式参见附录C19<!-- page",
+      "page_start": 22,
+      "page_end": 23,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18580,
+        18668
+      ],
+      "own_text_span": [
+        18580,
+        18668
+      ],
+      "first_sentence": "检验合格后的预制梁，应出具制造技术证明书，制造技术证明书格式参见附录C19<!-- page:",
+      "line_start": 1052,
+      "parent_title": "标志与制造技术证明书",
+      "parent_first_sentence": "标志与制造技术证明书"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "预制梁均应设置桥牌",
+      "page_start": 23,
+      "page_end": 23,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18668,
+        18740
+      ],
+      "own_text_span": [
+        18668,
+        18740
+      ],
+      "first_sentence": "预制梁均应设置桥牌。",
+      "line_start": 1060,
+      "parent_title": "标志与制造技术证明书",
+      "parent_first_sentence": "标志与制造技术证明书"
+    },
+    "7": {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "储存及运输",
+      "page_start": 23,
+      "page_end": 24,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18740,
+        18916
+      ],
+      "own_text_span": [
+        18740,
+        18749
+      ],
+      "first_sentence": "储存及运输",
+      "line_start": 1063,
+      "fixed_title": "储存及运输",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "7.1": {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "预制梁在制梁场内运输、存梁及出场装运时,梁端容许悬出长度应符合设计要求",
+      "page_start": 23,
+      "page_end": 23,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18749,
+        18790
+      ],
+      "own_text_span": [
+        18749,
+        18790
+      ],
+      "first_sentence": "预制梁在制梁场内运输、存梁及出场装运时,梁端容许悬出长度应符合设计要求。",
+      "line_start": 1065,
+      "parent_title": "储存及运输",
+      "parent_first_sentence": "储存及运输"
+    },
+    "7.2": {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "预制箱梁在制梁场内运输、起落梁和出场装运、落梁均应采用联动液压装置或三点平面支撑方式不平整量(两对角支点高程之和的差)不应超过 2 mm",
+      "page_start": 23,
+      "page_end": 24,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18790,
+        18916
+      ],
+      "own_text_span": [
+        18790,
+        18916
+      ],
+      "first_sentence": "预制箱梁在制梁场内运输、起落梁和出场装运、落梁均应采用联动液压装置或三点平面支撑方式不平整量(两对角支点高程之和的差)不应超过 2 mm。",
+      "line_start": 1066,
+      "parent_title": "储存及运输",
+      "parent_first_sentence": "储存及运输"
+    },
+    "附录A": {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1",
+      "page_start": 24,
+      "page_end": 25,
+      "parent": null,
+      "children": [
+        "表A.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18916,
+        20107
+      ],
+      "own_text_span": [
+        18916,
+        18977
+      ],
+      "first_sentence": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1。",
+      "line_start": 1077,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "表A.1": {
+      "clause_no": "表A.1",
+      "node_type": "table",
+      "title": "预制后张法预应力混凝土简支梁混凝土试件数量桥面保护层梁体混凝土梁体混凝土封锚混凝土混凝土强度试件强度试件弹性模量试件强度试件试件种类|  |  |  |  | ",
+      "page_start": 24,
+      "page_end": 25,
+      "parent": "附录A",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18977,
+        20107
+      ],
+      "own_text_span": [
+        18977,
+        20107
+      ],
+      "first_sentence": "预制后张法预应力混凝土简支梁混凝土试件数量桥面保护层梁体混凝土梁体混凝土封锚混凝土混凝土强度试件强度试件弹性模量试件强度试件试件种类|  |  |  |  |  | 标准养护 |  |  | 标准养护 |  |  |  |  |  ||--",
+      "line_start": 1083,
+      "parent_title": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1",
+      "parent_first_sentence": "（规范性附录）预制后张法预应力混凝土简支梁试件数量预制后张法预应力混凝土简支梁混凝土试件数量见表A.1。"
+    },
+    "附录B": {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "（规范性附录）管道压浆材料试验方法B.1浆体制备管道压浆料试验时,称取 3 kg 压浆料粉剂,放人搅拌锅中,倒人80%的拌合水，慢速搅拌 2 min,搅拌均匀后",
+      "page_start": 25,
+      "page_end": 31,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        20107,
+        23108
+      ],
+      "own_text_span": [
+        20107,
+        23108
+      ],
+      "first_sentence": "（规范性附录）管道压浆材料试验方法B.1浆体制备管道压浆料试验时,称取 3 kg 压浆料粉剂,放人搅拌锅中,倒人80%的拌合水，慢速搅拌 2 min,搅拌均匀后，快速搅拌 1 min;",
+      "line_start": 1131,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录C": {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "（资料性附录）制造技术证明书示例图C.1～图 C.5 给出了制造技术证明书的示例许可证号产品编号制造日期生产许可 QS 标志XXX制梁厂 (场)铁路后张法预应力",
+      "page_start": 31,
+      "page_end": 35,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        23108,
+        26808
+      ],
+      "own_text_span": [
+        23108,
+        26808
+      ],
+      "first_sentence": "（资料性附录）制造技术证明书示例图C.1～图 C.5 给出了制造技术证明书的示例许可证号产品编号制造日期生产许可 QS 标志XXX制梁厂 (场)铁路后张法预应力混凝土简支梁制造技术证明书桥梁跨度：",
+      "line_start": 1350,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    }
+  }
+}

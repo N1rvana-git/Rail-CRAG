@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "E-V2-001",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-002",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-003",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-004",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-005",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-006",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-007",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-008",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-009",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-010",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-011",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-012",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-013",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-014",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-015",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-016",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-017",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-018",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-019",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-020",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-021",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-022",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-023",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-024",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-025",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-026",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-027",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-028",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-029",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-030",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-031",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-032",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-033",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-034",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-035",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-036",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-037",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-038",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-039",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-040",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-041",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-042",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-043",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-044",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-045",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-046",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-047",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-048",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-049",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-050",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-051",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-052",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-053",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-054",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-055",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-056",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-057",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-058",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-059",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-060",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-061",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-062",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-063",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-064",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-065",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-066",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-067",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-068",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-069",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-070",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-071",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-072",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-073",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-074",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-075",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-076",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-077",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-078",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-079",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-080",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-081",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-082",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-083",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-084",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-085",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-086",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-087",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-088",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-089",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-090",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-091",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-092",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: no clause expected (cover/metadata question)"
+  },
+  {
+    "id": "E-V2-093",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-094",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-095",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-096",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-097",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-098",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-099",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-100",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-101",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-102",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-103",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-104",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-105",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-106",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-107",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-108",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-109",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-110",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-111",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-112",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-113",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-114",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-115",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-116",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-117",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-118",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-119",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-120",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-121",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-122",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": "N/A: negative item, no expected answer by design"
+  },
+  {
+    "id": "E-V2-123",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-124",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-125",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-126",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-127",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-128",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-129",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  },
+  {
+    "id": "E-V2-130",
+    "clause_match": true,
+    "page_match": true,
+    "answer_match": true,
+    "condition_fields_ok": true,
+    "needs_review": false,
+    "issue": ""
+  }
+]

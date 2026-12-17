@@ -1,0 +1,325 @@
+{
+  "standard_no": "GB/T 2585-2021",
+  "table_no": "表6",
+  "title": "热轧钢轨的力学性能",
+  "page": 11,
+  "source_file": "markdown/GB-T2585-2021.md",
+  "caption": "表6 热轧钢轨的力学性能",
+  "clause_no": "7.4.1",
+  "clause_path": [
+    "7",
+    "7.4",
+    "7.4.1"
+  ],
+  "column_dimensions": [
+    {
+      "label": "列",
+      "values": [
+        "牌号",
+        "抗拉强度（Rm）/N/mm²",
+        "断后伸长率ᵃ（A）/%",
+        "轨头顶面中心线硬度（HBW10/3000）/HBW"
+      ]
+    }
+  ],
+  "row_dimensions": [
+    {
+      "label": "项目",
+      "values": [
+        "U71Mn",
+        "U75V",
+        "U77MnCr",
+        "U78CrV",
+        "U76CrRE"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "row": "U71Mn",
+      "row_idx": 1,
+      "col": "牌号",
+      "col_idx": 1,
+      "value": "U71Mn",
+      "unit": "",
+      "comparator": "=",
+      "raw": "U71Mn",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U71Mn",
+      "row_idx": 1,
+      "col": "抗拉强度（Rm）/N/mm²",
+      "col_idx": 2,
+      "value": "≥880",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥880",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U71Mn",
+      "row_idx": 1,
+      "col": "断后伸长率ᵃ（A）/%",
+      "col_idx": 3,
+      "value": "≥10",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥10",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U71Mn",
+      "row_idx": 1,
+      "col": "轨头顶面中心线硬度（HBW10/3000）/HBW",
+      "col_idx": 4,
+      "value": "260～300",
+      "unit": "HBW",
+      "comparator": "range",
+      "raw": "range260～300 HBW",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "260",
+      "upper_bound": "300",
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U75V",
+      "row_idx": 2,
+      "col": "牌号",
+      "col_idx": 1,
+      "value": "U75V",
+      "unit": "",
+      "comparator": "=",
+      "raw": "U75V",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U75V",
+      "row_idx": 2,
+      "col": "抗拉强度（Rm）/N/mm²",
+      "col_idx": 2,
+      "value": "≥980",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥980",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U75V",
+      "row_idx": 2,
+      "col": "断后伸长率ᵃ（A）/%",
+      "col_idx": 3,
+      "value": "≥10",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥10",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U75V",
+      "row_idx": 2,
+      "col": "轨头顶面中心线硬度（HBW10/3000）/HBW",
+      "col_idx": 4,
+      "value": "280～320",
+      "unit": "HBW",
+      "comparator": "range",
+      "raw": "range280～320 HBW",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "280",
+      "upper_bound": "320",
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U77MnCr",
+      "row_idx": 3,
+      "col": "牌号",
+      "col_idx": 1,
+      "value": "U77MnCr",
+      "unit": "",
+      "comparator": "=",
+      "raw": "U77MnCr",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U77MnCr",
+      "row_idx": 3,
+      "col": "抗拉强度（Rm）/N/mm²",
+      "col_idx": 2,
+      "value": "≥980",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥980",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U77MnCr",
+      "row_idx": 3,
+      "col": "断后伸长率ᵃ（A）/%",
+      "col_idx": 3,
+      "value": "≥9",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥9",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U77MnCr",
+      "row_idx": 3,
+      "col": "轨头顶面中心线硬度（HBW10/3000）/HBW",
+      "col_idx": 4,
+      "value": "290～330",
+      "unit": "HBW",
+      "comparator": "range",
+      "raw": "range290～330 HBW",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "290",
+      "upper_bound": "330",
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U78CrV",
+      "row_idx": 4,
+      "col": "牌号",
+      "col_idx": 1,
+      "value": "U78CrV",
+      "unit": "",
+      "comparator": "=",
+      "raw": "U78CrV",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U78CrV",
+      "row_idx": 4,
+      "col": "抗拉强度（Rm）/N/mm²",
+      "col_idx": 2,
+      "value": "≥1 080",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥1 080",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U78CrV",
+      "row_idx": 4,
+      "col": "断后伸长率ᵃ（A）/%",
+      "col_idx": 3,
+      "value": "≥9",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥9",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U78CrV",
+      "row_idx": 4,
+      "col": "轨头顶面中心线硬度（HBW10/3000）/HBW",
+      "col_idx": 4,
+      "value": "310～360",
+      "unit": "HBW",
+      "comparator": "range",
+      "raw": "range310～360 HBW",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "310",
+      "upper_bound": "360",
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U76CrRE",
+      "row_idx": 5,
+      "col": "牌号",
+      "col_idx": 1,
+      "value": "U76CrRE",
+      "unit": "",
+      "comparator": "=",
+      "raw": "U76CrRE",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U76CrRE",
+      "row_idx": 5,
+      "col": "抗拉强度（Rm）/N/mm²",
+      "col_idx": 2,
+      "value": "≥1 080",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥1 080",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U76CrRE",
+      "row_idx": 5,
+      "col": "断后伸长率ᵃ（A）/%",
+      "col_idx": 3,
+      "value": "≥9",
+      "unit": "",
+      "comparator": "=",
+      "raw": "≥9",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "U76CrRE",
+      "row_idx": 5,
+      "col": "轨头顶面中心线硬度（HBW10/3000）/HBW",
+      "col_idx": 4,
+      "value": "310～360",
+      "unit": "HBW",
+      "comparator": "range",
+      "raw": "range310～360 HBW",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "310",
+      "upper_bound": "360",
+      "verified_against": "PDF p11 人工目视"
+    }
+  ],
+  "footnotes": [
+    {
+      "text": "若在热锯样轨上取样检验力学性能时，断后伸长率A的试验结果可比规定值降低1%（绝对值）。",
+      "applies_to": [
+        "断后伸长率"
+      ]
+    }
+  ],
+  "row_conditions": [
+    "热轧钢轨牌号"
+  ],
+  "ocr_source": "markdown",
+  "continues": null,
+  "continued_by": null,
+  "ocr_notes": "按 PDF p11 目视核对。",
+  "group": ""
+}

@@ -1,0 +1,4672 @@
+{
+  "standard_no": "GB/T 16904.2-2025",
+  "source_file": "markdown/GB-T16904.2-2025.md",
+  "body_start_offset": 2270,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2270,
+        2366
+      ],
+      "own_text_span": [
+        2270,
+        2366
+      ],
+      "first_sentence": "范围本文件规定了标准轨距铁路机车车辆限界检查装置的分类、技术要求、检验规则、标志和包装，描述了相应的试验方法本文件适用于标准轨距铁路机车车辆限界检查装置（以下简称“检查装置”）。",
+      "line_start": 131,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2366,
+        2960
+      ],
+      "own_text_span": [
+        2366,
+        2960
+      ],
+      "first_sentence": "规范性引用文件下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。",
+      "line_start": 137,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2960,
+        3413
+      ],
+      "own_text_span": [
+        2960,
+        3000
+      ],
+      "first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。",
+      "line_start": 153,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "轨平面坐标系rail plane coordinate system在检查装置处以轨平面为基准建立起来的坐标系",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3000,
+        3135
+      ],
+      "own_text_span": [
+        3000,
+        3135
+      ],
+      "first_sentence": "轨平面坐标系rail plane coordinate system在检查装置处以轨平面为基准建立起来的坐标系。",
+      "line_start": 156,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "横向尺寸horizontal size检查装置工作点至轨面中垂线的距离",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3135,
+        3177
+      ],
+      "own_text_span": [
+        3135,
+        3177
+      ],
+      "first_sentence": "横向尺寸horizontal size检查装置工作点至轨面中垂线的距离。",
+      "line_start": 161,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "垂向尺寸vertical size检查装置工作点至轨面的距离",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3177,
+        3214
+      ],
+      "own_text_span": [
+        3177,
+        3214
+      ],
+      "first_sentence": "垂向尺寸vertical size检查装置工作点至轨面的距离。",
+      "line_start": 164,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "测量坐标系measuring coordinate system由两台经纬仪（A和B)通过精确互相瞄准建立的坐标系",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3214,
+        3413
+      ],
+      "own_text_span": [
+        3214,
+        3413
+      ],
+      "first_sentence": "测量坐标系measuring coordinate system由两台经纬仪（A和B)通过精确互相瞄准建立的坐标系。",
+      "line_start": 167,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "分类",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3413,
+        3535
+      ],
+      "own_text_span": [
+        3413,
+        3535
+      ],
+      "first_sentence": "分类检查装置按照测量方式分为：",
+      "line_start": 178,
+      "fixed_title": "分类",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 8,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10",
+        "5.11",
+        "5.12",
+        "5.13",
+        "5.14"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3535,
+        6051
+      ],
+      "own_text_span": [
+        3535,
+        3543
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 184,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "工作条件检查装置在下列环境下应可靠工作",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3543,
+        3644
+      ],
+      "own_text_span": [
+        3543,
+        3644
+      ],
+      "first_sentence": "工作条件检查装置在下列环境下应可靠工作：",
+      "line_start": 186,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "总体要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [
+        "5.2.1",
+        "5.2.2",
+        "5.2.3",
+        "5.2.4",
+        "5.2.5",
+        "5.2.6"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3644,
+        3978
+      ],
+      "own_text_span": [
+        3644,
+        3654
+      ],
+      "first_sentence": "总体要求",
+      "line_start": 195,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.2.1",
+      "node_type": "clause",
+      "title": "检查装置的工作轮廓尺寸不应小于GB146.1一2020规定的机车车辆限界，允许偏差、误差应符合5.12 规定,结构的固定部分尺寸应符合GB 146.2一2020",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3654,
+        3753
+      ],
+      "own_text_span": [
+        3654,
+        3753
+      ],
+      "first_sentence": "检查装置的工作轮廓尺寸不应小于GB146.1一2020规定的机车车辆限界，允许偏差、误差应符合5.12 规定,结构的固定部分尺寸应符合GB 146.2一2020 中建限-2 的规定。",
+      "line_start": 197,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    {
+      "clause_no": "5.2.2",
+      "node_type": "clause",
+      "title": "检查装置应具有刚性基础",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3753,
+        3772
+      ],
+      "own_text_span": [
+        3753,
+        3772
+      ],
+      "first_sentence": "检查装置应具有刚性基础。",
+      "line_start": 199,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    {
+      "clause_no": "5.2.3",
+      "node_type": "clause",
+      "title": "检查装置上部不应安装在供电接触线的下方",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3772,
+        3799
+      ],
+      "own_text_span": [
+        3772,
+        3799
+      ],
+      "first_sentence": "检查装置上部不应安装在供电接触线的下方。",
+      "line_start": 200,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    {
+      "clause_no": "5.2.4",
+      "node_type": "clause",
+      "title": "限界规顶部应设平台、栏杆、上下平台的扶梯等保证作业安全的设施，以便工作时观察车上部、顶部情况及量值传递测量操作",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3799,
+        3863
+      ],
+      "own_text_span": [
+        3799,
+        3863
+      ],
+      "first_sentence": "限界规顶部应设平台、栏杆、上下平台的扶梯等保证作业安全的设施，以便工作时观察车上部、顶部情况及量值传递测量操作。",
+      "line_start": 201,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    {
+      "clause_no": "5.2.5",
+      "node_type": "clause",
+      "title": "限界规的下部规应设一组或多组,设多组时各下部规之间的距离不应小于 4 m",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3863,
+        3907
+      ],
+      "own_text_span": [
+        3863,
+        3907
+      ],
+      "first_sentence": "限界规的下部规应设一组或多组,设多组时各下部规之间的距离不应小于 4 m。",
+      "line_start": 203,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    {
+      "clause_no": "5.2.6",
+      "node_type": "clause",
+      "title": "限界仪应具有检测显示、记录管理系统",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3907,
+        3978
+      ],
+      "own_text_span": [
+        3907,
+        3978
+      ],
+      "first_sentence": "限界仪应具有检测显示、记录管理系统。",
+      "line_start": 204,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "一般要求",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.3.1",
+        "5.3.2",
+        "5.3.3",
+        "5.3.4",
+        "5.3.5",
+        "5.3.6"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3978,
+        4499
+      ],
+      "own_text_span": [
+        3978,
+        3988
+      ],
+      "first_sentence": "一般要求",
+      "line_start": 207,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.3.1",
+      "node_type": "clause",
+      "title": "检查装置钢结构框架应全部除锈并涂防锈底漆，面漆宜为黄色耐候漆",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3988,
+        4057
+      ],
+      "own_text_span": [
+        3988,
+        4057
+      ],
+      "first_sentence": "检查装置钢结构框架应全部除锈并涂防锈底漆，面漆宜为黄色耐候漆；",
+      "line_start": 209,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "5.3.2",
+      "node_type": "clause",
+      "title": "限界规上、下部规表面涂层应完好，各叶板的工作面应光滑，不应有毛刺、锈蚀、碰伤等外观缺陷，不应有影响计量性能的其他缺陷",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4057,
+        4124
+      ],
+      "own_text_span": [
+        4057,
+        4124
+      ],
+      "first_sentence": "限界规上、下部规表面涂层应完好，各叶板的工作面应光滑，不应有毛刺、锈蚀、碰伤等外观缺陷，不应有影响计量性能的其他缺陷。",
+      "line_start": 211,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "5.3.3",
+      "node_type": "clause",
+      "title": "限界规上部规叶板两面，活动工作台侧面、扶梯侧面等处涂反八字黑黄相间（间距60 mm～100 mm)警戒色线",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4124,
+        4211
+      ],
+      "own_text_span": [
+        4124,
+        4211
+      ],
+      "first_sentence": "限界规上部规叶板两面，活动工作台侧面、扶梯侧面等处涂反八字黑黄相间（间距60 mm～100 mm)警戒色线。",
+      "line_start": 213,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "5.3.4",
+      "node_type": "clause",
+      "title": "限界规应安装在稳固的基础上，活动部分的作用应平稳、无松动及卡滞现象，各结构间连接应牢固可靠",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4211,
+        4312
+      ],
+      "own_text_span": [
+        4211,
+        4312
+      ],
+      "first_sentence": "限界规应安装在稳固的基础上，活动部分的作用应平稳、无松动及卡滞现象，各结构间连接应牢固可靠。",
+      "line_start": 215,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "5.3.5",
+      "node_type": "clause",
+      "title": "限界规处于最小轮廓时各叶板之间的间隙不应大于 5 mm，各叶板应转动灵活，不应接触",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4312,
+        4415
+      ],
+      "own_text_span": [
+        4312,
+        4415
+      ],
+      "first_sentence": "限界规处于最小轮廓时各叶板之间的间隙不应大于 5 mm，各叶板应转动灵活，不应接触。",
+      "line_start": 218,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "5.3.6",
+      "node_type": "clause",
+      "title": "限界仪垂向尺寸、横向尺寸显示分辨力不应大于 0.1 mm",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4415,
+        4499
+      ],
+      "own_text_span": [
+        4415,
+        4499
+      ],
+      "first_sentence": "限界仪垂向尺寸、横向尺寸显示分辨力不应大于 0.1 mm。",
+      "line_start": 221,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "检查区段线路",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.4.1",
+        "5.4.2",
+        "5.4.3",
+        "5.4.4",
+        "5.4.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4499,
+        4642
+      ],
+      "own_text_span": [
+        4499,
+        4510
+      ],
+      "first_sentence": "检查区段线路",
+      "line_start": 229,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.4.1",
+      "node_type": "clause",
+      "title": "小于1个被检车辆长度，",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4510,
+        4528
+      ],
+      "own_text_span": [
+        4510,
+        4528
+      ],
+      "first_sentence": "小于1个被检车辆长度，",
+      "line_start": 230,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    {
+      "clause_no": "5.4.2",
+      "node_type": "clause",
+      "title": "轨距不应超过（1 435士1.0）mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4528,
+        4555
+      ],
+      "own_text_span": [
+        4528,
+        4555
+      ],
+      "first_sentence": "轨距不应超过（1 435士1.0）mm。",
+      "line_start": 232,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    {
+      "clause_no": "5.4.3",
+      "node_type": "clause",
+      "title": "超高不应超过士3.0 mm,超高变化量不应大于1.0 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4555,
+        4592
+      ],
+      "own_text_span": [
+        4555,
+        4592
+      ],
+      "first_sentence": "超高不应超过士3.0 mm,超高变化量不应大于1.0 mm。",
+      "line_start": 233,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    {
+      "clause_no": "5.4.4",
+      "node_type": "clause",
+      "title": "钢轨横向直线度和垂向直线度公差为 2.0 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4592,
+        4623
+      ],
+      "own_text_span": [
+        4592,
+        4623
+      ],
+      "first_sentence": "钢轨横向直线度和垂向直线度公差为 2.0 mm。",
+      "line_start": 234,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    {
+      "clause_no": "5.4.5",
+      "node_type": "clause",
+      "title": "线路的坡度不应大于 1%",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4623,
+        4642
+      ],
+      "own_text_span": [
+        4623,
+        4642
+      ],
+      "first_sentence": "线路的坡度不应大于 1%",
+      "line_start": 235,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "检查区段线路的护轨",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.5.1",
+        "5.5.2",
+        "5.5.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4642,
+        4760
+      ],
+      "own_text_span": [
+        4642,
+        4656
+      ],
+      "first_sentence": "检查区段线路的护轨",
+      "line_start": 236,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.5.1",
+      "node_type": "clause",
+      "title": "检查区段线路钢轨内侧应安装护轨",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4656,
+        4679
+      ],
+      "own_text_span": [
+        4656,
+        4679
+      ],
+      "first_sentence": "检查区段线路钢轨内侧应安装护轨。",
+      "line_start": 237,
+      "parent_title": "检查区段线路的护轨",
+      "parent_first_sentence": "检查区段线路的护轨"
+    },
+    {
+      "clause_no": "5.5.2",
+      "node_type": "clause",
+      "title": "护轨轮缘槽宽度不应超过 42.5 mm～44.5 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4679,
+        4714
+      ],
+      "own_text_span": [
+        4679,
+        4714
+      ],
+      "first_sentence": "护轨轮缘槽宽度不应超过 42.5 mm～44.5 mm。",
+      "line_start": 238,
+      "parent_title": "检查区段线路的护轨",
+      "parent_first_sentence": "检查区段线路的护轨"
+    },
+    {
+      "clause_no": "5.5.3",
+      "node_type": "clause",
+      "title": "护轨两端导向角应在20°～25°",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4714,
+        4760
+      ],
+      "own_text_span": [
+        4714,
+        4760
+      ],
+      "first_sentence": "护轨两端导向角应在20°～25°。",
+      "line_start": 239,
+      "parent_title": "检查区段线路的护轨",
+      "parent_first_sentence": "检查区段线路的护轨"
+    },
+    {
+      "clause_no": "5.6",
+      "node_type": "clause",
+      "title": "地基及框架",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.6.1",
+        "5.6.2",
+        "5.6.3",
+        "5.6.4",
+        "5.6.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4760,
+        4972
+      ],
+      "own_text_span": [
+        4760,
+        4770
+      ],
+      "first_sentence": "地基及框架",
+      "line_start": 240,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.6.1",
+      "node_type": "clause",
+      "title": "钢结构框架由立柱、横梁等部件组成一体，应具有满足使用要求的刚度和强度",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4770,
+        4812
+      ],
+      "own_text_span": [
+        4770,
+        4812
+      ],
+      "first_sentence": "钢结构框架由立柱、横梁等部件组成一体，应具有满足使用要求的刚度和强度。",
+      "line_start": 241,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    {
+      "clause_no": "5.6.2",
+      "node_type": "clause",
+      "title": "立柱和横梁全长内直线度公差为 3.5 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4812,
+        4841
+      ],
+      "own_text_span": [
+        4812,
+        4841
+      ],
+      "first_sentence": "立柱和横梁全长内直线度公差为 3.5 mm。",
+      "line_start": 242,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    {
+      "clause_no": "5.6.3",
+      "node_type": "clause",
+      "title": "立柱应安装在混凝土基础上",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4841,
+        4861
+      ],
+      "own_text_span": [
+        4841,
+        4861
+      ],
+      "first_sentence": "立柱应安装在混凝土基础上。",
+      "line_start": 243,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    {
+      "clause_no": "5.6.4",
+      "node_type": "clause",
+      "title": "混凝土地基应平整,基础面应低于轨面 15 mm～20 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4861,
+        4898
+      ],
+      "own_text_span": [
+        4861,
+        4898
+      ],
+      "first_sentence": "混凝土地基应平整,基础面应低于轨面 15 mm～20 mm。",
+      "line_start": 244,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    {
+      "clause_no": "5.6.5",
+      "node_type": "clause",
+      "title": "限界规上部规框架应关于竖直轴对称,两条对角线差不应大于 5 mm，,框架的立柱、横梁分别与钢轨平面的垂直度、平行度公差为 5 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4898,
+        4972
+      ],
+      "own_text_span": [
+        4898,
+        4972
+      ],
+      "first_sentence": "限界规上部规框架应关于竖直轴对称,两条对角线差不应大于 5 mm，,框架的立柱、横梁分别与钢轨平面的垂直度、平行度公差为 5 mm。",
+      "line_start": 245,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    {
+      "clause_no": "5.7",
+      "node_type": "clause",
+      "title": "测量或工作范围限界规的各叶板、镶块调整或工作范围应能满足机车车辆限界最大轮廓折线到最小轮廓折线的检查需要",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4972,
+        5067
+      ],
+      "own_text_span": [
+        4972,
+        5067
+      ],
+      "first_sentence": "测量或工作范围限界规的各叶板、镶块调整或工作范围应能满足机车车辆限界最大轮廓折线到最小轮廓折线的检查需要。",
+      "line_start": 247,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.8",
+      "node_type": "clause",
+      "title": "限界规工作面表面粗糙度限界规叶板工作面的表面粗糙度为 MRR Ra12.5 μm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5067,
+        5140
+      ],
+      "own_text_span": [
+        5067,
+        5140
+      ],
+      "first_sentence": "限界规工作面表面粗糙度限界规叶板工作面的表面粗糙度为 MRR Ra12.5 μm。",
+      "line_start": 251,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.9",
+      "node_type": "clause",
+      "title": "限界规叶板直线度各叶板平面度公差为 1.0 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5140,
+        5212
+      ],
+      "own_text_span": [
+        5140,
+        5212
+      ],
+      "first_sentence": "限界规叶板直线度各叶板平面度公差为 1.0 mm。",
+      "line_start": 253,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.10",
+      "node_type": "clause",
+      "title": "限界规叶板复位误差",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5212,
+        5228
+      ],
+      "own_text_span": [
+        5212,
+        5228
+      ],
+      "first_sentence": "限界规叶板复位误差",
+      "line_start": 256,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.11",
+      "node_type": "clause",
+      "title": "工作平面与线路中心线的垂直度检查装置距轨面高350 mm 以上工作平面与线路中心线的垂直度不应大于 30.0 mm，距轨面高350 mm 以下工作平面与线路中心",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5228,
+        5333
+      ],
+      "own_text_span": [
+        5228,
+        5333
+      ],
+      "first_sentence": "工作平面与线路中心线的垂直度检查装置距轨面高350 mm 以上工作平面与线路中心线的垂直度不应大于 30.0 mm，距轨面高350 mm 以下工作平面与线路中心线的垂直度不应大于 3.0 mm。",
+      "line_start": 258,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.12",
+      "node_type": "clause",
+      "title": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "5",
+      "children": [
+        "表1"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5333,
+        5704
+      ],
+      "own_text_span": [
+        5333,
+        5495
+      ],
+      "first_sentence": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定。",
+      "line_start": 261,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "表1",
+      "node_type": "table",
+      "title": "限界规工作尺寸允许偏差单位为毫米部位允许偏差上部规垂向尺寸4.0～0上部规横向尺寸2.0～+0.5下部规垂向尺寸±0.7下部规横向尺寸±1.3表 2限界仪示值误",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5495,
+        5704
+      ],
+      "own_text_span": [
+        5495,
+        5704
+      ],
+      "first_sentence": "限界规工作尺寸允许偏差单位为毫米部位允许偏差上部规垂向尺寸4.0～0上部规横向尺寸2.0～+0.5下部规垂向尺寸±0.7下部规横向尺寸±1.3表 2限界仪示值误差要求单位为毫米部位最大允许误差距轨面高350 mm以上部分垂向尺寸0～4.0距",
+      "line_start": 272,
+      "parent_title": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定",
+      "parent_first_sentence": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定。"
+    },
+    {
+      "clause_no": "5.13",
+      "node_type": "clause",
+      "title": "电源适应性检查装置电气装置在额定电压的（90%～110%）时应正常工作，且限界仪测量误差应符合表2规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5704,
+        5765
+      ],
+      "own_text_span": [
+        5704,
+        5765
+      ],
+      "first_sentence": "电源适应性检查装置电气装置在额定电压的（90%～110%）时应正常工作，且限界仪测量误差应符合表2规定。",
+      "line_start": 289,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.14",
+      "node_type": "clause",
+      "title": "环境适应性",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5",
+      "children": [
+        "5.14.1",
+        "5.14.2",
+        "5.14.3",
+        "5.14.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5765,
+        6051
+      ],
+      "own_text_span": [
+        5765,
+        5777
+      ],
+      "first_sentence": "环境适应性",
+      "line_start": 293,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "5.14.1",
+      "node_type": "clause",
+      "title": "将检查装置电气装置关机,将常温型放置于一10℃，低温型放置于一30℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化量不应超过士0.1 mm",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5777,
+        5864
+      ],
+      "own_text_span": [
+        5777,
+        5864
+      ],
+      "first_sentence": "将检查装置电气装置关机,将常温型放置于一10℃，低温型放置于一30℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化量不应超过士0.1 mm。",
+      "line_start": 295,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    {
+      "clause_no": "5.14.2",
+      "node_type": "clause",
+      "title": "将检查装置电气装置开机,将常温型放置于十60℃，低温型放置于十50℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化不应超过士0.1 mm",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5864,
+        5950
+      ],
+      "own_text_span": [
+        5864,
+        5950
+      ],
+      "first_sentence": "将检查装置电气装置开机,将常温型放置于十60℃，低温型放置于十50℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化不应超过士0.1 mm。",
+      "line_start": 297,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    {
+      "clause_no": "5.14.3",
+      "node_type": "clause",
+      "title": "将检查装置关机,放置于40 ℃、相对湿度 90%的环境条件下 2 d后应正常工作",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5950,
+        5999
+      ],
+      "own_text_span": [
+        5950,
+        5999
+      ],
+      "first_sentence": "将检查装置关机,放置于40 ℃、相对湿度 90%的环境条件下 2 d后应正常工作。",
+      "line_start": 299,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    {
+      "clause_no": "5.14.4",
+      "node_type": "clause",
+      "title": "检查装置电气装置的电磁兼容性应符合GB/T 18268.1一2010 中表 2的规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5999,
+        6051
+      ],
+      "own_text_span": [
+        5999,
+        6051
+      ],
+      "first_sentence": "检查装置电气装置的电磁兼容性应符合GB/T 18268.1一2010 中表 2的规定。",
+      "line_start": 300,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "试验方法",
+      "page_start": 10,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "6.10",
+        "6.11",
+        "6.12"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        6051,
+        8466
+      ],
+      "own_text_span": [
+        6051,
+        6059
+      ],
+      "first_sentence": "试验方法",
+      "line_start": 302,
+      "fixed_title": "试验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "外观检查手动试验及目视观察，",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6059,
+        6081
+      ],
+      "own_text_span": [
+        6059,
+        6081
+      ],
+      "first_sentence": "外观检查手动试验及目视观察，",
+      "line_start": 304,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "区段线路检查",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "6",
+      "children": [
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6081,
+        6675
+      ],
+      "own_text_span": [
+        6081,
+        6092
+      ],
+      "first_sentence": "区段线路检查",
+      "line_start": 308,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.2.1",
+      "node_type": "clause",
+      "title": "测量区段线路长度检查通过记录轨枕数计算，也可用标准钢卷尺或其他符合要求的测量器具测量，4<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6092,
+        6193
+      ],
+      "own_text_span": [
+        6092,
+        6193
+      ],
+      "first_sentence": "测量区段线路长度检查通过记录轨枕数计算，也可用标准钢卷尺或其他符合要求的测量器具测量，4<!-- page:",
+      "line_start": 309,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    {
+      "clause_no": "6.2.2",
+      "node_type": "clause",
+      "title": "轨距和超高检查用0级轨距尺或同等准确度的其他计量器具在测量区段每间隔1个轨枕测量一个点，正反两个方向各测一次，各点轨距正向和反向测量数据的平均值即为该点轨距测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6193,
+        6352
+      ],
+      "own_text_span": [
+        6193,
+        6352
+      ],
+      "first_sentence": "轨距和超高检查用0级轨距尺或同等准确度的其他计量器具在测量区段每间隔1个轨枕测量一个点，正反两个方向各测一次，各点轨距正向和反向测量数据的平均值即为该点轨距测量结果；",
+      "line_start": 319,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    {
+      "clause_no": "6.2.3",
+      "node_type": "clause",
+      "title": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [
+        "图1"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6352,
+        6646
+      ],
+      "own_text_span": [
+        6352,
+        6632
+      ],
+      "first_sentence": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的垂向长弦矢距。",
+      "line_start": 326,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "线路平顺性测量示意图",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6632,
+        6646
+      ],
+      "own_text_span": [
+        6632,
+        6646
+      ],
+      "first_sentence": "线路平顺性测量示意图",
+      "line_start": 344,
+      "parent_title": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的",
+      "parent_first_sentence": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的垂向长弦矢距。"
+    },
+    {
+      "clause_no": "6.2.4",
+      "node_type": "clause",
+      "title": "线路的坡度测量用水准仪配合高度尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6646,
+        6675
+      ],
+      "own_text_span": [
+        6646,
+        6675
+      ],
+      "first_sentence": "线路的坡度测量用水准仪配合高度尺测量。",
+      "line_start": 346,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "护轨几何参数测量利用卡尺及钢直尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6675,
+        6702
+      ],
+      "own_text_span": [
+        6675,
+        6702
+      ],
+      "first_sentence": "护轨几何参数测量利用卡尺及钢直尺测量。",
+      "line_start": 350,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "地基及框架检查",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "6",
+      "children": [
+        "6.4.1",
+        "6.4.2",
+        "6.4.3",
+        "6.4.4",
+        "6.4.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6702,
+        6939
+      ],
+      "own_text_span": [
+        6702,
+        6715
+      ],
+      "first_sentence": "地基及框架检查",
+      "line_start": 354,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.4.1",
+      "node_type": "clause",
+      "title": "目视检查钢结构框架组装质量，",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6715,
+        6736
+      ],
+      "own_text_span": [
+        6715,
+        6736
+      ],
+      "first_sentence": "目视检查钢结构框架组装质量，",
+      "line_start": 356,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    {
+      "clause_no": "6.4.2",
+      "node_type": "clause",
+      "title": "立柱和横梁全长内直线度用刀口尺和塞尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6736,
+        6764
+      ],
+      "own_text_span": [
+        6736,
+        6764
+      ],
+      "first_sentence": "立柱和横梁全长内直线度用刀口尺和塞尺测量。",
+      "line_start": 357,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    {
+      "clause_no": "6.4.3",
+      "node_type": "clause",
+      "title": "目视检查立柱安装的基础",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6764,
+        6782
+      ],
+      "own_text_span": [
+        6764,
+        6782
+      ],
+      "first_sentence": "目视检查立柱安装的基础",
+      "line_start": 358,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    {
+      "clause_no": "6.4.4",
+      "node_type": "clause",
+      "title": "目视检查混凝土地基并用钢直尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6782,
+        6806
+      ],
+      "own_text_span": [
+        6782,
+        6806
+      ],
+      "first_sentence": "目视检查混凝土地基并用钢直尺测量。",
+      "line_start": 359,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    {
+      "clause_no": "6.4.5",
+      "node_type": "clause",
+      "title": "限界规上部规框架两条对角线差用标准钢卷尺测量，框架的立柱、横梁分别与钢轨平面的垂直度用线坠和钢直尺测量，框架横梁与钢轨平面的平行度用标准钢卷尺和平尺测量",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6806,
+        6939
+      ],
+      "own_text_span": [
+        6806,
+        6939
+      ],
+      "first_sentence": "限界规上部规框架两条对角线差用标准钢卷尺测量，框架的立柱、横梁分别与钢轨平面的垂直度用线坠和钢直尺测量，框架横梁与钢轨平面的平行度用标准钢卷尺和平尺测量。",
+      "line_start": 360,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    {
+      "clause_no": "6.5",
+      "node_type": "clause",
+      "title": "测量或工作范围检查用钢直尺分别测量上部规叶板、下部规镶块的调整范围，并根据6.10.1中限界规横向尺寸、垂向尺寸的测量结果计算限界规的工作范围",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6939,
+        7069
+      ],
+      "own_text_span": [
+        6939,
+        7069
+      ],
+      "first_sentence": "测量或工作范围检查用钢直尺分别测量上部规叶板、下部规镶块的调整范围，并根据6.10.1中限界规横向尺寸、垂向尺寸的测量结果计算限界规的工作范围。",
+      "line_start": 368,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.6",
+      "node_type": "clause",
+      "title": "限界规工作面表面粗糙度检查用表面粗糙度比较样块进行比较测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7069,
+        7107
+      ],
+      "own_text_span": [
+        7069,
+        7107
+      ],
+      "first_sentence": "限界规工作面表面粗糙度检查用表面粗糙度比较样块进行比较测量。",
+      "line_start": 375,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.7",
+      "node_type": "clause",
+      "title": "限界规叶板直线度测量上部规工作边直线度用塞尺配合刀口形直尺或平尺测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7107,
+        7173
+      ],
+      "own_text_span": [
+        7107,
+        7173
+      ],
+      "first_sentence": "限界规叶板直线度测量上部规工作边直线度用塞尺配合刀口形直尺或平尺测量；",
+      "line_start": 379,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.8",
+      "node_type": "clause",
+      "title": "限界规叶板复位误差测量分别推动上部规、下部规的叶板，使其偏离限界规工作平面约45°后，自动复位的叶板自由返回至静止，手动复位的叶板手动至限界规工作平面内，用钢直",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7173,
+        7301
+      ],
+      "own_text_span": [
+        7173,
+        7301
+      ],
+      "first_sentence": "限界规叶板复位误差测量分别推动上部规、下部规的叶板，使其偏离限界规工作平面约45°后，自动复位的叶板自由返回至静止，手动复位的叶板手动至限界规工作平面内，用钢直尺测量叶板工作边偏离限界规工作平面的垂直距离，测量结果即为限界规叶板复位误差",
+      "line_start": 384,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.9",
+      "node_type": "clause",
+      "title": "工作平面与线路中心线的垂直度测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [
+        "6.9.1",
+        "6.9.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7301,
+        7603
+      ],
+      "own_text_span": [
+        7301,
+        7323
+      ],
+      "first_sentence": "工作平面与线路中心线的垂直度测量",
+      "line_start": 390,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.9.1",
+      "node_type": "clause",
+      "title": "限界规用经纬仪和标准杆按照附录B测量限界规各标记点的坐标上部规",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7323,
+        7514
+      ],
+      "own_text_span": [
+        7323,
+        7514
+      ],
+      "first_sentence": "限界规用经纬仪和标准杆按照附录B测量限界规各标记点的坐标上部规：",
+      "line_start": 392,
+      "parent_title": "工作平面与线路中心线的垂直度测量",
+      "parent_first_sentence": "工作平面与线路中心线的垂直度测量"
+    },
+    {
+      "clause_no": "6.9.2",
+      "node_type": "clause",
+      "title": "限界仪距轨面高 350 mm以上工作平面与线路中心线的垂直度按照C.1进行测量，距轨面高 350 mm以下工作平面与线路中心线的垂直度按照C.2 进行测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7514,
+        7603
+      ],
+      "own_text_span": [
+        7514,
+        7603
+      ],
+      "first_sentence": "限界仪距轨面高 350 mm以上工作平面与线路中心线的垂直度按照C.1进行测量，距轨面高 350 mm以下工作平面与线路中心线的垂直度按照C.2 进行测量。",
+      "line_start": 402,
+      "parent_title": "工作平面与线路中心线的垂直度测量",
+      "parent_first_sentence": "工作平面与线路中心线的垂直度测量"
+    },
+    {
+      "clause_no": "6.10",
+      "node_type": "clause",
+      "title": "垂向尺寸和横向尺寸测量",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "6",
+      "children": [
+        "6.10.1",
+        "6.10.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7603,
+        8163
+      ],
+      "own_text_span": [
+        7603,
+        7621
+      ],
+      "first_sentence": "垂向尺寸和横向尺寸测量",
+      "line_start": 407,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.10.1",
+      "node_type": "clause",
+      "title": "限界规按 6.9.1测量限界规各标记点的坐标在轨平面坐标系下，各标记点Y轴坐标值即为该标记点的垂向尺寸，,标记点X轴坐标值的绝对值即为该标记点的左或右侧横向尺寸",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "6.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7621,
+        7885
+      ],
+      "own_text_span": [
+        7621,
+        7885
+      ],
+      "first_sentence": "限界规按 6.9.1测量限界规各标记点的坐标在轨平面坐标系下，各标记点Y轴坐标值即为该标记点的垂向尺寸，,标记点X轴坐标值的绝对值即为该标记点的左或右侧横向尺寸。",
+      "line_start": 409,
+      "parent_title": "垂向尺寸和横向尺寸测量",
+      "parent_first_sentence": "垂向尺寸和横向尺寸测量"
+    },
+    {
+      "clause_no": "6.10.2",
+      "node_type": "clause",
+      "title": "限界仪用轨距尺测量轨道在限界仪所在截面处的轨距",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7885,
+        8163
+      ],
+      "own_text_span": [
+        7885,
+        8163
+      ],
+      "first_sentence": "限界仪用轨距尺测量轨道在限界仪所在截面处的轨距。",
+      "line_start": 424,
+      "parent_title": "垂向尺寸和横向尺寸测量",
+      "parent_first_sentence": "垂向尺寸和横向尺寸测量"
+    },
+    {
+      "clause_no": "6.11",
+      "node_type": "clause",
+      "title": "电源适应性试验用可调直流稳压电源作为限界仪电源，分别将电压值调整到额定值的90%和110%，对示值误差进行测量",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8163,
+        8228
+      ],
+      "own_text_span": [
+        8163,
+        8228
+      ],
+      "first_sentence": "电源适应性试验用可调直流稳压电源作为限界仪电源，分别将电压值调整到额定值的90%和110%，对示值误差进行测量。",
+      "line_start": 437,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.12",
+      "node_type": "clause",
+      "title": "环境适应性试验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6",
+      "children": [
+        "6.12.1",
+        "6.12.2",
+        "6.12.3",
+        "6.12.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8228,
+        8466
+      ],
+      "own_text_span": [
+        8228,
+        8242
+      ],
+      "first_sentence": "环境适应性试验",
+      "line_start": 441,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "6.12.1",
+      "node_type": "clause",
+      "title": "按GB/T 2423.1的规定进行低温试验,并在低温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8242,
+        8309
+      ],
+      "own_text_span": [
+        8242,
+        8309
+      ],
+      "first_sentence": "按GB/T 2423.1的规定进行低温试验,并在低温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差。",
+      "line_start": 443,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    {
+      "clause_no": "6.12.2",
+      "node_type": "clause",
+      "title": "按GB/T 2423.2的规定进行高温试验,并在高温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8309,
+        8376
+      ],
+      "own_text_span": [
+        8309,
+        8376
+      ],
+      "first_sentence": "按GB/T 2423.2的规定进行高温试验,并在高温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差。",
+      "line_start": 445,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    {
+      "clause_no": "6.12.3",
+      "node_type": "clause",
+      "title": "按GB/T 2423.3的规定进行恒定湿热试验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8376,
+        8458
+      ],
+      "own_text_span": [
+        8376,
+        8458
+      ],
+      "first_sentence": "按GB/T 2423.3的规定进行恒定湿热试验。",
+      "line_start": 447,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    {
+      "clause_no": "6.12.4",
+      "node_type": "clause",
+      "title": "",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8458,
+        8466
+      ],
+      "own_text_span": [
+        8458,
+        8466
+      ],
+      "first_sentence": "",
+      "line_start": 449,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8466,
+        9778
+      ],
+      "own_text_span": [
+        8466,
+        8473
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 451,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7",
+      "children": [
+        "表3",
+        "表3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8473,
+        9657
+      ],
+      "own_text_span": [
+        8473,
+        8511
+      ],
+      "first_sentence": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "line_start": 453,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "出厂检验及型式检验项目|  |  |  |  | 分类 |  | 型式 | 出厂 | 技术要求 | 试验方法 |  ||---|---|---|---|---|",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8511,
+        9119
+      ],
+      "own_text_span": [
+        8511,
+        9119
+      ],
+      "first_sentence": "出厂检验及型式检验项目|  |  |  |  | 分类 |  | 型式 | 出厂 | 技术要求 | 试验方法 |  ||---|---|---|---|---|---|---|---|---|---|---|| 序号 |  | 试验项目 |",
+      "line_start": 454,
+      "parent_title": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "parent_first_sentence": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定"
+    },
+    {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "出厂检验及型式检验项目 (续)|  |  |  |  | 分类 |  | 型式 | 出厂 | 技术要求 |  | 试验方法 |  ||---|---|---|-",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9119,
+        9657
+      ],
+      "own_text_span": [
+        9119,
+        9657
+      ],
+      "first_sentence": "出厂检验及型式检验项目 (续)|  |  |  |  | 分类 |  | 型式 | 出厂 | 技术要求 |  | 试验方法 |  ||---|---|---|---|---|---|---|---|---|---|---|---|| 序号 ",
+      "line_start": 474,
+      "parent_title": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "parent_first_sentence": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定"
+    },
+    {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "检查装置应逐台进行出厂检验，合格后，出具产品合格证",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9657,
+        9687
+      ],
+      "own_text_span": [
+        9657,
+        9687
+      ],
+      "first_sentence": "检查装置应逐台进行出厂检验，合格后，出具产品合格证",
+      "line_start": 488,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "有下列情况之一，应进行型式检验",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9687,
+        9778
+      ],
+      "own_text_span": [
+        9687,
+        9778
+      ],
+      "first_sentence": "有下列情况之一，应进行型式检验：",
+      "line_start": 489,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "8",
+      "node_type": "chapter",
+      "title": "标志和包装",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": null,
+      "children": [
+        "8.1",
+        "8.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        9778,
+        10008
+      ],
+      "own_text_span": [
+        9778,
+        9787
+      ],
+      "first_sentence": "标志和包装",
+      "line_start": 495,
+      "fixed_title": "标志和包装",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "8.1",
+      "node_type": "clause",
+      "title": "标志每台产品均应有铭牌",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9787,
+        9865
+      ],
+      "own_text_span": [
+        9787,
+        9865
+      ],
+      "first_sentence": "标志每台产品均应有铭牌。",
+      "line_start": 497,
+      "parent_title": "标志和包装",
+      "parent_first_sentence": "标志和包装"
+    },
+    {
+      "clause_no": "8.2",
+      "node_type": "clause",
+      "title": "包装每台设备出厂时应提供产品合格证、使用和维护说明书、装箱单等",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9865,
+        10008
+      ],
+      "own_text_span": [
+        9865,
+        10008
+      ],
+      "first_sentence": "包装每台设备出厂时应提供产品合格证、使用和维护说明书、装箱单等。",
+      "line_start": 504,
+      "parent_title": "标志和包装",
+      "parent_first_sentence": "标志和包装"
+    },
+    {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性）检查装置横向尺寸计算方法A.1对于进入符合GB146.2一2020线路的机车车辆，应按照GB146.1一2020 确定机车车辆限界距轨面某一高度处最大",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10008,
+        10569
+      ],
+      "own_text_span": [
+        10008,
+        10569
+      ],
+      "first_sentence": "（规范性）检查装置横向尺寸计算方法A.1对于进入符合GB146.2一2020线路的机车车辆，应按照GB146.1一2020 确定机车车辆限界距轨面某一高度处最大半宽,计算出最大容许半宽缩减量。",
+      "line_start": 516,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "（规范性）非接触测量法测量限界规工作尺寸B.1被测面上标记点的布设标记点应布设在限界规的同一工作平面或其等效平面内,清晰且便于观测",
+      "page_start": 16,
+      "page_end": 22,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10569,
+        14891
+      ],
+      "own_text_span": [
+        10569,
+        14891
+      ],
+      "first_sentence": "（规范性）非接触测量法测量限界规工作尺寸B.1被测面上标记点的布设标记点应布设在限界规的同一工作平面或其等效平面内,清晰且便于观测。",
+      "line_start": 540,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "（规范性）检查装置工作平面与线路中心线的垂直度测量方法C. 1距轨高 350 mm 以上工作平面将平尺搭在钢轨顶面，用平尺找到检查装置工作平面与轨顶面的交线或其",
+      "page_start": 22,
+      "page_end": 23,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        14891,
+        15270
+      ],
+      "own_text_span": [
+        14891,
+        15270
+      ],
+      "first_sentence": "（规范性）检查装置工作平面与线路中心线的垂直度测量方法C. 1距轨高 350 mm 以上工作平面将平尺搭在钢轨顶面，用平尺找到检查装置工作平面与轨顶面的交线或其他等效测量基准线，在检查装置工作平面或等效平面横向宽度范围内的不同位置及垂向不同",
+      "line_start": 765,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录D",
+      "node_type": "appendix",
+      "title": "（规范性）接触测量法测量限界规工作尺寸D.1被测面上标记点的布设借助平尺和吊线坠，使用标准钢卷尺等量具对限界规每个直线段的至少两个被测点进行测量，选点原则应符合",
+      "page_start": 23,
+      "page_end": 27,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        15270,
+        16392
+      ],
+      "own_text_span": [
+        15270,
+        16392
+      ],
+      "first_sentence": "（规范性）接触测量法测量限界规工作尺寸D.1被测面上标记点的布设借助平尺和吊线坠，使用标准钢卷尺等量具对限界规每个直线段的至少两个被测点进行测量，选点原则应符合B.1 的规定。",
+      "line_start": 788,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2270,
+        2366
+      ],
+      "own_text_span": [
+        2270,
+        2366
+      ],
+      "first_sentence": "范围本文件规定了标准轨距铁路机车车辆限界检查装置的分类、技术要求、检验规则、标志和包装，描述了相应的试验方法本文件适用于标准轨距铁路机车车辆限界检查装置（以下简称“检查装置”）。",
+      "line_start": 131,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2366,
+        2960
+      ],
+      "own_text_span": [
+        2366,
+        2960
+      ],
+      "first_sentence": "规范性引用文件下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。",
+      "line_start": 137,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2960,
+        3413
+      ],
+      "own_text_span": [
+        2960,
+        3000
+      ],
+      "first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。",
+      "line_start": 153,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "轨平面坐标系rail plane coordinate system在检查装置处以轨平面为基准建立起来的坐标系",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3000,
+        3135
+      ],
+      "own_text_span": [
+        3000,
+        3135
+      ],
+      "first_sentence": "轨平面坐标系rail plane coordinate system在检查装置处以轨平面为基准建立起来的坐标系。",
+      "line_start": 156,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "横向尺寸horizontal size检查装置工作点至轨面中垂线的距离",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3135,
+        3177
+      ],
+      "own_text_span": [
+        3135,
+        3177
+      ],
+      "first_sentence": "横向尺寸horizontal size检查装置工作点至轨面中垂线的距离。",
+      "line_start": 161,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    "3.3": {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "垂向尺寸vertical size检查装置工作点至轨面的距离",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3177,
+        3214
+      ],
+      "own_text_span": [
+        3177,
+        3214
+      ],
+      "first_sentence": "垂向尺寸vertical size检查装置工作点至轨面的距离。",
+      "line_start": 164,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    "3.4": {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "测量坐标系measuring coordinate system由两台经纬仪（A和B)通过精确互相瞄准建立的坐标系",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3214,
+        3413
+      ],
+      "own_text_span": [
+        3214,
+        3413
+      ],
+      "first_sentence": "测量坐标系measuring coordinate system由两台经纬仪（A和B)通过精确互相瞄准建立的坐标系。",
+      "line_start": 167,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义GB146.1一2020界定的以及下列术语和定义适用于本文件。"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "分类",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3413,
+        3535
+      ],
+      "own_text_span": [
+        3413,
+        3535
+      ],
+      "first_sentence": "分类检查装置按照测量方式分为：",
+      "line_start": 178,
+      "fixed_title": "分类",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 8,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10",
+        "5.11",
+        "5.12",
+        "5.13",
+        "5.14"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3535,
+        6051
+      ],
+      "own_text_span": [
+        3535,
+        3543
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 184,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "工作条件检查装置在下列环境下应可靠工作",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3543,
+        3644
+      ],
+      "own_text_span": [
+        3543,
+        3644
+      ],
+      "first_sentence": "工作条件检查装置在下列环境下应可靠工作：",
+      "line_start": 186,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "总体要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [
+        "5.2.1",
+        "5.2.2",
+        "5.2.3",
+        "5.2.4",
+        "5.2.5",
+        "5.2.6"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3644,
+        3978
+      ],
+      "own_text_span": [
+        3644,
+        3654
+      ],
+      "first_sentence": "总体要求",
+      "line_start": 195,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.2.1": {
+      "clause_no": "5.2.1",
+      "node_type": "clause",
+      "title": "检查装置的工作轮廓尺寸不应小于GB146.1一2020规定的机车车辆限界，允许偏差、误差应符合5.12 规定,结构的固定部分尺寸应符合GB 146.2一2020",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3654,
+        3753
+      ],
+      "own_text_span": [
+        3654,
+        3753
+      ],
+      "first_sentence": "检查装置的工作轮廓尺寸不应小于GB146.1一2020规定的机车车辆限界，允许偏差、误差应符合5.12 规定,结构的固定部分尺寸应符合GB 146.2一2020 中建限-2 的规定。",
+      "line_start": 197,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    "5.2.2": {
+      "clause_no": "5.2.2",
+      "node_type": "clause",
+      "title": "检查装置应具有刚性基础",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3753,
+        3772
+      ],
+      "own_text_span": [
+        3753,
+        3772
+      ],
+      "first_sentence": "检查装置应具有刚性基础。",
+      "line_start": 199,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    "5.2.3": {
+      "clause_no": "5.2.3",
+      "node_type": "clause",
+      "title": "检查装置上部不应安装在供电接触线的下方",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3772,
+        3799
+      ],
+      "own_text_span": [
+        3772,
+        3799
+      ],
+      "first_sentence": "检查装置上部不应安装在供电接触线的下方。",
+      "line_start": 200,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    "5.2.4": {
+      "clause_no": "5.2.4",
+      "node_type": "clause",
+      "title": "限界规顶部应设平台、栏杆、上下平台的扶梯等保证作业安全的设施，以便工作时观察车上部、顶部情况及量值传递测量操作",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3799,
+        3863
+      ],
+      "own_text_span": [
+        3799,
+        3863
+      ],
+      "first_sentence": "限界规顶部应设平台、栏杆、上下平台的扶梯等保证作业安全的设施，以便工作时观察车上部、顶部情况及量值传递测量操作。",
+      "line_start": 201,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    "5.2.5": {
+      "clause_no": "5.2.5",
+      "node_type": "clause",
+      "title": "限界规的下部规应设一组或多组,设多组时各下部规之间的距离不应小于 4 m",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3863,
+        3907
+      ],
+      "own_text_span": [
+        3863,
+        3907
+      ],
+      "first_sentence": "限界规的下部规应设一组或多组,设多组时各下部规之间的距离不应小于 4 m。",
+      "line_start": 203,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    "5.2.6": {
+      "clause_no": "5.2.6",
+      "node_type": "clause",
+      "title": "限界仪应具有检测显示、记录管理系统",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3907,
+        3978
+      ],
+      "own_text_span": [
+        3907,
+        3978
+      ],
+      "first_sentence": "限界仪应具有检测显示、记录管理系统。",
+      "line_start": 204,
+      "parent_title": "总体要求",
+      "parent_first_sentence": "总体要求"
+    },
+    "5.3": {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "一般要求",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.3.1",
+        "5.3.2",
+        "5.3.3",
+        "5.3.4",
+        "5.3.5",
+        "5.3.6"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3978,
+        4499
+      ],
+      "own_text_span": [
+        3978,
+        3988
+      ],
+      "first_sentence": "一般要求",
+      "line_start": 207,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.3.1": {
+      "clause_no": "5.3.1",
+      "node_type": "clause",
+      "title": "检查装置钢结构框架应全部除锈并涂防锈底漆，面漆宜为黄色耐候漆",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3988,
+        4057
+      ],
+      "own_text_span": [
+        3988,
+        4057
+      ],
+      "first_sentence": "检查装置钢结构框架应全部除锈并涂防锈底漆，面漆宜为黄色耐候漆；",
+      "line_start": 209,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "5.3.2": {
+      "clause_no": "5.3.2",
+      "node_type": "clause",
+      "title": "限界规上、下部规表面涂层应完好，各叶板的工作面应光滑，不应有毛刺、锈蚀、碰伤等外观缺陷，不应有影响计量性能的其他缺陷",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4057,
+        4124
+      ],
+      "own_text_span": [
+        4057,
+        4124
+      ],
+      "first_sentence": "限界规上、下部规表面涂层应完好，各叶板的工作面应光滑，不应有毛刺、锈蚀、碰伤等外观缺陷，不应有影响计量性能的其他缺陷。",
+      "line_start": 211,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "5.3.3": {
+      "clause_no": "5.3.3",
+      "node_type": "clause",
+      "title": "限界规上部规叶板两面，活动工作台侧面、扶梯侧面等处涂反八字黑黄相间（间距60 mm～100 mm)警戒色线",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4124,
+        4211
+      ],
+      "own_text_span": [
+        4124,
+        4211
+      ],
+      "first_sentence": "限界规上部规叶板两面，活动工作台侧面、扶梯侧面等处涂反八字黑黄相间（间距60 mm～100 mm)警戒色线。",
+      "line_start": 213,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "5.3.4": {
+      "clause_no": "5.3.4",
+      "node_type": "clause",
+      "title": "限界规应安装在稳固的基础上，活动部分的作用应平稳、无松动及卡滞现象，各结构间连接应牢固可靠",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4211,
+        4312
+      ],
+      "own_text_span": [
+        4211,
+        4312
+      ],
+      "first_sentence": "限界规应安装在稳固的基础上，活动部分的作用应平稳、无松动及卡滞现象，各结构间连接应牢固可靠。",
+      "line_start": 215,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "5.3.5": {
+      "clause_no": "5.3.5",
+      "node_type": "clause",
+      "title": "限界规处于最小轮廓时各叶板之间的间隙不应大于 5 mm，各叶板应转动灵活，不应接触",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4312,
+        4415
+      ],
+      "own_text_span": [
+        4312,
+        4415
+      ],
+      "first_sentence": "限界规处于最小轮廓时各叶板之间的间隙不应大于 5 mm，各叶板应转动灵活，不应接触。",
+      "line_start": 218,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "5.3.6": {
+      "clause_no": "5.3.6",
+      "node_type": "clause",
+      "title": "限界仪垂向尺寸、横向尺寸显示分辨力不应大于 0.1 mm",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "5.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4415,
+        4499
+      ],
+      "own_text_span": [
+        4415,
+        4499
+      ],
+      "first_sentence": "限界仪垂向尺寸、横向尺寸显示分辨力不应大于 0.1 mm。",
+      "line_start": 221,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "5.4": {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "检查区段线路",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.4.1",
+        "5.4.2",
+        "5.4.3",
+        "5.4.4",
+        "5.4.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4499,
+        4642
+      ],
+      "own_text_span": [
+        4499,
+        4510
+      ],
+      "first_sentence": "检查区段线路",
+      "line_start": 229,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.4.1": {
+      "clause_no": "5.4.1",
+      "node_type": "clause",
+      "title": "小于1个被检车辆长度，",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4510,
+        4528
+      ],
+      "own_text_span": [
+        4510,
+        4528
+      ],
+      "first_sentence": "小于1个被检车辆长度，",
+      "line_start": 230,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    "5.4.2": {
+      "clause_no": "5.4.2",
+      "node_type": "clause",
+      "title": "轨距不应超过（1 435士1.0）mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4528,
+        4555
+      ],
+      "own_text_span": [
+        4528,
+        4555
+      ],
+      "first_sentence": "轨距不应超过（1 435士1.0）mm。",
+      "line_start": 232,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    "5.4.3": {
+      "clause_no": "5.4.3",
+      "node_type": "clause",
+      "title": "超高不应超过士3.0 mm,超高变化量不应大于1.0 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4555,
+        4592
+      ],
+      "own_text_span": [
+        4555,
+        4592
+      ],
+      "first_sentence": "超高不应超过士3.0 mm,超高变化量不应大于1.0 mm。",
+      "line_start": 233,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    "5.4.4": {
+      "clause_no": "5.4.4",
+      "node_type": "clause",
+      "title": "钢轨横向直线度和垂向直线度公差为 2.0 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4592,
+        4623
+      ],
+      "own_text_span": [
+        4592,
+        4623
+      ],
+      "first_sentence": "钢轨横向直线度和垂向直线度公差为 2.0 mm。",
+      "line_start": 234,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    "5.4.5": {
+      "clause_no": "5.4.5",
+      "node_type": "clause",
+      "title": "线路的坡度不应大于 1%",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4623,
+        4642
+      ],
+      "own_text_span": [
+        4623,
+        4642
+      ],
+      "first_sentence": "线路的坡度不应大于 1%",
+      "line_start": 235,
+      "parent_title": "检查区段线路",
+      "parent_first_sentence": "检查区段线路"
+    },
+    "5.5": {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "检查区段线路的护轨",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.5.1",
+        "5.5.2",
+        "5.5.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4642,
+        4760
+      ],
+      "own_text_span": [
+        4642,
+        4656
+      ],
+      "first_sentence": "检查区段线路的护轨",
+      "line_start": 236,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.5.1": {
+      "clause_no": "5.5.1",
+      "node_type": "clause",
+      "title": "检查区段线路钢轨内侧应安装护轨",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4656,
+        4679
+      ],
+      "own_text_span": [
+        4656,
+        4679
+      ],
+      "first_sentence": "检查区段线路钢轨内侧应安装护轨。",
+      "line_start": 237,
+      "parent_title": "检查区段线路的护轨",
+      "parent_first_sentence": "检查区段线路的护轨"
+    },
+    "5.5.2": {
+      "clause_no": "5.5.2",
+      "node_type": "clause",
+      "title": "护轨轮缘槽宽度不应超过 42.5 mm～44.5 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4679,
+        4714
+      ],
+      "own_text_span": [
+        4679,
+        4714
+      ],
+      "first_sentence": "护轨轮缘槽宽度不应超过 42.5 mm～44.5 mm。",
+      "line_start": 238,
+      "parent_title": "检查区段线路的护轨",
+      "parent_first_sentence": "检查区段线路的护轨"
+    },
+    "5.5.3": {
+      "clause_no": "5.5.3",
+      "node_type": "clause",
+      "title": "护轨两端导向角应在20°～25°",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.5",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4714,
+        4760
+      ],
+      "own_text_span": [
+        4714,
+        4760
+      ],
+      "first_sentence": "护轨两端导向角应在20°～25°。",
+      "line_start": 239,
+      "parent_title": "检查区段线路的护轨",
+      "parent_first_sentence": "检查区段线路的护轨"
+    },
+    "5.6": {
+      "clause_no": "5.6",
+      "node_type": "clause",
+      "title": "地基及框架",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.6.1",
+        "5.6.2",
+        "5.6.3",
+        "5.6.4",
+        "5.6.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4760,
+        4972
+      ],
+      "own_text_span": [
+        4760,
+        4770
+      ],
+      "first_sentence": "地基及框架",
+      "line_start": 240,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.6.1": {
+      "clause_no": "5.6.1",
+      "node_type": "clause",
+      "title": "钢结构框架由立柱、横梁等部件组成一体，应具有满足使用要求的刚度和强度",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4770,
+        4812
+      ],
+      "own_text_span": [
+        4770,
+        4812
+      ],
+      "first_sentence": "钢结构框架由立柱、横梁等部件组成一体，应具有满足使用要求的刚度和强度。",
+      "line_start": 241,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    "5.6.2": {
+      "clause_no": "5.6.2",
+      "node_type": "clause",
+      "title": "立柱和横梁全长内直线度公差为 3.5 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4812,
+        4841
+      ],
+      "own_text_span": [
+        4812,
+        4841
+      ],
+      "first_sentence": "立柱和横梁全长内直线度公差为 3.5 mm。",
+      "line_start": 242,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    "5.6.3": {
+      "clause_no": "5.6.3",
+      "node_type": "clause",
+      "title": "立柱应安装在混凝土基础上",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4841,
+        4861
+      ],
+      "own_text_span": [
+        4841,
+        4861
+      ],
+      "first_sentence": "立柱应安装在混凝土基础上。",
+      "line_start": 243,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    "5.6.4": {
+      "clause_no": "5.6.4",
+      "node_type": "clause",
+      "title": "混凝土地基应平整,基础面应低于轨面 15 mm～20 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4861,
+        4898
+      ],
+      "own_text_span": [
+        4861,
+        4898
+      ],
+      "first_sentence": "混凝土地基应平整,基础面应低于轨面 15 mm～20 mm。",
+      "line_start": 244,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    "5.6.5": {
+      "clause_no": "5.6.5",
+      "node_type": "clause",
+      "title": "限界规上部规框架应关于竖直轴对称,两条对角线差不应大于 5 mm，,框架的立柱、横梁分别与钢轨平面的垂直度、平行度公差为 5 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4898,
+        4972
+      ],
+      "own_text_span": [
+        4898,
+        4972
+      ],
+      "first_sentence": "限界规上部规框架应关于竖直轴对称,两条对角线差不应大于 5 mm，,框架的立柱、横梁分别与钢轨平面的垂直度、平行度公差为 5 mm。",
+      "line_start": 245,
+      "parent_title": "地基及框架",
+      "parent_first_sentence": "地基及框架"
+    },
+    "5.7": {
+      "clause_no": "5.7",
+      "node_type": "clause",
+      "title": "测量或工作范围限界规的各叶板、镶块调整或工作范围应能满足机车车辆限界最大轮廓折线到最小轮廓折线的检查需要",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4972,
+        5067
+      ],
+      "own_text_span": [
+        4972,
+        5067
+      ],
+      "first_sentence": "测量或工作范围限界规的各叶板、镶块调整或工作范围应能满足机车车辆限界最大轮廓折线到最小轮廓折线的检查需要。",
+      "line_start": 247,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.8": {
+      "clause_no": "5.8",
+      "node_type": "clause",
+      "title": "限界规工作面表面粗糙度限界规叶板工作面的表面粗糙度为 MRR Ra12.5 μm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5067,
+        5140
+      ],
+      "own_text_span": [
+        5067,
+        5140
+      ],
+      "first_sentence": "限界规工作面表面粗糙度限界规叶板工作面的表面粗糙度为 MRR Ra12.5 μm。",
+      "line_start": 251,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.9": {
+      "clause_no": "5.9",
+      "node_type": "clause",
+      "title": "限界规叶板直线度各叶板平面度公差为 1.0 mm",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5140,
+        5212
+      ],
+      "own_text_span": [
+        5140,
+        5212
+      ],
+      "first_sentence": "限界规叶板直线度各叶板平面度公差为 1.0 mm。",
+      "line_start": 253,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.10": {
+      "clause_no": "5.10",
+      "node_type": "clause",
+      "title": "限界规叶板复位误差",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5212,
+        5228
+      ],
+      "own_text_span": [
+        5212,
+        5228
+      ],
+      "first_sentence": "限界规叶板复位误差",
+      "line_start": 256,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.11": {
+      "clause_no": "5.11",
+      "node_type": "clause",
+      "title": "工作平面与线路中心线的垂直度检查装置距轨面高350 mm 以上工作平面与线路中心线的垂直度不应大于 30.0 mm，距轨面高350 mm 以下工作平面与线路中心",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5228,
+        5333
+      ],
+      "own_text_span": [
+        5228,
+        5333
+      ],
+      "first_sentence": "工作平面与线路中心线的垂直度检查装置距轨面高350 mm 以上工作平面与线路中心线的垂直度不应大于 30.0 mm，距轨面高350 mm 以下工作平面与线路中心线的垂直度不应大于 3.0 mm。",
+      "line_start": 258,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.12": {
+      "clause_no": "5.12",
+      "node_type": "clause",
+      "title": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "5",
+      "children": [
+        "表1"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5333,
+        5704
+      ],
+      "own_text_span": [
+        5333,
+        5495
+      ],
+      "first_sentence": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定。",
+      "line_start": 261,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "表1": {
+      "clause_no": "表1",
+      "node_type": "table",
+      "title": "限界规工作尺寸允许偏差单位为毫米部位允许偏差上部规垂向尺寸4.0～0上部规横向尺寸2.0～+0.5下部规垂向尺寸±0.7下部规横向尺寸±1.3表 2限界仪示值误",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5495,
+        5704
+      ],
+      "own_text_span": [
+        5495,
+        5704
+      ],
+      "first_sentence": "限界规工作尺寸允许偏差单位为毫米部位允许偏差上部规垂向尺寸4.0～0上部规横向尺寸2.0～+0.5下部规垂向尺寸±0.7下部规横向尺寸±1.3表 2限界仪示值误差要求单位为毫米部位最大允许误差距轨面高350 mm以上部分垂向尺寸0～4.0距",
+      "line_start": 272,
+      "parent_title": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定",
+      "parent_first_sentence": "垂向尺寸和横向尺寸检查装置工作尺寸应按GB146.1一2020确定。"
+    },
+    "5.13": {
+      "clause_no": "5.13",
+      "node_type": "clause",
+      "title": "电源适应性检查装置电气装置在额定电压的（90%～110%）时应正常工作，且限界仪测量误差应符合表2规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5704,
+        5765
+      ],
+      "own_text_span": [
+        5704,
+        5765
+      ],
+      "first_sentence": "电源适应性检查装置电气装置在额定电压的（90%～110%）时应正常工作，且限界仪测量误差应符合表2规定。",
+      "line_start": 289,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.14": {
+      "clause_no": "5.14",
+      "node_type": "clause",
+      "title": "环境适应性",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5",
+      "children": [
+        "5.14.1",
+        "5.14.2",
+        "5.14.3",
+        "5.14.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5765,
+        6051
+      ],
+      "own_text_span": [
+        5765,
+        5777
+      ],
+      "first_sentence": "环境适应性",
+      "line_start": 293,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "5.14.1": {
+      "clause_no": "5.14.1",
+      "node_type": "clause",
+      "title": "将检查装置电气装置关机,将常温型放置于一10℃，低温型放置于一30℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化量不应超过士0.1 mm",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5777,
+        5864
+      ],
+      "own_text_span": [
+        5777,
+        5864
+      ],
+      "first_sentence": "将检查装置电气装置关机,将常温型放置于一10℃，低温型放置于一30℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化量不应超过士0.1 mm。",
+      "line_start": 295,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    "5.14.2": {
+      "clause_no": "5.14.2",
+      "node_type": "clause",
+      "title": "将检查装置电气装置开机,将常温型放置于十60℃，低温型放置于十50℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化不应超过士0.1 mm",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5864,
+        5950
+      ],
+      "own_text_span": [
+        5864,
+        5950
+      ],
+      "first_sentence": "将检查装置电气装置开机,将常温型放置于十60℃，低温型放置于十50℃的环境条件下恒温4 h 后应正常工作,且限界仪示值与常温的变化不应超过士0.1 mm。",
+      "line_start": 297,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    "5.14.3": {
+      "clause_no": "5.14.3",
+      "node_type": "clause",
+      "title": "将检查装置关机,放置于40 ℃、相对湿度 90%的环境条件下 2 d后应正常工作",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5950,
+        5999
+      ],
+      "own_text_span": [
+        5950,
+        5999
+      ],
+      "first_sentence": "将检查装置关机,放置于40 ℃、相对湿度 90%的环境条件下 2 d后应正常工作。",
+      "line_start": 299,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    "5.14.4": {
+      "clause_no": "5.14.4",
+      "node_type": "clause",
+      "title": "检查装置电气装置的电磁兼容性应符合GB/T 18268.1一2010 中表 2的规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5999,
+        6051
+      ],
+      "own_text_span": [
+        5999,
+        6051
+      ],
+      "first_sentence": "检查装置电气装置的电磁兼容性应符合GB/T 18268.1一2010 中表 2的规定。",
+      "line_start": 300,
+      "parent_title": "环境适应性",
+      "parent_first_sentence": "环境适应性"
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "试验方法",
+      "page_start": 10,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6",
+        "6.7",
+        "6.8",
+        "6.9",
+        "6.10",
+        "6.11",
+        "6.12"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        6051,
+        8466
+      ],
+      "own_text_span": [
+        6051,
+        6059
+      ],
+      "first_sentence": "试验方法",
+      "line_start": 302,
+      "fixed_title": "试验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "外观检查手动试验及目视观察，",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6059,
+        6081
+      ],
+      "own_text_span": [
+        6059,
+        6081
+      ],
+      "first_sentence": "外观检查手动试验及目视观察，",
+      "line_start": 304,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "区段线路检查",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "6",
+      "children": [
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.2.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6081,
+        6675
+      ],
+      "own_text_span": [
+        6081,
+        6092
+      ],
+      "first_sentence": "区段线路检查",
+      "line_start": 308,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.2.1": {
+      "clause_no": "6.2.1",
+      "node_type": "clause",
+      "title": "测量区段线路长度检查通过记录轨枕数计算，也可用标准钢卷尺或其他符合要求的测量器具测量，4<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6092,
+        6193
+      ],
+      "own_text_span": [
+        6092,
+        6193
+      ],
+      "first_sentence": "测量区段线路长度检查通过记录轨枕数计算，也可用标准钢卷尺或其他符合要求的测量器具测量，4<!-- page:",
+      "line_start": 309,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    "6.2.2": {
+      "clause_no": "6.2.2",
+      "node_type": "clause",
+      "title": "轨距和超高检查用0级轨距尺或同等准确度的其他计量器具在测量区段每间隔1个轨枕测量一个点，正反两个方向各测一次，各点轨距正向和反向测量数据的平均值即为该点轨距测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6193,
+        6352
+      ],
+      "own_text_span": [
+        6193,
+        6352
+      ],
+      "first_sentence": "轨距和超高检查用0级轨距尺或同等准确度的其他计量器具在测量区段每间隔1个轨枕测量一个点，正反两个方向各测一次，各点轨距正向和反向测量数据的平均值即为该点轨距测量结果；",
+      "line_start": 319,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    "6.2.3": {
+      "clause_no": "6.2.3",
+      "node_type": "clause",
+      "title": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [
+        "图1"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6352,
+        6646
+      ],
+      "own_text_span": [
+        6352,
+        6632
+      ],
+      "first_sentence": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的垂向长弦矢距。",
+      "line_start": 326,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    "图1": {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "线路平顺性测量示意图",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6632,
+        6646
+      ],
+      "own_text_span": [
+        6632,
+        6646
+      ],
+      "first_sentence": "线路平顺性测量示意图",
+      "line_start": 344,
+      "parent_title": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的",
+      "parent_first_sentence": "钢轨横向直线度和垂向直线度检查如图1所示，以测量区段全长为长弦，采用线路平顺性测量装置每间隔1个轨枕分别测量该点距离轨顶以下16 mm处的横向长弦矢距、轨顶处的垂向长弦矢距。"
+    },
+    "6.2.4": {
+      "clause_no": "6.2.4",
+      "node_type": "clause",
+      "title": "线路的坡度测量用水准仪配合高度尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6646,
+        6675
+      ],
+      "own_text_span": [
+        6646,
+        6675
+      ],
+      "first_sentence": "线路的坡度测量用水准仪配合高度尺测量。",
+      "line_start": 346,
+      "parent_title": "区段线路检查",
+      "parent_first_sentence": "区段线路检查"
+    },
+    "6.3": {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "护轨几何参数测量利用卡尺及钢直尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6675,
+        6702
+      ],
+      "own_text_span": [
+        6675,
+        6702
+      ],
+      "first_sentence": "护轨几何参数测量利用卡尺及钢直尺测量。",
+      "line_start": 350,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.4": {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "地基及框架检查",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "6",
+      "children": [
+        "6.4.1",
+        "6.4.2",
+        "6.4.3",
+        "6.4.4",
+        "6.4.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6702,
+        6939
+      ],
+      "own_text_span": [
+        6702,
+        6715
+      ],
+      "first_sentence": "地基及框架检查",
+      "line_start": 354,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.4.1": {
+      "clause_no": "6.4.1",
+      "node_type": "clause",
+      "title": "目视检查钢结构框架组装质量，",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6715,
+        6736
+      ],
+      "own_text_span": [
+        6715,
+        6736
+      ],
+      "first_sentence": "目视检查钢结构框架组装质量，",
+      "line_start": 356,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    "6.4.2": {
+      "clause_no": "6.4.2",
+      "node_type": "clause",
+      "title": "立柱和横梁全长内直线度用刀口尺和塞尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6736,
+        6764
+      ],
+      "own_text_span": [
+        6736,
+        6764
+      ],
+      "first_sentence": "立柱和横梁全长内直线度用刀口尺和塞尺测量。",
+      "line_start": 357,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    "6.4.3": {
+      "clause_no": "6.4.3",
+      "node_type": "clause",
+      "title": "目视检查立柱安装的基础",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6764,
+        6782
+      ],
+      "own_text_span": [
+        6764,
+        6782
+      ],
+      "first_sentence": "目视检查立柱安装的基础",
+      "line_start": 358,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    "6.4.4": {
+      "clause_no": "6.4.4",
+      "node_type": "clause",
+      "title": "目视检查混凝土地基并用钢直尺测量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6782,
+        6806
+      ],
+      "own_text_span": [
+        6782,
+        6806
+      ],
+      "first_sentence": "目视检查混凝土地基并用钢直尺测量。",
+      "line_start": 359,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    "6.4.5": {
+      "clause_no": "6.4.5",
+      "node_type": "clause",
+      "title": "限界规上部规框架两条对角线差用标准钢卷尺测量，框架的立柱、横梁分别与钢轨平面的垂直度用线坠和钢直尺测量，框架横梁与钢轨平面的平行度用标准钢卷尺和平尺测量",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6806,
+        6939
+      ],
+      "own_text_span": [
+        6806,
+        6939
+      ],
+      "first_sentence": "限界规上部规框架两条对角线差用标准钢卷尺测量，框架的立柱、横梁分别与钢轨平面的垂直度用线坠和钢直尺测量，框架横梁与钢轨平面的平行度用标准钢卷尺和平尺测量。",
+      "line_start": 360,
+      "parent_title": "地基及框架检查",
+      "parent_first_sentence": "地基及框架检查"
+    },
+    "6.5": {
+      "clause_no": "6.5",
+      "node_type": "clause",
+      "title": "测量或工作范围检查用钢直尺分别测量上部规叶板、下部规镶块的调整范围，并根据6.10.1中限界规横向尺寸、垂向尺寸的测量结果计算限界规的工作范围",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6939,
+        7069
+      ],
+      "own_text_span": [
+        6939,
+        7069
+      ],
+      "first_sentence": "测量或工作范围检查用钢直尺分别测量上部规叶板、下部规镶块的调整范围，并根据6.10.1中限界规横向尺寸、垂向尺寸的测量结果计算限界规的工作范围。",
+      "line_start": 368,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.6": {
+      "clause_no": "6.6",
+      "node_type": "clause",
+      "title": "限界规工作面表面粗糙度检查用表面粗糙度比较样块进行比较测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7069,
+        7107
+      ],
+      "own_text_span": [
+        7069,
+        7107
+      ],
+      "first_sentence": "限界规工作面表面粗糙度检查用表面粗糙度比较样块进行比较测量。",
+      "line_start": 375,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.7": {
+      "clause_no": "6.7",
+      "node_type": "clause",
+      "title": "限界规叶板直线度测量上部规工作边直线度用塞尺配合刀口形直尺或平尺测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7107,
+        7173
+      ],
+      "own_text_span": [
+        7107,
+        7173
+      ],
+      "first_sentence": "限界规叶板直线度测量上部规工作边直线度用塞尺配合刀口形直尺或平尺测量；",
+      "line_start": 379,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.8": {
+      "clause_no": "6.8",
+      "node_type": "clause",
+      "title": "限界规叶板复位误差测量分别推动上部规、下部规的叶板，使其偏离限界规工作平面约45°后，自动复位的叶板自由返回至静止，手动复位的叶板手动至限界规工作平面内，用钢直",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7173,
+        7301
+      ],
+      "own_text_span": [
+        7173,
+        7301
+      ],
+      "first_sentence": "限界规叶板复位误差测量分别推动上部规、下部规的叶板，使其偏离限界规工作平面约45°后，自动复位的叶板自由返回至静止，手动复位的叶板手动至限界规工作平面内，用钢直尺测量叶板工作边偏离限界规工作平面的垂直距离，测量结果即为限界规叶板复位误差",
+      "line_start": 384,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.9": {
+      "clause_no": "6.9",
+      "node_type": "clause",
+      "title": "工作平面与线路中心线的垂直度测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6",
+      "children": [
+        "6.9.1",
+        "6.9.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7301,
+        7603
+      ],
+      "own_text_span": [
+        7301,
+        7323
+      ],
+      "first_sentence": "工作平面与线路中心线的垂直度测量",
+      "line_start": 390,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.9.1": {
+      "clause_no": "6.9.1",
+      "node_type": "clause",
+      "title": "限界规用经纬仪和标准杆按照附录B测量限界规各标记点的坐标上部规",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7323,
+        7514
+      ],
+      "own_text_span": [
+        7323,
+        7514
+      ],
+      "first_sentence": "限界规用经纬仪和标准杆按照附录B测量限界规各标记点的坐标上部规：",
+      "line_start": 392,
+      "parent_title": "工作平面与线路中心线的垂直度测量",
+      "parent_first_sentence": "工作平面与线路中心线的垂直度测量"
+    },
+    "6.9.2": {
+      "clause_no": "6.9.2",
+      "node_type": "clause",
+      "title": "限界仪距轨面高 350 mm以上工作平面与线路中心线的垂直度按照C.1进行测量，距轨面高 350 mm以下工作平面与线路中心线的垂直度按照C.2 进行测量",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "6.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7514,
+        7603
+      ],
+      "own_text_span": [
+        7514,
+        7603
+      ],
+      "first_sentence": "限界仪距轨面高 350 mm以上工作平面与线路中心线的垂直度按照C.1进行测量，距轨面高 350 mm以下工作平面与线路中心线的垂直度按照C.2 进行测量。",
+      "line_start": 402,
+      "parent_title": "工作平面与线路中心线的垂直度测量",
+      "parent_first_sentence": "工作平面与线路中心线的垂直度测量"
+    },
+    "6.10": {
+      "clause_no": "6.10",
+      "node_type": "clause",
+      "title": "垂向尺寸和横向尺寸测量",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "6",
+      "children": [
+        "6.10.1",
+        "6.10.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7603,
+        8163
+      ],
+      "own_text_span": [
+        7603,
+        7621
+      ],
+      "first_sentence": "垂向尺寸和横向尺寸测量",
+      "line_start": 407,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.10.1": {
+      "clause_no": "6.10.1",
+      "node_type": "clause",
+      "title": "限界规按 6.9.1测量限界规各标记点的坐标在轨平面坐标系下，各标记点Y轴坐标值即为该标记点的垂向尺寸，,标记点X轴坐标值的绝对值即为该标记点的左或右侧横向尺寸",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "6.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7621,
+        7885
+      ],
+      "own_text_span": [
+        7621,
+        7885
+      ],
+      "first_sentence": "限界规按 6.9.1测量限界规各标记点的坐标在轨平面坐标系下，各标记点Y轴坐标值即为该标记点的垂向尺寸，,标记点X轴坐标值的绝对值即为该标记点的左或右侧横向尺寸。",
+      "line_start": 409,
+      "parent_title": "垂向尺寸和横向尺寸测量",
+      "parent_first_sentence": "垂向尺寸和横向尺寸测量"
+    },
+    "6.10.2": {
+      "clause_no": "6.10.2",
+      "node_type": "clause",
+      "title": "限界仪用轨距尺测量轨道在限界仪所在截面处的轨距",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7885,
+        8163
+      ],
+      "own_text_span": [
+        7885,
+        8163
+      ],
+      "first_sentence": "限界仪用轨距尺测量轨道在限界仪所在截面处的轨距。",
+      "line_start": 424,
+      "parent_title": "垂向尺寸和横向尺寸测量",
+      "parent_first_sentence": "垂向尺寸和横向尺寸测量"
+    },
+    "6.11": {
+      "clause_no": "6.11",
+      "node_type": "clause",
+      "title": "电源适应性试验用可调直流稳压电源作为限界仪电源，分别将电压值调整到额定值的90%和110%，对示值误差进行测量",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8163,
+        8228
+      ],
+      "own_text_span": [
+        8163,
+        8228
+      ],
+      "first_sentence": "电源适应性试验用可调直流稳压电源作为限界仪电源，分别将电压值调整到额定值的90%和110%，对示值误差进行测量。",
+      "line_start": 437,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.12": {
+      "clause_no": "6.12",
+      "node_type": "clause",
+      "title": "环境适应性试验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6",
+      "children": [
+        "6.12.1",
+        "6.12.2",
+        "6.12.3",
+        "6.12.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8228,
+        8466
+      ],
+      "own_text_span": [
+        8228,
+        8242
+      ],
+      "first_sentence": "环境适应性试验",
+      "line_start": 441,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "6.12.1": {
+      "clause_no": "6.12.1",
+      "node_type": "clause",
+      "title": "按GB/T 2423.1的规定进行低温试验,并在低温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8242,
+        8309
+      ],
+      "own_text_span": [
+        8242,
+        8309
+      ],
+      "first_sentence": "按GB/T 2423.1的规定进行低温试验,并在低温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差。",
+      "line_start": 443,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    "6.12.2": {
+      "clause_no": "6.12.2",
+      "node_type": "clause",
+      "title": "按GB/T 2423.2的规定进行高温试验,并在高温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8309,
+        8376
+      ],
+      "own_text_span": [
+        8309,
+        8376
+      ],
+      "first_sentence": "按GB/T 2423.2的规定进行高温试验,并在高温环境下测量限界仪的测距传感器、数据采集处理及显示系统的示值误差。",
+      "line_start": 445,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    "6.12.3": {
+      "clause_no": "6.12.3",
+      "node_type": "clause",
+      "title": "按GB/T 2423.3的规定进行恒定湿热试验",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8376,
+        8458
+      ],
+      "own_text_span": [
+        8376,
+        8458
+      ],
+      "first_sentence": "按GB/T 2423.3的规定进行恒定湿热试验。",
+      "line_start": 447,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    "6.12.4": {
+      "clause_no": "6.12.4",
+      "node_type": "clause",
+      "title": "",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "6.12",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8458,
+        8466
+      ],
+      "own_text_span": [
+        8458,
+        8466
+      ],
+      "first_sentence": "",
+      "line_start": 449,
+      "parent_title": "环境适应性试验",
+      "parent_first_sentence": "环境适应性试验"
+    },
+    "7": {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8466,
+        9778
+      ],
+      "own_text_span": [
+        8466,
+        8473
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 451,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "7.1": {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7",
+      "children": [
+        "表3",
+        "表3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8473,
+        9657
+      ],
+      "own_text_span": [
+        8473,
+        8511
+      ],
+      "first_sentence": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "line_start": 453,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "表3": {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "出厂检验及型式检验项目|  |  |  |  | 分类 |  | 型式 | 出厂 | 技术要求 | 试验方法 |  ||---|---|---|---|---|",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8511,
+        9119
+      ],
+      "own_text_span": [
+        8511,
+        9119
+      ],
+      "first_sentence": "出厂检验及型式检验项目|  |  |  |  | 分类 |  | 型式 | 出厂 | 技术要求 | 试验方法 |  ||---|---|---|---|---|---|---|---|---|---|---|| 序号 |  | 试验项目 |",
+      "line_start": 454,
+      "parent_title": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定",
+      "parent_first_sentence": "检验分为出厂检验和型式检验，出厂检验与型式检验项目应符合表3的规定"
+    },
+    "7.2": {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "检查装置应逐台进行出厂检验，合格后，出具产品合格证",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9657,
+        9687
+      ],
+      "own_text_span": [
+        9657,
+        9687
+      ],
+      "first_sentence": "检查装置应逐台进行出厂检验，合格后，出具产品合格证",
+      "line_start": 488,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "7.3": {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "有下列情况之一，应进行型式检验",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9687,
+        9778
+      ],
+      "own_text_span": [
+        9687,
+        9778
+      ],
+      "first_sentence": "有下列情况之一，应进行型式检验：",
+      "line_start": 489,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "8": {
+      "clause_no": "8",
+      "node_type": "chapter",
+      "title": "标志和包装",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": null,
+      "children": [
+        "8.1",
+        "8.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        9778,
+        10008
+      ],
+      "own_text_span": [
+        9778,
+        9787
+      ],
+      "first_sentence": "标志和包装",
+      "line_start": 495,
+      "fixed_title": "标志和包装",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "8.1": {
+      "clause_no": "8.1",
+      "node_type": "clause",
+      "title": "标志每台产品均应有铭牌",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9787,
+        9865
+      ],
+      "own_text_span": [
+        9787,
+        9865
+      ],
+      "first_sentence": "标志每台产品均应有铭牌。",
+      "line_start": 497,
+      "parent_title": "标志和包装",
+      "parent_first_sentence": "标志和包装"
+    },
+    "8.2": {
+      "clause_no": "8.2",
+      "node_type": "clause",
+      "title": "包装每台设备出厂时应提供产品合格证、使用和维护说明书、装箱单等",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9865,
+        10008
+      ],
+      "own_text_span": [
+        9865,
+        10008
+      ],
+      "first_sentence": "包装每台设备出厂时应提供产品合格证、使用和维护说明书、装箱单等。",
+      "line_start": 504,
+      "parent_title": "标志和包装",
+      "parent_first_sentence": "标志和包装"
+    },
+    "附录A": {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性）检查装置横向尺寸计算方法A.1对于进入符合GB146.2一2020线路的机车车辆，应按照GB146.1一2020 确定机车车辆限界距轨面某一高度处最大",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10008,
+        10569
+      ],
+      "own_text_span": [
+        10008,
+        10569
+      ],
+      "first_sentence": "（规范性）检查装置横向尺寸计算方法A.1对于进入符合GB146.2一2020线路的机车车辆，应按照GB146.1一2020 确定机车车辆限界距轨面某一高度处最大半宽,计算出最大容许半宽缩减量。",
+      "line_start": 516,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录B": {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "（规范性）非接触测量法测量限界规工作尺寸B.1被测面上标记点的布设标记点应布设在限界规的同一工作平面或其等效平面内,清晰且便于观测",
+      "page_start": 16,
+      "page_end": 22,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10569,
+        14891
+      ],
+      "own_text_span": [
+        10569,
+        14891
+      ],
+      "first_sentence": "（规范性）非接触测量法测量限界规工作尺寸B.1被测面上标记点的布设标记点应布设在限界规的同一工作平面或其等效平面内,清晰且便于观测。",
+      "line_start": 540,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录C": {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "（规范性）检查装置工作平面与线路中心线的垂直度测量方法C. 1距轨高 350 mm 以上工作平面将平尺搭在钢轨顶面，用平尺找到检查装置工作平面与轨顶面的交线或其",
+      "page_start": 22,
+      "page_end": 23,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        14891,
+        15270
+      ],
+      "own_text_span": [
+        14891,
+        15270
+      ],
+      "first_sentence": "（规范性）检查装置工作平面与线路中心线的垂直度测量方法C. 1距轨高 350 mm 以上工作平面将平尺搭在钢轨顶面，用平尺找到检查装置工作平面与轨顶面的交线或其他等效测量基准线，在检查装置工作平面或等效平面横向宽度范围内的不同位置及垂向不同",
+      "line_start": 765,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录D": {
+      "clause_no": "附录D",
+      "node_type": "appendix",
+      "title": "（规范性）接触测量法测量限界规工作尺寸D.1被测面上标记点的布设借助平尺和吊线坠，使用标准钢卷尺等量具对限界规每个直线段的至少两个被测点进行测量，选点原则应符合",
+      "page_start": 23,
+      "page_end": 27,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        15270,
+        16392
+      ],
+      "own_text_span": [
+        15270,
+        16392
+      ],
+      "first_sentence": "（规范性）接触测量法测量限界规工作尺寸D.1被测面上标记点的布设借助平尺和吊线坠，使用标准钢卷尺等量具对限界规每个直线段的至少两个被测点进行测量，选点原则应符合B.1 的规定。",
+      "line_start": 788,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    }
+  }
+}

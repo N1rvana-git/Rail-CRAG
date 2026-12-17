@@ -1,0 +1,2305 @@
+{
+  "standard_no": "GB 146.2-2020",
+  "source_file": "markdown/GB146.2-2020.md",
+  "body_start_offset": 1301,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1301,
+        1444
+      ],
+      "own_text_span": [
+        1301,
+        1444
+      ],
+      "first_sentence": "范围GB 146的本部分规定了 1 435 mm 标准轨距铁路线路的基本建筑限界、隧道建筑限界、桥梁建筑限界和桥隧建筑限界。",
+      "line_start": 74,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "2.1",
+        "2.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1444,
+        1631
+      ],
+      "own_text_span": [
+        1444,
+        1468
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 83,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2.1",
+      "node_type": "clause",
+      "title": "建筑限界structure gauge与线路中心线垂直的极限横断面轮廓",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "2",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1468,
+        1573
+      ],
+      "own_text_span": [
+        1468,
+        1573
+      ],
+      "first_sentence": "建筑限界structure gauge与线路中心线垂直的极限横断面轮廓。",
+      "line_start": 86,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "2.2",
+      "node_type": "clause",
+      "title": "线路设计速度design speed线路设计的列车最大行车速度",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "2",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1573,
+        1631
+      ],
+      "own_text_span": [
+        1573,
+        1631
+      ],
+      "first_sentence": "线路设计速度design speed线路设计的列车最大行车速度。",
+      "line_start": 90,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "总则",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1631,
+        1835
+      ],
+      "own_text_span": [
+        1631,
+        1637
+      ],
+      "first_sentence": "总则",
+      "line_start": 96,
+      "fixed_title": "总则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "无论用新钢轨或旧钢轨（包括远期更换重轨加厚道床），从轨面算起的建筑限界尺寸，均应符合规定",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1637,
+        1688
+      ],
+      "own_text_span": [
+        1637,
+        1688
+      ],
+      "first_sentence": "无论用新钢轨或旧钢轨（包括远期更换重轨加厚道床），从轨面算起的建筑限界尺寸，均应符合规定。",
+      "line_start": 98,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "本部分各建筑限界图上的尺寸是以水平直道上的线路制定的",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1688,
+        1720
+      ],
+      "own_text_span": [
+        1688,
+        1720
+      ],
+      "first_sentence": "本部分各建筑限界图上的尺寸是以水平直道上的线路制定的。",
+      "line_start": 100,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "在曲线部分相邻线路中心距离以及线路中心线至建筑物间的扩大距离，应按规定的曲线加宽公式计算",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1720,
+        1771
+      ],
+      "own_text_span": [
+        1720,
+        1771
+      ],
+      "first_sentence": "在曲线部分相邻线路中心距离以及线路中心线至建筑物间的扩大距离，应按规定的曲线加宽公式计算。",
+      "line_start": 101,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "在曲线部分由于外轨超高关系,建筑限界的垂直高度应自内、外两钢轨最高点所组成的直线上算起",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1771,
+        1835
+      ],
+      "own_text_span": [
+        1771,
+        1835
+      ],
+      "first_sentence": "在曲线部分由于外轨超高关系,建筑限界的垂直高度应自内、外两钢轨最高点所组成的直线上算起；",
+      "line_start": 103,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "客货共线铁路建筑限界",
+      "page_start": 3,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1835,
+        4283
+      ],
+      "own_text_span": [
+        1835,
+        1859
+      ],
+      "first_sentence": "v<160 km/h 客货共线铁路建筑限界",
+      "line_start": 106,
+      "fixed_title": "客货共线铁路建筑限界",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "基本建筑限界",
+      "page_start": 3,
+      "page_end": 5,
+      "parent": "4",
+      "children": [
+        "4.1.1",
+        "4.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1859,
+        3075
+      ],
+      "own_text_span": [
+        1859,
+        1871
+      ],
+      "first_sentence": "基本建筑限界",
+      "line_start": 108,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v<160 km/h 客货共线铁路建筑限界"
+    },
+    {
+      "clause_no": "4.1.1",
+      "node_type": "clause",
+      "title": "建限-1",
+      "page_start": 3,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [
+        "4.1.1.1",
+        "4.1.1.2",
+        "4.1.1.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1871,
+        2819
+      ],
+      "own_text_span": [
+        1871,
+        1883
+      ],
+      "first_sentence": "建限-1",
+      "line_start": 110,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    {
+      "clause_no": "4.1.1.1",
+      "node_type": "clause",
+      "title": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "4.1.1",
+      "children": [
+        "图1"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        1883,
+        2385
+      ],
+      "own_text_span": [
+        1883,
+        2376
+      ],
+      "first_sentence": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page:",
+      "line_start": 112,
+      "parent_title": "建限-1",
+      "parent_first_sentence": "建限-1"
+    },
+    {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "廷建限-1",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4.1.1.1",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        2376,
+        2385
+      ],
+      "own_text_span": [
+        2376,
+        2385
+      ],
+      "first_sentence": "廷建限-1",
+      "line_start": 148,
+      "parent_title": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page",
+      "parent_first_sentence": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page:"
+    },
+    {
+      "clause_no": "4.1.1.2",
+      "node_type": "clause",
+      "title": "建限-1适用于 1959年后新建或改建为<160 km/h客货共线铁路",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        2385,
+        2430
+      ],
+      "own_text_span": [
+        2385,
+        2430
+      ],
+      "first_sentence": "建限-1适用于 1959年后新建或改建为<160 km/h客货共线铁路。",
+      "line_start": 150,
+      "parent_title": "建限-1",
+      "parent_first_sentence": "建限-1"
+    },
+    {
+      "clause_no": "4.1.1.3",
+      "node_type": "clause",
+      "title": "在曲线上建筑限界加宽量按式（1）、式（2）、式（3)计算",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "4.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        2430,
+        2819
+      ],
+      "own_text_span": [
+        2430,
+        2819
+      ],
+      "first_sentence": "在曲线上建筑限界加宽量按式（1）、式（2）、式（3)计算：",
+      "line_start": 151,
+      "parent_title": "建限-1",
+      "parent_first_sentence": "建限-1"
+    },
+    {
+      "clause_no": "4.1.2",
+      "node_type": "clause",
+      "title": "建限-2建限-2 见图 2",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [
+        "图2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2819,
+        3075
+      ],
+      "own_text_span": [
+        2819,
+        3067
+      ],
+      "first_sentence": "建限-2建限-2 见图 2。",
+      "line_start": 181,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "建限-2",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3067,
+        3075
+      ],
+      "own_text_span": [
+        3067,
+        3075
+      ],
+      "first_sentence": "建限-2",
+      "line_start": 204,
+      "parent_title": "建限-2建限-2 见图 2",
+      "parent_first_sentence": "建限-2建限-2 见图 2。"
+    },
+    {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "隧道建筑限界",
+      "page_start": 5,
+      "page_end": 7,
+      "parent": "4",
+      "children": [
+        "4.2.1",
+        "4.2.2",
+        "4.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3075,
+        3686
+      ],
+      "own_text_span": [
+        3075,
+        3087
+      ],
+      "first_sentence": "隧道建筑限界",
+      "line_start": 206,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v<160 km/h 客货共线铁路建筑限界"
+    },
+    {
+      "clause_no": "4.2.1",
+      "node_type": "clause",
+      "title": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [
+        "图3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3087,
+        3336
+      ],
+      "own_text_span": [
+        3087,
+        3328
+      ],
+      "first_sentence": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3。",
+      "line_start": 208,
+      "parent_title": "隧道建筑限界",
+      "parent_first_sentence": "隧道建筑限界"
+    },
+    {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "隧限-1",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3328,
+        3336
+      ],
+      "own_text_span": [
+        3328,
+        3336
+      ],
+      "first_sentence": "隧限-1",
+      "line_start": 236,
+      "parent_title": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3",
+      "parent_first_sentence": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3。"
+    },
+    {
+      "clause_no": "4.2.2",
+      "node_type": "clause",
+      "title": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "4.2",
+      "children": [
+        "图4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3336,
+        3635
+      ],
+      "own_text_span": [
+        3336,
+        3627
+      ],
+      "first_sentence": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4。",
+      "line_start": 238,
+      "parent_title": "隧道建筑限界",
+      "parent_first_sentence": "隧道建筑限界"
+    },
+    {
+      "clause_no": "图4",
+      "node_type": "figure",
+      "title": "隧限-2",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "4.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3627,
+        3635
+      ],
+      "own_text_span": [
+        3627,
+        3635
+      ],
+      "first_sentence": "隧限-2",
+      "line_start": 267,
+      "parent_title": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4",
+      "parent_first_sentence": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4。"
+    },
+    {
+      "clause_no": "4.2.3",
+      "node_type": "clause",
+      "title": "在曲线上隧道建筑限界加宽量计算在曲线上隧道建筑限界加宽量计算方法见4.1.1.3",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3635,
+        3686
+      ],
+      "own_text_span": [
+        3635,
+        3686
+      ],
+      "first_sentence": "在曲线上隧道建筑限界加宽量计算在曲线上隧道建筑限界加宽量计算方法见4.1.1.3。",
+      "line_start": 269,
+      "parent_title": "隧道建筑限界",
+      "parent_first_sentence": "隧道建筑限界"
+    },
+    {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "桥梁建筑限界",
+      "page_start": 7,
+      "page_end": 9,
+      "parent": "4",
+      "children": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3686,
+        4283
+      ],
+      "own_text_span": [
+        3686,
+        3698
+      ],
+      "first_sentence": "桥梁建筑限界",
+      "line_start": 273,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v<160 km/h 客货共线铁路建筑限界"
+    },
+    {
+      "clause_no": "4.3.1",
+      "node_type": "clause",
+      "title": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [
+        "图5"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3698,
+        3940
+      ],
+      "own_text_span": [
+        3698,
+        3932
+      ],
+      "first_sentence": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5。",
+      "line_start": 275,
+      "parent_title": "桥梁建筑限界",
+      "parent_first_sentence": "桥梁建筑限界"
+    },
+    {
+      "clause_no": "图5",
+      "node_type": "figure",
+      "title": "桥限-1",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3932,
+        3940
+      ],
+      "own_text_span": [
+        3932,
+        3940
+      ],
+      "first_sentence": "桥限-1",
+      "line_start": 300,
+      "parent_title": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5",
+      "parent_first_sentence": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5。"
+    },
+    {
+      "clause_no": "4.3.2",
+      "node_type": "clause",
+      "title": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "4.3",
+      "children": [
+        "图6"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3940,
+        4232
+      ],
+      "own_text_span": [
+        3940,
+        4182
+      ],
+      "first_sentence": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6。",
+      "line_start": 302,
+      "parent_title": "桥梁建筑限界",
+      "parent_first_sentence": "桥梁建筑限界"
+    },
+    {
+      "clause_no": "图6",
+      "node_type": "figure",
+      "title": "桥限-26<!-- page",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "4.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4182,
+        4232
+      ],
+      "own_text_span": [
+        4182,
+        4232
+      ],
+      "first_sentence": "桥限-26<!-- page:",
+      "line_start": 323,
+      "parent_title": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6",
+      "parent_first_sentence": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6。"
+    },
+    {
+      "clause_no": "4.3.3",
+      "node_type": "clause",
+      "title": "在曲线上桥梁建筑限界加宽量计算在曲线上桥梁建筑限界加宽量计算方法见4.1.1.3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4232,
+        4283
+      ],
+      "own_text_span": [
+        4232,
+        4283
+      ],
+      "first_sentence": "在曲线上桥梁建筑限界加宽量计算在曲线上桥梁建筑限界加宽量计算方法见4.1.1.3。",
+      "line_start": 331,
+      "parent_title": "桥梁建筑限界",
+      "parent_first_sentence": "桥梁建筑限界"
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "客货共线铁路建筑限界",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4283,
+        5286
+      ],
+      "own_text_span": [
+        4283,
+        4307
+      ],
+      "first_sentence": "v>160 km/h客货共线铁路建筑限界",
+      "line_start": 335,
+      "fixed_title": "客货共线铁路建筑限界",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "基本建筑限界",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.1.1",
+        "5.1.2",
+        "5.1.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4307,
+        4898
+      ],
+      "own_text_span": [
+        4307,
+        4319
+      ],
+      "first_sentence": "基本建筑限界",
+      "line_start": 337,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v>160 km/h客货共线铁路建筑限界"
+    },
+    {
+      "clause_no": "5.1.1",
+      "node_type": "clause",
+      "title": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1",
+      "children": [
+        "图7"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4319,
+        4815
+      ],
+      "own_text_span": [
+        4319,
+        4808
+      ],
+      "first_sentence": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7。",
+      "line_start": 339,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    {
+      "clause_no": "图7",
+      "node_type": "figure",
+      "title": "建限-3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4808,
+        4815
+      ],
+      "own_text_span": [
+        4808,
+        4815
+      ],
+      "first_sentence": "建限-3",
+      "line_start": 366,
+      "parent_title": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7",
+      "parent_first_sentence": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7。"
+    },
+    {
+      "clause_no": "5.1.2",
+      "node_type": "clause",
+      "title": "建限-3 适用于 2003 年后新建或改建为 >160 km/h 的客货共线铁路",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4815,
+        4863
+      ],
+      "own_text_span": [
+        4815,
+        4863
+      ],
+      "first_sentence": "建限-3 适用于 2003 年后新建或改建为 >160 km/h 的客货共线铁路。",
+      "line_start": 367,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    {
+      "clause_no": "5.1.3",
+      "node_type": "clause",
+      "title": "在曲线上基本建筑限界加宽尺寸计算方法见4.1.1.3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4863,
+        4898
+      ],
+      "own_text_span": [
+        4863,
+        4898
+      ],
+      "first_sentence": "在曲线上基本建筑限界加宽尺寸计算方法见4.1.1.3。",
+      "line_start": 368,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "桥隧建筑限界",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "5",
+      "children": [
+        "5.2.1",
+        "5.2.2",
+        "5.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4898,
+        5286
+      ],
+      "own_text_span": [
+        4898,
+        4910
+      ],
+      "first_sentence": "桥隧建筑限界",
+      "line_start": 370,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v>160 km/h客货共线铁路建筑限界"
+    },
+    {
+      "clause_no": "5.2.1",
+      "node_type": "clause",
+      "title": "内燃牵引区段桥隧建筑限界，采用桥限-1的轮廓尺寸，见图5",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4910,
+        4983
+      ],
+      "own_text_span": [
+        4910,
+        4983
+      ],
+      "first_sentence": "内燃牵引区段桥隧建筑限界，采用桥限-1的轮廓尺寸，见图5。",
+      "line_start": 372,
+      "parent_title": "桥隧建筑限界",
+      "parent_first_sentence": "桥隧建筑限界"
+    },
+    {
+      "clause_no": "5.2.2",
+      "node_type": "clause",
+      "title": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "5.2",
+      "children": [
+        "图8"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4983,
+        5252
+      ],
+      "own_text_span": [
+        4983,
+        5244
+      ],
+      "first_sentence": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8。",
+      "line_start": 374,
+      "parent_title": "桥隧建筑限界",
+      "parent_first_sentence": "桥隧建筑限界"
+    },
+    {
+      "clause_no": "图8",
+      "node_type": "figure",
+      "title": "桥隧限-1",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5244,
+        5252
+      ],
+      "own_text_span": [
+        5244,
+        5252
+      ],
+      "first_sentence": "桥隧限-1",
+      "line_start": 401,
+      "parent_title": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8",
+      "parent_first_sentence": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8。"
+    },
+    {
+      "clause_no": "5.2.3",
+      "node_type": "clause",
+      "title": "曲线上桥隧建筑限界加宽尺寸计算方法见4.1.1.3",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5252,
+        5286
+      ],
+      "own_text_span": [
+        5252,
+        5286
+      ],
+      "first_sentence": "曲线上桥隧建筑限界加宽尺寸计算方法见4.1.1.3。",
+      "line_start": 402,
+      "parent_title": "桥隧建筑限界",
+      "parent_first_sentence": "桥隧建筑限界"
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "客运专线铁路建筑限界",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        5286,
+        6158
+      ],
+      "own_text_span": [
+        5286,
+        5300
+      ],
+      "first_sentence": "客运专线铁路建筑限界",
+      "line_start": 404,
+      "fixed_title": "客运专线铁路建筑限界",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "6",
+      "children": [
+        "图9"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5300,
+        5843
+      ],
+      "own_text_span": [
+        5300,
+        5834
+      ],
+      "first_sentence": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page:",
+      "line_start": 406,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    },
+    {
+      "clause_no": "图9",
+      "node_type": "figure",
+      "title": "建限-4",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5834,
+        5843
+      ],
+      "own_text_span": [
+        5834,
+        5843
+      ],
+      "first_sentence": "建限-4",
+      "line_start": 442,
+      "parent_title": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page",
+      "parent_first_sentence": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page:"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "建限-4 适用于 2000 年后新建及改建的客运专线铁路",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5843,
+        5877
+      ],
+      "own_text_span": [
+        5843,
+        5877
+      ],
+      "first_sentence": "建限-4 适用于 2000 年后新建及改建的客运专线铁路。",
+      "line_start": 444,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    },
+    {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "曲线上建筑限界加宽量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5877,
+        6062
+      ],
+      "own_text_span": [
+        5877,
+        6062
+      ],
+      "first_sentence": "曲线上建筑限界加宽量：",
+      "line_start": 445,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    },
+    {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "曲线上的站线侧信号机及接触网、跨线桥、天桥、电力照明、雨棚等杆柱和高架候车室结构柱的建筑限界，站内反方向运行矮柱出站信号机建筑限界，站台建筑限界等的加宽计算方法",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6062,
+        6158
+      ],
+      "own_text_span": [
+        6062,
+        6158
+      ],
+      "first_sentence": "曲线上的站线侧信号机及接触网、跨线桥、天桥、电力照明、雨棚等杆柱和高架候车室结构柱的建筑限界，站内反方向运行矮柱出站信号机建筑限界，站台建筑限界等的加宽计算方法见4.1.1.3。",
+      "line_start": 453,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1301,
+        1444
+      ],
+      "own_text_span": [
+        1301,
+        1444
+      ],
+      "first_sentence": "范围GB 146的本部分规定了 1 435 mm 标准轨距铁路线路的基本建筑限界、隧道建筑限界、桥梁建筑限界和桥隧建筑限界。",
+      "line_start": 74,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "2.1",
+        "2.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1444,
+        1631
+      ],
+      "own_text_span": [
+        1444,
+        1468
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 83,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2.1": {
+      "clause_no": "2.1",
+      "node_type": "clause",
+      "title": "建筑限界structure gauge与线路中心线垂直的极限横断面轮廓",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "2",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1468,
+        1573
+      ],
+      "own_text_span": [
+        1468,
+        1573
+      ],
+      "first_sentence": "建筑限界structure gauge与线路中心线垂直的极限横断面轮廓。",
+      "line_start": 86,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "2.2": {
+      "clause_no": "2.2",
+      "node_type": "clause",
+      "title": "线路设计速度design speed线路设计的列车最大行车速度",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "2",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1573,
+        1631
+      ],
+      "own_text_span": [
+        1573,
+        1631
+      ],
+      "first_sentence": "线路设计速度design speed线路设计的列车最大行车速度。",
+      "line_start": 90,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "总则",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1631,
+        1835
+      ],
+      "own_text_span": [
+        1631,
+        1637
+      ],
+      "first_sentence": "总则",
+      "line_start": 96,
+      "fixed_title": "总则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "无论用新钢轨或旧钢轨（包括远期更换重轨加厚道床），从轨面算起的建筑限界尺寸，均应符合规定",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1637,
+        1688
+      ],
+      "own_text_span": [
+        1637,
+        1688
+      ],
+      "first_sentence": "无论用新钢轨或旧钢轨（包括远期更换重轨加厚道床），从轨面算起的建筑限界尺寸，均应符合规定。",
+      "line_start": 98,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "本部分各建筑限界图上的尺寸是以水平直道上的线路制定的",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1688,
+        1720
+      ],
+      "own_text_span": [
+        1688,
+        1720
+      ],
+      "first_sentence": "本部分各建筑限界图上的尺寸是以水平直道上的线路制定的。",
+      "line_start": 100,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "3.3": {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "在曲线部分相邻线路中心距离以及线路中心线至建筑物间的扩大距离，应按规定的曲线加宽公式计算",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1720,
+        1771
+      ],
+      "own_text_span": [
+        1720,
+        1771
+      ],
+      "first_sentence": "在曲线部分相邻线路中心距离以及线路中心线至建筑物间的扩大距离，应按规定的曲线加宽公式计算。",
+      "line_start": 101,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "3.4": {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "在曲线部分由于外轨超高关系,建筑限界的垂直高度应自内、外两钢轨最高点所组成的直线上算起",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1771,
+        1835
+      ],
+      "own_text_span": [
+        1771,
+        1835
+      ],
+      "first_sentence": "在曲线部分由于外轨超高关系,建筑限界的垂直高度应自内、外两钢轨最高点所组成的直线上算起；",
+      "line_start": 103,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "客货共线铁路建筑限界",
+      "page_start": 3,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1835,
+        4283
+      ],
+      "own_text_span": [
+        1835,
+        1859
+      ],
+      "first_sentence": "v<160 km/h 客货共线铁路建筑限界",
+      "line_start": 106,
+      "fixed_title": "客货共线铁路建筑限界",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "4.1": {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "基本建筑限界",
+      "page_start": 3,
+      "page_end": 5,
+      "parent": "4",
+      "children": [
+        "4.1.1",
+        "4.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1859,
+        3075
+      ],
+      "own_text_span": [
+        1859,
+        1871
+      ],
+      "first_sentence": "基本建筑限界",
+      "line_start": 108,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v<160 km/h 客货共线铁路建筑限界"
+    },
+    "4.1.1": {
+      "clause_no": "4.1.1",
+      "node_type": "clause",
+      "title": "建限-1",
+      "page_start": 3,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [
+        "4.1.1.1",
+        "4.1.1.2",
+        "4.1.1.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1871,
+        2819
+      ],
+      "own_text_span": [
+        1871,
+        1883
+      ],
+      "first_sentence": "建限-1",
+      "line_start": 110,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    "4.1.1.1": {
+      "clause_no": "4.1.1.1",
+      "node_type": "clause",
+      "title": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "4.1.1",
+      "children": [
+        "图1"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        1883,
+        2385
+      ],
+      "own_text_span": [
+        1883,
+        2376
+      ],
+      "first_sentence": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page:",
+      "line_start": 112,
+      "parent_title": "建限-1",
+      "parent_first_sentence": "建限-1"
+    },
+    "图1": {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "廷建限-1",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4.1.1.1",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        2376,
+        2385
+      ],
+      "own_text_span": [
+        2376,
+        2385
+      ],
+      "first_sentence": "廷建限-1",
+      "line_start": 148,
+      "parent_title": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page",
+      "parent_first_sentence": "建限-1 是 <160 km/h客货共线铁路的基本建筑限界，见图1<!-- page:"
+    },
+    "4.1.1.2": {
+      "clause_no": "4.1.1.2",
+      "node_type": "clause",
+      "title": "建限-1适用于 1959年后新建或改建为<160 km/h客货共线铁路",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "4.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        2385,
+        2430
+      ],
+      "own_text_span": [
+        2385,
+        2430
+      ],
+      "first_sentence": "建限-1适用于 1959年后新建或改建为<160 km/h客货共线铁路。",
+      "line_start": 150,
+      "parent_title": "建限-1",
+      "parent_first_sentence": "建限-1"
+    },
+    "4.1.1.3": {
+      "clause_no": "4.1.1.3",
+      "node_type": "clause",
+      "title": "在曲线上建筑限界加宽量按式（1）、式（2）、式（3)计算",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "4.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        2430,
+        2819
+      ],
+      "own_text_span": [
+        2430,
+        2819
+      ],
+      "first_sentence": "在曲线上建筑限界加宽量按式（1）、式（2）、式（3)计算：",
+      "line_start": 151,
+      "parent_title": "建限-1",
+      "parent_first_sentence": "建限-1"
+    },
+    "4.1.2": {
+      "clause_no": "4.1.2",
+      "node_type": "clause",
+      "title": "建限-2建限-2 见图 2",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [
+        "图2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2819,
+        3075
+      ],
+      "own_text_span": [
+        2819,
+        3067
+      ],
+      "first_sentence": "建限-2建限-2 见图 2。",
+      "line_start": 181,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    "图2": {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "建限-2",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3067,
+        3075
+      ],
+      "own_text_span": [
+        3067,
+        3075
+      ],
+      "first_sentence": "建限-2",
+      "line_start": 204,
+      "parent_title": "建限-2建限-2 见图 2",
+      "parent_first_sentence": "建限-2建限-2 见图 2。"
+    },
+    "4.2": {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "隧道建筑限界",
+      "page_start": 5,
+      "page_end": 7,
+      "parent": "4",
+      "children": [
+        "4.2.1",
+        "4.2.2",
+        "4.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3075,
+        3686
+      ],
+      "own_text_span": [
+        3075,
+        3087
+      ],
+      "first_sentence": "隧道建筑限界",
+      "line_start": 206,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v<160 km/h 客货共线铁路建筑限界"
+    },
+    "4.2.1": {
+      "clause_no": "4.2.1",
+      "node_type": "clause",
+      "title": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [
+        "图3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3087,
+        3336
+      ],
+      "own_text_span": [
+        3087,
+        3328
+      ],
+      "first_sentence": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3。",
+      "line_start": 208,
+      "parent_title": "隧道建筑限界",
+      "parent_first_sentence": "隧道建筑限界"
+    },
+    "图3": {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "隧限-1",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3328,
+        3336
+      ],
+      "own_text_span": [
+        3328,
+        3336
+      ],
+      "first_sentence": "隧限-1",
+      "line_start": 236,
+      "parent_title": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3",
+      "parent_first_sentence": "隧限-1隧限-1 适用于 1959年后新建或改建为 <160 km/h 的内燃牵引铁路，见图 3。"
+    },
+    "4.2.2": {
+      "clause_no": "4.2.2",
+      "node_type": "clause",
+      "title": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "4.2",
+      "children": [
+        "图4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3336,
+        3635
+      ],
+      "own_text_span": [
+        3336,
+        3627
+      ],
+      "first_sentence": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4。",
+      "line_start": 238,
+      "parent_title": "隧道建筑限界",
+      "parent_first_sentence": "隧道建筑限界"
+    },
+    "图4": {
+      "clause_no": "图4",
+      "node_type": "figure",
+      "title": "隧限-2",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "4.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3627,
+        3635
+      ],
+      "own_text_span": [
+        3627,
+        3635
+      ],
+      "first_sentence": "隧限-2",
+      "line_start": 267,
+      "parent_title": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4",
+      "parent_first_sentence": "隧限-2隧限-2适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 4。"
+    },
+    "4.2.3": {
+      "clause_no": "4.2.3",
+      "node_type": "clause",
+      "title": "在曲线上隧道建筑限界加宽量计算在曲线上隧道建筑限界加宽量计算方法见4.1.1.3",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3635,
+        3686
+      ],
+      "own_text_span": [
+        3635,
+        3686
+      ],
+      "first_sentence": "在曲线上隧道建筑限界加宽量计算在曲线上隧道建筑限界加宽量计算方法见4.1.1.3。",
+      "line_start": 269,
+      "parent_title": "隧道建筑限界",
+      "parent_first_sentence": "隧道建筑限界"
+    },
+    "4.3": {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "桥梁建筑限界",
+      "page_start": 7,
+      "page_end": 9,
+      "parent": "4",
+      "children": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3686,
+        4283
+      ],
+      "own_text_span": [
+        3686,
+        3698
+      ],
+      "first_sentence": "桥梁建筑限界",
+      "line_start": 273,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v<160 km/h 客货共线铁路建筑限界"
+    },
+    "4.3.1": {
+      "clause_no": "4.3.1",
+      "node_type": "clause",
+      "title": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [
+        "图5"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3698,
+        3940
+      ],
+      "own_text_span": [
+        3698,
+        3932
+      ],
+      "first_sentence": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5。",
+      "line_start": 275,
+      "parent_title": "桥梁建筑限界",
+      "parent_first_sentence": "桥梁建筑限界"
+    },
+    "图5": {
+      "clause_no": "图5",
+      "node_type": "figure",
+      "title": "桥限-1",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        3932,
+        3940
+      ],
+      "own_text_span": [
+        3932,
+        3940
+      ],
+      "first_sentence": "桥限-1",
+      "line_start": 300,
+      "parent_title": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5",
+      "parent_first_sentence": "桥限-1桥限-1适用于 1959年后新建或改建为 ~<160 km/h 的内燃牵引铁路的桥梁，见图5。"
+    },
+    "4.3.2": {
+      "clause_no": "4.3.2",
+      "node_type": "clause",
+      "title": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "4.3",
+      "children": [
+        "图6"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3940,
+        4232
+      ],
+      "own_text_span": [
+        3940,
+        4182
+      ],
+      "first_sentence": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6。",
+      "line_start": 302,
+      "parent_title": "桥梁建筑限界",
+      "parent_first_sentence": "桥梁建筑限界"
+    },
+    "图6": {
+      "clause_no": "图6",
+      "node_type": "figure",
+      "title": "桥限-26<!-- page",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "4.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4182,
+        4232
+      ],
+      "own_text_span": [
+        4182,
+        4232
+      ],
+      "first_sentence": "桥限-26<!-- page:",
+      "line_start": 323,
+      "parent_title": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6",
+      "parent_first_sentence": "桥限-2桥限-2 适用于 1959 年后新建或改建为 <160 km/h的电力牵引铁路，见图 6。"
+    },
+    "4.3.3": {
+      "clause_no": "4.3.3",
+      "node_type": "clause",
+      "title": "在曲线上桥梁建筑限界加宽量计算在曲线上桥梁建筑限界加宽量计算方法见4.1.1.3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4232,
+        4283
+      ],
+      "own_text_span": [
+        4232,
+        4283
+      ],
+      "first_sentence": "在曲线上桥梁建筑限界加宽量计算在曲线上桥梁建筑限界加宽量计算方法见4.1.1.3。",
+      "line_start": 331,
+      "parent_title": "桥梁建筑限界",
+      "parent_first_sentence": "桥梁建筑限界"
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "客货共线铁路建筑限界",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4283,
+        5286
+      ],
+      "own_text_span": [
+        4283,
+        4307
+      ],
+      "first_sentence": "v>160 km/h客货共线铁路建筑限界",
+      "line_start": 335,
+      "fixed_title": "客货共线铁路建筑限界",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "基本建筑限界",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "5.1.1",
+        "5.1.2",
+        "5.1.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4307,
+        4898
+      ],
+      "own_text_span": [
+        4307,
+        4319
+      ],
+      "first_sentence": "基本建筑限界",
+      "line_start": 337,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v>160 km/h客货共线铁路建筑限界"
+    },
+    "5.1.1": {
+      "clause_no": "5.1.1",
+      "node_type": "clause",
+      "title": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1",
+      "children": [
+        "图7"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4319,
+        4815
+      ],
+      "own_text_span": [
+        4319,
+        4808
+      ],
+      "first_sentence": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7。",
+      "line_start": 339,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    "图7": {
+      "clause_no": "图7",
+      "node_type": "figure",
+      "title": "建限-3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4808,
+        4815
+      ],
+      "own_text_span": [
+        4808,
+        4815
+      ],
+      "first_sentence": "建限-3",
+      "line_start": 366,
+      "parent_title": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7",
+      "parent_first_sentence": "建限-3 是 >160 km/h 客货共线铁路的基本建筑限界，见图 7。"
+    },
+    "5.1.2": {
+      "clause_no": "5.1.2",
+      "node_type": "clause",
+      "title": "建限-3 适用于 2003 年后新建或改建为 >160 km/h 的客货共线铁路",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4815,
+        4863
+      ],
+      "own_text_span": [
+        4815,
+        4863
+      ],
+      "first_sentence": "建限-3 适用于 2003 年后新建或改建为 >160 km/h 的客货共线铁路。",
+      "line_start": 367,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    "5.1.3": {
+      "clause_no": "5.1.3",
+      "node_type": "clause",
+      "title": "在曲线上基本建筑限界加宽尺寸计算方法见4.1.1.3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4863,
+        4898
+      ],
+      "own_text_span": [
+        4863,
+        4898
+      ],
+      "first_sentence": "在曲线上基本建筑限界加宽尺寸计算方法见4.1.1.3。",
+      "line_start": 368,
+      "parent_title": "基本建筑限界",
+      "parent_first_sentence": "基本建筑限界"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "桥隧建筑限界",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "5",
+      "children": [
+        "5.2.1",
+        "5.2.2",
+        "5.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4898,
+        5286
+      ],
+      "own_text_span": [
+        4898,
+        4910
+      ],
+      "first_sentence": "桥隧建筑限界",
+      "line_start": 370,
+      "parent_title": "客货共线铁路建筑限界",
+      "parent_first_sentence": "v>160 km/h客货共线铁路建筑限界"
+    },
+    "5.2.1": {
+      "clause_no": "5.2.1",
+      "node_type": "clause",
+      "title": "内燃牵引区段桥隧建筑限界，采用桥限-1的轮廓尺寸，见图5",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4910,
+        4983
+      ],
+      "own_text_span": [
+        4910,
+        4983
+      ],
+      "first_sentence": "内燃牵引区段桥隧建筑限界，采用桥限-1的轮廓尺寸，见图5。",
+      "line_start": 372,
+      "parent_title": "桥隧建筑限界",
+      "parent_first_sentence": "桥隧建筑限界"
+    },
+    "5.2.2": {
+      "clause_no": "5.2.2",
+      "node_type": "clause",
+      "title": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "5.2",
+      "children": [
+        "图8"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4983,
+        5252
+      ],
+      "own_text_span": [
+        4983,
+        5244
+      ],
+      "first_sentence": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8。",
+      "line_start": 374,
+      "parent_title": "桥隧建筑限界",
+      "parent_first_sentence": "桥隧建筑限界"
+    },
+    "图8": {
+      "clause_no": "图8",
+      "node_type": "figure",
+      "title": "桥隧限-1",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5244,
+        5252
+      ],
+      "own_text_span": [
+        5244,
+        5252
+      ],
+      "first_sentence": "桥隧限-1",
+      "line_start": 401,
+      "parent_title": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8",
+      "parent_first_sentence": "电力牵引区段桥隧建筑限界，为桥隧限-1，见图 8。"
+    },
+    "5.2.3": {
+      "clause_no": "5.2.3",
+      "node_type": "clause",
+      "title": "曲线上桥隧建筑限界加宽尺寸计算方法见4.1.1.3",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "5.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5252,
+        5286
+      ],
+      "own_text_span": [
+        5252,
+        5286
+      ],
+      "first_sentence": "曲线上桥隧建筑限界加宽尺寸计算方法见4.1.1.3。",
+      "line_start": 402,
+      "parent_title": "桥隧建筑限界",
+      "parent_first_sentence": "桥隧建筑限界"
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "客运专线铁路建筑限界",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        5286,
+        6158
+      ],
+      "own_text_span": [
+        5286,
+        5300
+      ],
+      "first_sentence": "客运专线铁路建筑限界",
+      "line_start": 404,
+      "fixed_title": "客运专线铁路建筑限界",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "6",
+      "children": [
+        "图9"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5300,
+        5843
+      ],
+      "own_text_span": [
+        5300,
+        5834
+      ],
+      "first_sentence": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page:",
+      "line_start": 406,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    },
+    "图9": {
+      "clause_no": "图9",
+      "node_type": "figure",
+      "title": "建限-4",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5834,
+        5843
+      ],
+      "own_text_span": [
+        5834,
+        5843
+      ],
+      "first_sentence": "建限-4",
+      "line_start": 442,
+      "parent_title": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page",
+      "parent_first_sentence": "建限-4 是客运专线铁路的基本建筑限界，见图 98<!-- page:"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "建限-4 适用于 2000 年后新建及改建的客运专线铁路",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5843,
+        5877
+      ],
+      "own_text_span": [
+        5843,
+        5877
+      ],
+      "first_sentence": "建限-4 适用于 2000 年后新建及改建的客运专线铁路。",
+      "line_start": 444,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    },
+    "6.3": {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "曲线上建筑限界加宽量",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5877,
+        6062
+      ],
+      "own_text_span": [
+        5877,
+        6062
+      ],
+      "first_sentence": "曲线上建筑限界加宽量：",
+      "line_start": 445,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    },
+    "6.4": {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "曲线上的站线侧信号机及接触网、跨线桥、天桥、电力照明、雨棚等杆柱和高架候车室结构柱的建筑限界，站内反方向运行矮柱出站信号机建筑限界，站台建筑限界等的加宽计算方法",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6062,
+        6158
+      ],
+      "own_text_span": [
+        6062,
+        6158
+      ],
+      "first_sentence": "曲线上的站线侧信号机及接触网、跨线桥、天桥、电力照明、雨棚等杆柱和高架候车室结构柱的建筑限界，站内反方向运行矮柱出站信号机建筑限界，站台建筑限界等的加宽计算方法见4.1.1.3。",
+      "line_start": 453,
+      "parent_title": "客运专线铁路建筑限界",
+      "parent_first_sentence": "客运专线铁路建筑限界"
+    }
+  }
+}

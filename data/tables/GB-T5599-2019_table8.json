@@ -1,0 +1,256 @@
+{
+  "standard_no": "GB/T 5599-2019",
+  "table_no": "表8",
+  "title": "客车和动车组舒适度等级表",
+  "page": 12,
+  "source_file": "markdown/GB-T5599-2019.md",
+  "caption": "表 8 客车和动车组舒适度等级表",
+  "clause_no": "10.3.2.2",
+  "clause_path": [
+    "10",
+    "10.3",
+    "10.3.2",
+    "10.3.2.2"
+  ],
+  "column_dimensions": [
+    {
+      "label": "列",
+      "values": [
+        "舒适度等级",
+        "舒适度指标",
+        "评定"
+      ]
+    }
+  ],
+  "row_dimensions": [
+    {
+      "label": "项目",
+      "values": [
+        "1级",
+        "2级",
+        "3级",
+        "4级",
+        "5级"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "row": "1级",
+      "row_idx": 1,
+      "col": "舒适度等级",
+      "col_idx": 1,
+      "value": "1级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "1级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "1级",
+      "row_idx": 1,
+      "col": "舒适度指标",
+      "col_idx": 2,
+      "value": "1.5",
+      "unit": "",
+      "comparator": "<",
+      "raw": "N_MV<1.5",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "1级",
+      "row_idx": 1,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "非常舒适",
+      "unit": "",
+      "comparator": "=",
+      "raw": "非常舒适",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "2级",
+      "row_idx": 2,
+      "col": "舒适度等级",
+      "col_idx": 1,
+      "value": "2级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "2级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "2级",
+      "row_idx": 2,
+      "col": "舒适度指标",
+      "col_idx": 2,
+      "value": "2.5",
+      "unit": "",
+      "comparator": "<",
+      "raw": "1.5≤N_MV<2.5",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "1.5",
+      "lower_comparator": "≤",
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "2级",
+      "row_idx": 2,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "舒适",
+      "unit": "",
+      "comparator": "=",
+      "raw": "舒适",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "3级",
+      "row_idx": 3,
+      "col": "舒适度等级",
+      "col_idx": 1,
+      "value": "3级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "3级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "3级",
+      "row_idx": 3,
+      "col": "舒适度指标",
+      "col_idx": 2,
+      "value": "3.5",
+      "unit": "",
+      "comparator": "<",
+      "raw": "2.5≤N_MV<3.5",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "2.5",
+      "lower_comparator": "≤",
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "3级",
+      "row_idx": 3,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "一般",
+      "unit": "",
+      "comparator": "=",
+      "raw": "一般",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "4级",
+      "row_idx": 4,
+      "col": "舒适度等级",
+      "col_idx": 1,
+      "value": "4级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "4级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "4级",
+      "row_idx": 4,
+      "col": "舒适度指标",
+      "col_idx": 2,
+      "value": "4.5",
+      "unit": "",
+      "comparator": "<",
+      "raw": "3.5≤N_MV<4.5",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "3.5",
+      "lower_comparator": "≤",
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "4级",
+      "row_idx": 4,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "不舒适",
+      "unit": "",
+      "comparator": "=",
+      "raw": "不舒适",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "5级",
+      "row_idx": 5,
+      "col": "舒适度等级",
+      "col_idx": 1,
+      "value": "5级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "5级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "5级",
+      "row_idx": 5,
+      "col": "舒适度指标",
+      "col_idx": 2,
+      "value": "4.5",
+      "unit": "",
+      "comparator": "≥",
+      "raw": "N_MV≥4.5",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "5级",
+      "row_idx": 5,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "非常不舒适",
+      "unit": "",
+      "comparator": "=",
+      "raw": "非常不舒适",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    }
+  ],
+  "footnotes": [
+    {
+      "text": "动力集中动车组的动力车除外。",
+      "applies_to": [
+        "表8"
+      ]
+    }
+  ],
+  "row_conditions": [
+    "客车和动车组（动力集中动车组的动力车除外）"
+  ],
+  "ocr_source": "markdown",
+  "continues": null,
+  "continued_by": null,
+  "ocr_notes": "按 PDF p12 目视核对。",
+  "group": ""
+}

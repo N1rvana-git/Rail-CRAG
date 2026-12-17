@@ -1,0 +1,6513 @@
+{
+  "standard_no": "GB/T 2585-2021",
+  "source_file": "markdown/GB-T2585-2021.md",
+  "body_start_offset": 1755,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1755,
+        1862
+      ],
+      "own_text_span": [
+        1755,
+        1862
+      ],
+      "first_sentence": "范围本标准规定了铁路用钢轨的订货内容、分类、尺寸、外形、质量及允许偏差、技术要求、试验方法、检验规则、标志及质量证明书。",
+      "line_start": 108,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1862,
+        4641
+      ],
+      "own_text_span": [
+        1862,
+        4641
+      ],
+      "first_sentence": "规范性引用文件下列文件对于本文件的应用是必不可少的。",
+      "line_start": 114,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4641,
+        4819
+      ],
+      "own_text_span": [
+        4641,
+        4665
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 175,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "炉号heat一炉钢水浇铸的所有铸坏，直至某一钢坏完全由下一炉钢液浇注而成（不包括该钢坏）",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4665,
+        4716
+      ],
+      "own_text_span": [
+        4665,
+        4716
+      ],
+      "first_sentence": "炉号heat一炉钢水浇铸的所有铸坏，直至某一钢坏完全由下一炉钢液浇注而成（不包括该钢坏）。",
+      "line_start": 178,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "连浇sequence在中间包中连续浇铸同一牌号的不同炉号的钢水",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4716,
+        4754
+      ],
+      "own_text_span": [
+        4716,
+        4754
+      ],
+      "first_sentence": "连浇sequence在中间包中连续浇铸同一牌号的不同炉号的钢水。",
+      "line_start": 181,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "在线热处理on line heat-treatment利用轧制余热直接进行加速冷却，得到细片状珠光体组织的热处理工艺",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4754,
+        4819
+      ],
+      "own_text_span": [
+        4754,
+        4819
+      ],
+      "first_sentence": "在线热处理on line heat-treatment利用轧制余热直接进行加速冷却，得到细片状珠光体组织的热处理工艺",
+      "line_start": 184,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "订货内容",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4819,
+        4938
+      ],
+      "own_text_span": [
+        4819,
+        4938
+      ],
+      "first_sentence": "订货内容订货时，需方应向供方提供以下资料：",
+      "line_start": 188,
+      "fixed_title": "订货内容",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "分类",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4938,
+        5029
+      ],
+      "own_text_span": [
+        4938,
+        5029
+      ],
+      "first_sentence": "分类按运营速度分成 200 km/h 以下钢轨和 200 km/h 及以上的钢轨。",
+      "line_start": 199,
+      "fixed_title": "分类",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "尺寸、外形、重量及允许偏差",
+      "page_start": 6,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        5029,
+        8907
+      ],
+      "own_text_span": [
+        5029,
+        5046
+      ],
+      "first_sentence": "尺寸、外形、重量及允许偏差",
+      "line_start": 209,
+      "fixed_title": "尺寸、外形、重量及允许偏差",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "尺寸及允许偏差",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "6",
+      "children": [
+        "6.1.1",
+        "6.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5046,
+        8072
+      ],
+      "own_text_span": [
+        5046,
+        5059
+      ],
+      "first_sentence": "尺寸及允许偏差",
+      "line_start": 211,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    {
+      "clause_no": "6.1.1",
+      "node_type": "clause",
+      "title": "钢轨轨型包括38 kg/m、43 kg/m、50 kg/m、60 kg/m（60、60N）、75 kg/m（75、75N）,其断面尺寸应符合附录 A的规定,",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5059,
+        5145
+      ],
+      "own_text_span": [
+        5059,
+        5145
+      ],
+      "first_sentence": "钢轨轨型包括38 kg/m、43 kg/m、50 kg/m、60 kg/m（60、60N）、75 kg/m（75、75N）,其断面尺寸应符合附录 A的规定,",
+      "line_start": 213,
+      "parent_title": "尺寸及允许偏差",
+      "parent_first_sentence": "尺寸及允许偏差"
+    },
+    {
+      "clause_no": "6.1.2",
+      "node_type": "clause",
+      "title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "6.1",
+      "children": [
+        "表1",
+        "表1(续)",
+        "表2",
+        "表2(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5145,
+        8072
+      ],
+      "own_text_span": [
+        5145,
+        5230
+      ],
+      "first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;",
+      "line_start": 215,
+      "parent_title": "尺寸及允许偏差",
+      "parent_first_sentence": "尺寸及允许偏差"
+    },
+    {
+      "clause_no": "表1",
+      "node_type": "table",
+      "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差允许偏差38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型轨头宽度",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5230,
+        6086
+      ],
+      "own_text_span": [
+        5230,
+        6086
+      ],
+      "first_sentence": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差允许偏差38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型轨头宽度（WH)±0.5 mm±0.5 mm图 B.3+0.6 mm轨冠饱满度a（C)图",
+      "line_start": 217,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    {
+      "clause_no": "表1(续)",
+      "node_type": "table",
+      "title": "(续)允许偏差项目38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型当钢轨轨头向上立在检测台上能看见明显的|  |  ",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6086,
+        6802
+      ],
+      "own_text_span": [
+        6086,
+        6802
+      ],
+      "first_sentence": "(续)允许偏差项目38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型当钢轨轨头向上立在检测台上能看见明显的|  |  |  | 全长 | 扭曲时，用塞尺测量钢轨端部轨底面与检测 |  |  |  |",
+      "line_start": 272,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    {
+      "clause_no": "表2",
+      "node_type": "table",
+      "title": "运营速度200km/h及以上钢轨尺寸和外形的允许偏差允许偏差60 kg/m轨型样板图轨头宽度（WH)±0.5 mm图 B.3+0.6mm轨冠饱满度(C)图 B.",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6802,
+        7158
+      ],
+      "own_text_span": [
+        6802,
+        7158
+      ],
+      "first_sentence": "运营速度200km/h及以上钢轨尺寸和外形的允许偏差允许偏差60 kg/m轨型样板图轨头宽度（WH)±0.5 mm图 B.3+0.6mm轨冠饱满度(C)图 B.130.3 mm+1.0 mm轨腰厚度a（WT)图 B.6—0.5 mm钢轨断面",
+      "line_start": 297,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    {
+      "clause_no": "表2(续)",
+      "node_type": "table",
+      "title": "(续)允许偏差项目60 kg/m轨型样板图0 m~l m",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7158,
+        8072
+      ],
+      "own_text_span": [
+        7158,
+        8072
+      ],
+      "first_sentence": "(续)允许偏差项目60 kg/m轨型样板图0 m~l m:",
+      "line_start": 331,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "螺栓孔及轨端倒棱焊接钢轨不加工螺栓孔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8072,
+        8150
+      ],
+      "own_text_span": [
+        8072,
+        8150
+      ],
+      "first_sentence": "螺栓孔及轨端倒棱焊接钢轨不加工螺栓孔。",
+      "line_start": 369,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "钢轨长度及允许偏差",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "6",
+      "children": [
+        "6.3.1",
+        "6.3.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8150,
+        8861
+      ],
+      "own_text_span": [
+        8150,
+        8165
+      ],
+      "first_sentence": "钢轨长度及允许偏差",
+      "line_start": 373,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    {
+      "clause_no": "6.3.1",
+      "node_type": "clause",
+      "title": "钢轨长度",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "6.3",
+      "children": [
+        "6.3.1.1",
+        "6.3.1.2",
+        "6.3.1.3",
+        "6.3.1.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8165,
+        8760
+      ],
+      "own_text_span": [
+        8165,
+        8177
+      ],
+      "first_sentence": "钢轨长度",
+      "line_start": 375,
+      "parent_title": "钢轨长度及允许偏差",
+      "parent_first_sentence": "钢轨长度及允许偏差"
+    },
+    {
+      "clause_no": "6.3.1.1",
+      "node_type": "clause",
+      "title": "标准钢轨的定尺长度为",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8177,
+        8278
+      ],
+      "own_text_span": [
+        8177,
+        8278
+      ],
+      "first_sentence": "标准钢轨的定尺长度为：",
+      "line_start": 377,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    {
+      "clause_no": "6.3.1.2",
+      "node_type": "clause",
+      "title": "曲线缩短钢轨的长度为",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8278,
+        8409
+      ],
+      "own_text_span": [
+        8278,
+        8409
+      ],
+      "first_sentence": "曲线缩短钢轨的长度为：",
+      "line_start": 381,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    {
+      "clause_no": "6.3.1.3",
+      "node_type": "clause",
+      "title": "短尺钢轨长度为",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8409,
+        8698
+      ],
+      "own_text_span": [
+        8409,
+        8698
+      ],
+      "first_sentence": "短尺钢轨长度为：",
+      "line_start": 390,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    {
+      "clause_no": "6.3.1.4",
+      "node_type": "clause",
+      "title": "定尺长度为 75 m 和100 m 钢轨的曲线缩短轨长度由供需双方协商,并在合同中注明短尺轨的搭配数量",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8698,
+        8760
+      ],
+      "own_text_span": [
+        8698,
+        8760
+      ],
+      "first_sentence": "定尺长度为 75 m 和100 m 钢轨的曲线缩短轨长度由供需双方协商,并在合同中注明短尺轨的搭配数量。",
+      "line_start": 398,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    {
+      "clause_no": "6.3.2",
+      "node_type": "clause",
+      "title": "长度允许偏差钢轨的长度允许偏差应符合表3规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3",
+      "children": [
+        "表3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8760,
+        8861
+      ],
+      "own_text_span": [
+        8760,
+        8793
+      ],
+      "first_sentence": "长度允许偏差钢轨的长度允许偏差应符合表3规定。",
+      "line_start": 400,
+      "parent_title": "钢轨长度及允许偏差",
+      "parent_first_sentence": "钢轨长度及允许偏差"
+    },
+    {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "长度允许偏差（环境温度20℃）长度(L)允许偏差（环境温度20℃）钻孔轨≤25±6≤25±10无孔轨>25±30",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8793,
+        8861
+      ],
+      "own_text_span": [
+        8793,
+        8861
+      ],
+      "first_sentence": "长度允许偏差（环境温度20℃）长度(L)允许偏差（环境温度20℃）钻孔轨≤25±6≤25±10无孔轨>25±30",
+      "line_start": 404,
+      "parent_title": "长度允许偏差钢轨的长度允许偏差应符合表3规定",
+      "parent_first_sentence": "长度允许偏差钢轨的长度允许偏差应符合表3规定。"
+    },
+    {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "重量钢轨按理论重量交货,计算数据见附录 A,钢的密度为 7.85 g/cm3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8861,
+        8907
+      ],
+      "own_text_span": [
+        8861,
+        8907
+      ],
+      "first_sentence": "重量钢轨按理论重量交货,计算数据见附录 A,钢的密度为 7.85 g/cm3",
+      "line_start": 413,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 9,
+      "page_end": 15,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "7.10",
+        "7.11",
+        "7.12",
+        "7.13",
+        "7.14"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8907,
+        13333
+      ],
+      "own_text_span": [
+        8907,
+        8916
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 417,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "制造方法",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7",
+      "children": [
+        "7.1.1",
+        "7.1.2",
+        "7.1.3",
+        "7.1.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8916,
+        9103
+      ],
+      "own_text_span": [
+        8916,
+        8926
+      ],
+      "first_sentence": "制造方法",
+      "line_start": 419,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.1.1",
+      "node_type": "clause",
+      "title": "钢应采用氧气转炉或电弧炉冶炼，并应经炉外精炼和真空脱气处理",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8926,
+        8963
+      ],
+      "own_text_span": [
+        8926,
+        8963
+      ],
+      "first_sentence": "钢应采用氧气转炉或电弧炉冶炼，并应经炉外精炼和真空脱气处理。",
+      "line_start": 421,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    {
+      "clause_no": "7.1.2",
+      "node_type": "clause",
+      "title": "在轧制过程中应采用高压喷射方法去除氧化铁皮",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8963,
+        8992
+      ],
+      "own_text_span": [
+        8963,
+        8992
+      ],
+      "first_sentence": "在轧制过程中应采用高压喷射方法去除氧化铁皮。",
+      "line_start": 422,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    {
+      "clause_no": "7.1.3",
+      "node_type": "clause",
+      "title": "钢轨的轧制压缩比应不小于 9",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8992,
+        9016
+      ],
+      "own_text_span": [
+        8992,
+        9016
+      ],
+      "first_sentence": "钢轨的轧制压缩比应不小于 9：",
+      "line_start": 423,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    {
+      "clause_no": "7.1.4",
+      "node_type": "clause",
+      "title": "钢轨应采用二段辊式矫直机对其断面的水平轴X-X和垂直轴Y-Y方向分别进行矫直，只应辊矫一次",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9016,
+        9103
+      ],
+      "own_text_span": [
+        9016,
+        9103
+      ],
+      "first_sentence": "钢轨应采用二段辊式矫直机对其断面的水平轴X-X和垂直轴Y-Y方向分别进行矫直，只应辊矫一次。",
+      "line_start": 424,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "牌号和化学成分",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "7",
+      "children": [
+        "7.2.1",
+        "7.2.2",
+        "7.2.3",
+        "7.2.4",
+        "7.2.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9103,
+        10161
+      ],
+      "own_text_span": [
+        9103,
+        9116
+      ],
+      "first_sentence": "牌号和化学成分",
+      "line_start": 427,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.2.1",
+      "node_type": "clause",
+      "title": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [
+        "表4",
+        "表5"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9116,
+        9859
+      ],
+      "own_text_span": [
+        9116,
+        9236
+      ],
+      "first_sentence": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定。",
+      "line_start": 429,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    {
+      "clause_no": "表4",
+      "node_type": "table",
+      "title": "月牌号及化学成分化学成分（质量分数）牌号SiMnPaCrAlt bRE(加人量）U77MnCr0.71～0.820.10～0.500.80～1.10<0.025",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9236,
+        9737
+      ],
+      "own_text_span": [
+        9236,
+        9737
+      ],
+      "first_sentence": "月牌号及化学成分化学成分（质量分数）牌号SiMnPaCrAlt bRE(加人量）U77MnCr0.71～0.820.10～0.500.80～1.10<0.025<0.0250.25～0.40<0.010U77MnCrHU78CrV0.72～",
+      "line_start": 439,
+      "parent_title": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定",
+      "parent_first_sentence": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定。"
+    },
+    {
+      "clause_no": "表5",
+      "node_type": "table",
+      "title": "残余元素上限（质量分数）CrMoNiCuSnSbTiNbNi＋CuCu＋10SnCr+Mo+Ni+Cu0.15 0.02 0.10 0.15 0.030 0.0",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9737,
+        9859
+      ],
+      "own_text_span": [
+        9737,
+        9859
+      ],
+      "first_sentence": "残余元素上限（质量分数）CrMoNiCuSnSbTiNbNi＋CuCu＋10SnCr+Mo+Ni+Cu0.15 0.02 0.10 0.15 0.030 0.020 0.025 0.01 0.030 0.20 0.35 0.35",
+      "line_start": 464,
+      "parent_title": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定",
+      "parent_first_sentence": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定。"
+    },
+    {
+      "clause_no": "7.2.2",
+      "node_type": "clause",
+      "title": "钢水氢含量应不大于 2.5×10-4%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9859,
+        9942
+      ],
+      "own_text_span": [
+        9859,
+        9942
+      ],
+      "first_sentence": "钢水氢含量应不大于 2.5×10-4%。",
+      "line_start": 469,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    {
+      "clause_no": "7.2.3",
+      "node_type": "clause",
+      "title": "钢水或成品钢轨总氧含量应不大于30×10-4%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9942,
+        10011
+      ],
+      "own_text_span": [
+        9942,
+        10011
+      ],
+      "first_sentence": "钢水或成品钢轨总氧含量应不大于30×10-4%。",
+      "line_start": 471,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    {
+      "clause_no": "7.2.4",
+      "node_type": "clause",
+      "title": "对于 200 km/h 以下钢轨,钢水或钢轨的氮含量应不大于 90X10-4%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10011,
+        10098
+      ],
+      "own_text_span": [
+        10011,
+        10098
+      ],
+      "first_sentence": "对于 200 km/h 以下钢轨,钢水或钢轨的氮含量应不大于 90X10-4%;",
+      "line_start": 474,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    {
+      "clause_no": "7.2.5",
+      "node_type": "clause",
+      "title": "如果需方要求对成品化学成分进行验证分析时，与表4规定的成分范围允许偏差值应符合GB/T 222中相应的规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10098,
+        10161
+      ],
+      "own_text_span": [
+        10098,
+        10161
+      ],
+      "first_sentence": "如果需方要求对成品化学成分进行验证分析时，与表4规定的成分范围允许偏差值应符合GB/T 222中相应的规定。",
+      "line_start": 476,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "交货状态钢轨应以热轧或在线热处理状态交货",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        10161,
+        10189
+      ],
+      "own_text_span": [
+        10161,
+        10189
+      ],
+      "first_sentence": "交货状态钢轨应以热轧或在线热处理状态交货",
+      "line_start": 479,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "力学性能",
+      "page_start": 10,
+      "page_end": 12,
+      "parent": "7",
+      "children": [
+        "7.4.1",
+        "7.4.2",
+        "7.4.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        10189,
+        11456
+      ],
+      "own_text_span": [
+        10189,
+        10199
+      ],
+      "first_sentence": "力学性能",
+      "line_start": 483,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.4.1",
+      "node_type": "clause",
+      "title": "热轧钢轨的力学性能应符合表6 的规定",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [
+        "表6"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10199,
+        10600
+      ],
+      "own_text_span": [
+        10199,
+        10296
+      ],
+      "first_sentence": "热轧钢轨的力学性能应符合表6 的规定。",
+      "line_start": 485,
+      "parent_title": "力学性能",
+      "parent_first_sentence": "力学性能"
+    },
+    {
+      "clause_no": "表6",
+      "node_type": "table",
+      "title": "热轧钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71Mn | ≥880 | ≥10",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        10296,
+        10600
+      ],
+      "own_text_span": [
+        10296,
+        10600
+      ],
+      "first_sentence": "热轧钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71Mn | ≥880 | ≥10 | 260～300 ||---|---|---|---|| U75V | ≥9",
+      "line_start": 492,
+      "parent_title": "热轧钢轨的力学性能应符合表6 的规定",
+      "parent_first_sentence": "热轧钢轨的力学性能应符合表6 的规定。"
+    },
+    {
+      "clause_no": "7.4.2",
+      "node_type": "clause",
+      "title": "热处理钢轨的力学性能应符合表7的规定",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [
+        "表７"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10600,
+        10929
+      ],
+      "own_text_span": [
+        10600,
+        10654
+      ],
+      "first_sentence": "热处理钢轨的力学性能应符合表7的规定。",
+      "line_start": 508,
+      "parent_title": "力学性能",
+      "parent_first_sentence": "力学性能"
+    },
+    {
+      "clause_no": "表７",
+      "node_type": "table",
+      "title": "热处理钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71MnH | ≥1 080 |",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        10654,
+        10929
+      ],
+      "own_text_span": [
+        10654,
+        10929
+      ],
+      "first_sentence": "热处理钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71MnH | ≥1 080 | ≥10 | 320～380 ||---|---|---|---|| U75VH",
+      "line_start": 511,
+      "parent_title": "热处理钢轨的力学性能应符合表7的规定",
+      "parent_first_sentence": "热处理钢轨的力学性能应符合表7的规定。"
+    },
+    {
+      "clause_no": "7.4.3",
+      "node_type": "clause",
+      "title": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "7.4",
+      "children": [
+        "图1",
+        "表８"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10929,
+        11456
+      ],
+      "own_text_span": [
+        10929,
+        11073
+      ],
+      "first_sentence": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定。",
+      "line_start": 527,
+      "parent_title": "力学性能",
+      "parent_first_sentence": "力学性能"
+    },
+    {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "横断面硬度检测点位置示意图8<!-- page",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "7.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        11073,
+        11136
+      ],
+      "own_text_span": [
+        11073,
+        11136
+      ],
+      "first_sentence": "横断面硬度检测点位置示意图8<!-- page:",
+      "line_start": 539,
+      "parent_title": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定",
+      "parent_first_sentence": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定。"
+    },
+    {
+      "clause_no": "表８",
+      "node_type": "table",
+      "title": "热处理钢轨横断面检测点硬度轨头横断面硬化层硬度| 牌号 |  |  | HRC |  |  ||---|---|---|---|---|---||  | A1 ",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "7.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        11136,
+        11456
+      ],
+      "own_text_span": [
+        11136,
+        11456
+      ],
+      "first_sentence": "热处理钢轨横断面检测点硬度轨头横断面硬化层硬度| 牌号 |  |  | HRC |  |  ||---|---|---|---|---|---||  | A1 、B1 、C1 、D1 、E1 检测点 |  |  | A4 、B5 、C5 、",
+      "line_start": 547,
+      "parent_title": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定",
+      "parent_first_sentence": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定。"
+    },
+    {
+      "clause_no": "7.5",
+      "node_type": "clause",
+      "title": "显微组织钢轨的显微组织应为珠光体，可有少量沿晶界分布的铁素体，但不应有马氏体、贝氏体及沿晶界分布的网状渗碳体",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11456,
+        11520
+      ],
+      "own_text_span": [
+        11456,
+        11520
+      ],
+      "first_sentence": "显微组织钢轨的显微组织应为珠光体，可有少量沿晶界分布的铁素体，但不应有马氏体、贝氏体及沿晶界分布的网状渗碳体。",
+      "line_start": 561,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.6",
+      "node_type": "clause",
+      "title": "脱碳层钢轨的脱碳层检验范围见图 2",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "7",
+      "children": [
+        "图2",
+        "图3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11520,
+        11710
+      ],
+      "own_text_span": [
+        11520,
+        11595
+      ],
+      "first_sentence": "脱碳层钢轨的脱碳层检验范围见图 2。",
+      "line_start": 566,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "轨头表面脱碳层检验范围钢轨表面连续的、封闭的铁素体网界铁100 μ",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "7.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11595,
+        11640
+      ],
+      "own_text_span": [
+        11595,
+        11640
+      ],
+      "first_sentence": "轨头表面脱碳层检验范围钢轨表面连续的、封闭的铁素体网界铁100 μ",
+      "line_start": 573,
+      "parent_title": "脱碳层钢轨的脱碳层检验范围见图 2",
+      "parent_first_sentence": "脱碳层钢轨的脱碳层检验范围见图 2。"
+    },
+    {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "轨头表面允许的脱碳层深度金相图（100×）<!-- page",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "7.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11640,
+        11710
+      ],
+      "own_text_span": [
+        11640,
+        11710
+      ],
+      "first_sentence": "轨头表面允许的脱碳层深度金相图（100×）<!-- page:",
+      "line_start": 582,
+      "parent_title": "脱碳层钢轨的脱碳层检验范围见图 2",
+      "parent_first_sentence": "脱碳层钢轨的脱碳层检验范围见图 2。"
+    },
+    {
+      "clause_no": "7.7",
+      "node_type": "clause",
+      "title": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7",
+      "children": [
+        "表9"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11710,
+        11917
+      ],
+      "own_text_span": [
+        11710,
+        11743
+      ],
+      "first_sentence": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定",
+      "line_start": 589,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "表9",
+      "node_type": "table",
+      "title": "非金属夹杂物级别A类（硫化物）B类（氧化铝）C类(硅酸盐）D类（球状氧化物）DS 类夹杂物类型(单颗粒粗系细系粗系细系粗系细系粗系细系球状类)≥200 km/h",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.7",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11743,
+        11917
+      ],
+      "own_text_span": [
+        11743,
+        11917
+      ],
+      "first_sentence": "非金属夹杂物级别A类（硫化物）B类（氧化铝）C类(硅酸盐）D类（球状氧化物）DS 类夹杂物类型(单颗粒粗系细系粗系细系粗系细系粗系细系球状类)≥200 km/h<2.0<2.0<1.0<1.0<1.0<1.0<1.0<1.0<1.0<200",
+      "line_start": 593,
+      "parent_title": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定",
+      "parent_first_sentence": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定"
+    },
+    {
+      "clause_no": "7.8",
+      "node_type": "clause",
+      "title": "低倍钢轨横断面酸蚀试片的低倍应符合附录C的规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11917,
+        11948
+      ],
+      "own_text_span": [
+        11917,
+        11948
+      ],
+      "first_sentence": "低倍钢轨横断面酸蚀试片的低倍应符合附录C的规定",
+      "line_start": 603,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.9",
+      "node_type": "clause",
+      "title": "超声波探伤",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7",
+      "children": [
+        "7.9.1",
+        "7.9.2",
+        "7.9.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11948,
+        12094
+      ],
+      "own_text_span": [
+        11948,
+        11959
+      ],
+      "first_sentence": "超声波探伤",
+      "line_start": 607,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.9.1",
+      "node_type": "clause",
+      "title": "超声波探伤应符合YB/T 951 的规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11959,
+        11987
+      ],
+      "own_text_span": [
+        11959,
+        11987
+      ],
+      "first_sentence": "超声波探伤应符合YB/T 951 的规定。",
+      "line_start": 609,
+      "parent_title": "超声波探伤",
+      "parent_first_sentence": "超声波探伤"
+    },
+    {
+      "clause_no": "7.9.2",
+      "node_type": "clause",
+      "title": "钢轨应逐支进行全长超声波探伤检查",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11987,
+        12011
+      ],
+      "own_text_span": [
+        11987,
+        12011
+      ],
+      "first_sentence": "钢轨应逐支进行全长超声波探伤检查。",
+      "line_start": 610,
+      "parent_title": "超声波探伤",
+      "parent_first_sentence": "超声波探伤"
+    },
+    {
+      "clause_no": "7.9.3",
+      "node_type": "clause",
+      "title": "被检验的钢轨的最小截面面积为",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9",
+      "children": [
+        "图4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12011,
+        12094
+      ],
+      "own_text_span": [
+        12011,
+        12073
+      ],
+      "first_sentence": "被检验的钢轨的最小截面面积为：",
+      "line_start": 611,
+      "parent_title": "超声波探伤",
+      "parent_first_sentence": "超声波探伤"
+    },
+    {
+      "clause_no": "图4",
+      "node_type": "figure",
+      "title": "钢轨轨底超声波探伤区域（阴影部分）",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        12073,
+        12094
+      ],
+      "own_text_span": [
+        12073,
+        12094
+      ],
+      "first_sentence": "钢轨轨底超声波探伤区域（阴影部分）",
+      "line_start": 616,
+      "parent_title": "被检验的钢轨的最小截面面积为",
+      "parent_first_sentence": "被检验的钢轨的最小截面面积为："
+    },
+    {
+      "clause_no": "7.10",
+      "node_type": "clause",
+      "title": "表面质量",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7",
+      "children": [
+        "7.10.1",
+        "7.10.2",
+        "7.10.3",
+        "7.10.4",
+        "7.10.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12094,
+        12931
+      ],
+      "own_text_span": [
+        12094,
+        12105
+      ],
+      "first_sentence": "表面质量",
+      "line_start": 618,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.10.1",
+      "node_type": "clause",
+      "title": "钢轨表面不应有裂纹",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12105,
+        12553
+      ],
+      "own_text_span": [
+        12105,
+        12553
+      ],
+      "first_sentence": "钢轨表面不应有裂纹。",
+      "line_start": 620,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    {
+      "clause_no": "7.10.2",
+      "node_type": "clause",
+      "title": "钢轨端面和螺栓孔表面不应有分层、裂纹，其边缘上的毛刺应予清除",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12553,
+        12592
+      ],
+      "own_text_span": [
+        12553,
+        12592
+      ],
+      "first_sentence": "钢轨端面和螺栓孔表面不应有分层、裂纹，其边缘上的毛刺应予清除。",
+      "line_start": 638,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    {
+      "clause_no": "7.10.3",
+      "node_type": "clause",
+      "title": "钢轨踏面、轨底下表面及距钢轨端部1 m内影响接头夹板装配的所有凸起部分应予清除（热轧标识除外）",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12592,
+        12649
+      ],
+      "own_text_span": [
+        12592,
+        12649
+      ],
+      "first_sentence": "钢轨踏面、轨底下表面及距钢轨端部1 m内影响接头夹板装配的所有凸起部分应予清除（热轧标识除外）。",
+      "line_start": 639,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    {
+      "clause_no": "7.10.4",
+      "node_type": "clause",
+      "title": "钢轨表面缺陷可用打磨方法清理，清理应沿纵向进行，清理宽度应不小于深度的5倍，清理后应保证钢轨的尺寸符合表1的规定",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12649,
+        12735
+      ],
+      "own_text_span": [
+        12649,
+        12735
+      ],
+      "first_sentence": "钢轨表面缺陷可用打磨方法清理，清理应沿纵向进行，清理宽度应不小于深度的5倍，清理后应保证钢轨的尺寸符合表1的规定。",
+      "line_start": 641,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    {
+      "clause_no": "7.10.5",
+      "node_type": "clause",
+      "title": "应沿钢轨全长对轨底进行自动检测",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [
+        "表10"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12735,
+        12931
+      ],
+      "own_text_span": [
+        12735,
+        12881
+      ],
+      "first_sentence": "应沿钢轨全长对轨底进行自动检测。",
+      "line_start": 643,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    {
+      "clause_no": "表10",
+      "node_type": "table",
+      "title": "人工缺陷尺寸单位为毫米缺陷深度缺陷长度缺陷宽度1.0 20 0.51.5 0.5",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        12881,
+        12931
+      ],
+      "own_text_span": [
+        12881,
+        12931
+      ],
+      "first_sentence": "人工缺陷尺寸单位为毫米缺陷深度缺陷长度缺陷宽度1.0 20 0.51.5 0.5",
+      "line_start": 647,
+      "parent_title": "应沿钢轨全长对轨底进行自动检测",
+      "parent_first_sentence": "应沿钢轨全长对轨底进行自动检测。"
+    },
+    {
+      "clause_no": "7.11",
+      "node_type": "clause",
+      "title": "轨底残余应力钢轨的轨底最大纵向残余拉应力应不大于250 MPa",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12931,
+        12971
+      ],
+      "own_text_span": [
+        12931,
+        12971
+      ],
+      "first_sentence": "轨底残余应力钢轨的轨底最大纵向残余拉应力应不大于250 MPa。",
+      "line_start": 653,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.12",
+      "node_type": "clause",
+      "title": "疲劳性能总应变幅为 1 350 με时,每个试样的疲劳寿命（即试样完全断裂时的循环次数)应大于 5X10次",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12971,
+        13034
+      ],
+      "own_text_span": [
+        12971,
+        13034
+      ],
+      "first_sentence": "疲劳性能总应变幅为 1 350 με时,每个试样的疲劳寿命（即试样完全断裂时的循环次数)应大于 5X10次。",
+      "line_start": 656,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "7.13",
+      "node_type": "clause",
+      "title": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [
+        "表11"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13034,
+        13143
+      ],
+      "own_text_span": [
+        13034,
+        13074
+      ],
+      "first_sentence": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定",
+      "line_start": 660,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "表11",
+      "node_type": "table",
+      "title": "疲劳裂纹扩展速率应力强度因子范围（△K）疲劳裂纹扩展速率（da/dN）MPa· m1/2m/Gc1013.5 <55",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.13",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13074,
+        13143
+      ],
+      "own_text_span": [
+        13074,
+        13143
+      ],
+      "first_sentence": "疲劳裂纹扩展速率应力强度因子范围（△K）疲劳裂纹扩展速率（da/dN）MPa· m1/2m/Gc1013.5 <55",
+      "line_start": 664,
+      "parent_title": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定",
+      "parent_first_sentence": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定"
+    },
+    {
+      "clause_no": "7.14",
+      "node_type": "clause",
+      "title": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": "7",
+      "children": [
+        "表12"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13143,
+        13333
+      ],
+      "own_text_span": [
+        13143,
+        13260
+      ],
+      "first_sentence": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定。",
+      "line_start": 671,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "表12",
+      "node_type": "table",
+      "title": "断裂韧性KIc单个最小值KIc最小值平均值牌号MPa· m1/2MPa· m1/2U71MnH≥30≥32其他≥26≥29",
+      "page_start": 15,
+      "page_end": 15,
+      "parent": "7.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13260,
+        13333
+      ],
+      "own_text_span": [
+        13260,
+        13333
+      ],
+      "first_sentence": "断裂韧性KIc单个最小值KIc最小值平均值牌号MPa· m1/2MPa· m1/2U71MnH≥30≥32其他≥26≥29",
+      "line_start": 683,
+      "parent_title": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定",
+      "parent_first_sentence": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定。"
+    },
+    {
+      "clause_no": "8",
+      "node_type": "chapter",
+      "title": "试验方法",
+      "page_start": 15,
+      "page_end": 19,
+      "parent": null,
+      "children": [
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "8.5",
+        "8.6",
+        "8.7",
+        "8.8",
+        "8.9",
+        "8.10"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        13333,
+        16140
+      ],
+      "own_text_span": [
+        13333,
+        13340
+      ],
+      "first_sentence": "试验方法",
+      "line_start": 691,
+      "fixed_title": "试验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "8.1",
+      "node_type": "clause",
+      "title": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": "8",
+      "children": [
+        "表13",
+        "表13(续)"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13340,
+        14480
+      ],
+      "own_text_span": [
+        13340,
+        13397
+      ],
+      "first_sentence": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定。",
+      "line_start": 692,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "表13",
+      "node_type": "table",
+      "title": "检验项目、取样部位、取样数量和试验方法序号检验项目取样数量取样部位及方法试验方法第 2 章中 GB/T 223 相关部1 化学成分每炉1次分析见图5熔炼分析按G",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": "8.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13397,
+        14179
+      ],
+      "own_text_span": [
+        13397,
+        14179
+      ],
+      "first_sentence": "检验项目、取样部位、取样数量和试验方法序号检验项目取样数量取样部位及方法试验方法第 2 章中 GB/T 223 相关部1 化学成分每炉1次分析见图5熔炼分析按GB/T20066，成品分、GB/T 4336 、GB/T 20123、GB/T ",
+      "line_start": 694,
+      "parent_title": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定",
+      "parent_first_sentence": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定。"
+    },
+    {
+      "clause_no": "表13(续)",
+      "node_type": "table",
+      "title": "（续）序号检验项目取样数量取样部位及方法试验方法距轨端 3 000 mm 处按图 816 断裂韧性每5年一次8.9切取距轨端 3 000 mm 处按图 717 ",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14179,
+        14480
+      ],
+      "own_text_span": [
+        14179,
+        14480
+      ],
+      "first_sentence": "（续）序号检验项目取样数量取样部位及方法试验方法距轨端 3 000 mm 处按图 816 断裂韧性每5年一次8.9切取距轨端 3 000 mm 处按图 717 疲劳每 5年一次8.8切取疲劳裂纹扩展距轨端3 000 mm 处按见图 818 ",
+      "line_start": 727,
+      "parent_title": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定",
+      "parent_first_sentence": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定。"
+    },
+    {
+      "clause_no": "8.2",
+      "node_type": "clause",
+      "title": "成品化学成分分析取样",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8",
+      "children": [
+        "图5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14480,
+        14555
+      ],
+      "own_text_span": [
+        14480,
+        14530
+      ],
+      "first_sentence": "成品化学成分分析取样。",
+      "line_start": 747,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "图5",
+      "node_type": "figure",
+      "title": "成品化学成分、拉伸和显微组织试验取样位置",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14530,
+        14555
+      ],
+      "own_text_span": [
+        14530,
+        14555
+      ],
+      "first_sentence": "成品化学成分、拉伸和显微组织试验取样位置",
+      "line_start": 757,
+      "parent_title": "成品化学成分分析取样",
+      "parent_first_sentence": "成品化学成分分析取样。"
+    },
+    {
+      "clause_no": "8.3",
+      "node_type": "clause",
+      "title": "显微组织检验显微组织检验在轨头取样，,取样位置见图5",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14555,
+        14627
+      ],
+      "own_text_span": [
+        14555,
+        14627
+      ],
+      "first_sentence": "显微组织检验显微组织检验在轨头取样，,取样位置见图5。",
+      "line_start": 759,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "8.4",
+      "node_type": "clause",
+      "title": "脱碳层检验在图2所规定的轨头表层任何部位测量连续封闭铁素体网深度（见图3），试验按GB/T224的方法进行",
+      "page_start": 16,
+      "page_end": 17,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14627,
+        14736
+      ],
+      "own_text_span": [
+        14627,
+        14736
+      ],
+      "first_sentence": "脱碳层检验在图2所规定的轨头表层任何部位测量连续封闭铁素体网深度（见图3），试验按GB/T224的方法进行。",
+      "line_start": 764,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "8.5",
+      "node_type": "clause",
+      "title": "氢、氧、氮含量检验",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8",
+      "children": [
+        "8.5.1",
+        "8.5.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14736,
+        15253
+      ],
+      "own_text_span": [
+        14736,
+        14751
+      ],
+      "first_sentence": "氢、氧、氮含量检验",
+      "line_start": 775,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "8.5.1",
+      "node_type": "clause",
+      "title": "氢含量",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5",
+      "children": [
+        "8.5.1.1",
+        "8.5.1.2",
+        "8.5.1.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14751,
+        15094
+      ],
+      "own_text_span": [
+        14751,
+        14762
+      ],
+      "first_sentence": "氢含量",
+      "line_start": 777,
+      "parent_title": "氢、氧、氮含量检验",
+      "parent_first_sentence": "氢、氧、氮含量检验"
+    },
+    {
+      "clause_no": "8.5.1.1",
+      "node_type": "clause",
+      "title": "钢水的氢含量按氢在钢中的分压量值确定，用线浸入式探头系统进行测量",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        14762,
+        14949
+      ],
+      "own_text_span": [
+        14762,
+        14949
+      ],
+      "first_sentence": "钢水的氢含量按氢在钢中的分压量值确定，用线浸入式探头系统进行测量。",
+      "line_start": 779,
+      "parent_title": "氢含量",
+      "parent_first_sentence": "氢含量"
+    },
+    {
+      "clause_no": "8.5.1.2",
+      "node_type": "clause",
+      "title": "钢轨中氢含量测定在热锯处随机取样，但对于一个连浇中的第一炉，应从相当于任一铸流第一个钢坏的最后部分切取",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        14949,
+        15056
+      ],
+      "own_text_span": [
+        14949,
+        15056
+      ],
+      "first_sentence": "钢轨中氢含量测定在热锯处随机取样，但对于一个连浇中的第一炉，应从相当于任一铸流第一个钢坏的最后部分切取。",
+      "line_start": 783,
+      "parent_title": "氢含量",
+      "parent_first_sentence": "氢含量"
+    },
+    {
+      "clause_no": "8.5.1.3",
+      "node_type": "clause",
+      "title": "钢水及钢轨的氢含量测定也可按供需双方协议的其他方法进行",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        15056,
+        15094
+      ],
+      "own_text_span": [
+        15056,
+        15094
+      ],
+      "first_sentence": "钢水及钢轨的氢含量测定也可按供需双方协议的其他方法进行。",
+      "line_start": 786,
+      "parent_title": "氢含量",
+      "parent_first_sentence": "氢含量"
+    },
+    {
+      "clause_no": "8.5.2",
+      "node_type": "clause",
+      "title": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5",
+      "children": [
+        "图6"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        15094,
+        15253
+      ],
+      "own_text_span": [
+        15094,
+        15230
+      ],
+      "first_sentence": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm。",
+      "line_start": 788,
+      "parent_title": "氢、氧、氮含量检验",
+      "parent_first_sentence": "氢、氧、氮含量检验"
+    },
+    {
+      "clause_no": "图6",
+      "node_type": "figure",
+      "title": "氢含量、氧含量、氮含量试样的取样位置",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        15230,
+        15253
+      ],
+      "own_text_span": [
+        15230,
+        15253
+      ],
+      "first_sentence": "氢含量、氧含量、氮含量试样的取样位置",
+      "line_start": 799,
+      "parent_title": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm",
+      "parent_first_sentence": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm。"
+    },
+    {
+      "clause_no": "8.6",
+      "node_type": "clause",
+      "title": "非金属夹杂物评定钢轨头部距离顶面10 mm 部位纵向切取,检查面应平行于钢轨顶面且居中，面积不小于 200 mm²，试验按GB/T 10561一2005 中方法",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15253,
+        15347
+      ],
+      "own_text_span": [
+        15253,
+        15347
+      ],
+      "first_sentence": "非金属夹杂物评定钢轨头部距离顶面10 mm 部位纵向切取,检查面应平行于钢轨顶面且居中，面积不小于 200 mm²，试验按GB/T 10561一2005 中方法 A评定。",
+      "line_start": 801,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "8.7",
+      "node_type": "clause",
+      "title": "轨底残余应力试验轨底残余应力试验按附录D规定的方法进行",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15347,
+        15383
+      ],
+      "own_text_span": [
+        15347,
+        15383
+      ],
+      "first_sentence": "轨底残余应力试验轨底残余应力试验按附录D规定的方法进行。",
+      "line_start": 806,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "8.8",
+      "node_type": "clause",
+      "title": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶",
+      "page_start": 17,
+      "page_end": 18,
+      "parent": "8",
+      "children": [
+        "图７"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15383,
+        15693
+      ],
+      "own_text_span": [
+        15383,
+        15678
+      ],
+      "first_sentence": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶。",
+      "line_start": 810,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "图７",
+      "node_type": "figure",
+      "title": "疲劳试样取样位置及尺寸",
+      "page_start": 18,
+      "page_end": 18,
+      "parent": "8.8",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        15678,
+        15693
+      ],
+      "own_text_span": [
+        15678,
+        15693
+      ],
+      "first_sentence": "疲劳试样取样位置及尺寸",
+      "line_start": 838,
+      "parent_title": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶",
+      "parent_first_sentence": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶。"
+    },
+    {
+      "clause_no": "8.9",
+      "node_type": "clause",
+      "title": "断裂韧性从经过矫直的成品钢轨中取3根样轨，样轨应分别取自不同的炉号和不同的连铸流号",
+      "page_start": 18,
+      "page_end": 18,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15693,
+        15799
+      ],
+      "own_text_span": [
+        15693,
+        15799
+      ],
+      "first_sentence": "断裂韧性从经过矫直的成品钢轨中取3根样轨，样轨应分别取自不同的炉号和不同的连铸流号。",
+      "line_start": 840,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "8.10",
+      "node_type": "clause",
+      "title": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8",
+      "page_start": 18,
+      "page_end": 19,
+      "parent": "8",
+      "children": [
+        "图8"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15799,
+        16140
+      ],
+      "own_text_span": [
+        15799,
+        16114
+      ],
+      "first_sentence": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8。",
+      "line_start": 845,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    {
+      "clause_no": "图8",
+      "node_type": "figure",
+      "title": "断裂韧性和裂纹扩展速率试验试样尺寸和取样位置",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "8.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16114,
+        16140
+      ],
+      "own_text_span": [
+        16114,
+        16140
+      ],
+      "first_sentence": "断裂韧性和裂纹扩展速率试验试样尺寸和取样位置",
+      "line_start": 878,
+      "parent_title": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8",
+      "parent_first_sentence": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8。"
+    },
+    {
+      "clause_no": "9",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 19,
+      "page_end": 21,
+      "parent": null,
+      "children": [
+        "9.1",
+        "9.2",
+        "9.3",
+        "9.4",
+        "9.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        16140,
+        17603
+      ],
+      "own_text_span": [
+        16140,
+        16148
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 880,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "9.1",
+      "node_type": "clause",
+      "title": "检查和验收钢轨的检查和验收由供方质量检验部门负责",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16148,
+        16220
+      ],
+      "own_text_span": [
+        16148,
+        16220
+      ],
+      "first_sentence": "检查和验收钢轨的检查和验收由供方质量检验部门负责。",
+      "line_start": 882,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "9.2",
+      "node_type": "clause",
+      "title": "型式检验",
+      "page_start": 19,
+      "page_end": 20,
+      "parent": "9",
+      "children": [
+        "9.2.1",
+        "9.2.2",
+        "9.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16220,
+        16482
+      ],
+      "own_text_span": [
+        16220,
+        16230
+      ],
+      "first_sentence": "型式检验",
+      "line_start": 887,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "9.2.1",
+      "node_type": "clause",
+      "title": "在下列情况下应做型式检验",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "9.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16230,
+        16302
+      ],
+      "own_text_span": [
+        16230,
+        16302
+      ],
+      "first_sentence": "在下列情况下应做型式检验：",
+      "line_start": 889,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "9.2.2",
+      "node_type": "clause",
+      "title": "型式检验项目包括表13中所有检验项目",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "9.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16302,
+        16327
+      ],
+      "own_text_span": [
+        16302,
+        16327
+      ],
+      "first_sentence": "型式检验项目包括表13中所有检验项目",
+      "line_start": 893,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "9.2.3",
+      "node_type": "clause",
+      "title": "型式检验时，同一牌号钢轨大断面钢轨型式检验可替代小断面钢轨型式检验",
+      "page_start": 19,
+      "page_end": 20,
+      "parent": "9.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16327,
+        16482
+      ],
+      "own_text_span": [
+        16327,
+        16482
+      ],
+      "first_sentence": "型式检验时，同一牌号钢轨大断面钢轨型式检验可替代小断面钢轨型式检验；",
+      "line_start": 894,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "9.3",
+      "node_type": "clause",
+      "title": "组批规则钢轨应成批验收",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16482,
+        16535
+      ],
+      "own_text_span": [
+        16482,
+        16535
+      ],
+      "first_sentence": "组批规则钢轨应成批验收。",
+      "line_start": 904,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "9.4",
+      "node_type": "clause",
+      "title": "复验与判定",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": "9",
+      "children": [
+        "9.4.1",
+        "9.4.2",
+        "9.4.3",
+        "9.4.4",
+        "9.4.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16535,
+        17535
+      ],
+      "own_text_span": [
+        16535,
+        16546
+      ],
+      "first_sentence": "复验与判定",
+      "line_start": 908,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "9.4.1",
+      "node_type": "clause",
+      "title": "化学成分化学成分及氢含量不合格时不应复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16546,
+        16627
+      ],
+      "own_text_span": [
+        16546,
+        16627
+      ],
+      "first_sentence": "化学成分化学成分及氢含量不合格时不应复验。",
+      "line_start": 910,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    {
+      "clause_no": "9.4.2",
+      "node_type": "clause",
+      "title": "拉伸试验当初验结果不合格时，同时应在同一炉另两支钢轨上各取一块复验样进行复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16627,
+        16868
+      ],
+      "own_text_span": [
+        16627,
+        16868
+      ],
+      "first_sentence": "拉伸试验当初验结果不合格时，同时应在同一炉另两支钢轨上各取一块复验样进行复验。",
+      "line_start": 915,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    {
+      "clause_no": "9.4.3",
+      "node_type": "clause",
+      "title": "脱碳层、非金属夹杂物",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [
+        "9.4.3.1",
+        "9.4.3.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16868,
+        17168
+      ],
+      "own_text_span": [
+        16868,
+        16886
+      ],
+      "first_sentence": "脱碳层、非金属夹杂物",
+      "line_start": 924,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    {
+      "clause_no": "9.4.3.1",
+      "node_type": "clause",
+      "title": "脱碳层初验不合格时，应在同一批相邻的两支钢轨上各取一个试样进行复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        16886,
+        17014
+      ],
+      "own_text_span": [
+        16886,
+        17014
+      ],
+      "first_sentence": "脱碳层初验不合格时，应在同一批相邻的两支钢轨上各取一个试样进行复验。",
+      "line_start": 926,
+      "parent_title": "脱碳层、非金属夹杂物",
+      "parent_first_sentence": "脱碳层、非金属夹杂物"
+    },
+    {
+      "clause_no": "9.4.3.2",
+      "node_type": "clause",
+      "title": "非金属夹杂物初验不合格时，应在初验同一炉另两支钢轨上各取一个复验样进行复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17014,
+        17168
+      ],
+      "own_text_span": [
+        17014,
+        17168
+      ],
+      "first_sentence": "非金属夹杂物初验不合格时，应在初验同一炉另两支钢轨上各取一个复验样进行复验。",
+      "line_start": 932,
+      "parent_title": "脱碳层、非金属夹杂物",
+      "parent_first_sentence": "脱碳层、非金属夹杂物"
+    },
+    {
+      "clause_no": "9.4.4",
+      "node_type": "clause",
+      "title": "低倍",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [
+        "9.4.4.1",
+        "9.4.4.2",
+        "9.4.4.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17168,
+        17350
+      ],
+      "own_text_span": [
+        17168,
+        17178
+      ],
+      "first_sentence": "低倍",
+      "line_start": 939,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    {
+      "clause_no": "9.4.4.1",
+      "node_type": "clause",
+      "title": "钢轨白点不应复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17178,
+        17196
+      ],
+      "own_text_span": [
+        17178,
+        17196
+      ],
+      "first_sentence": "钢轨白点不应复验。",
+      "line_start": 941,
+      "parent_title": "低倍",
+      "parent_first_sentence": "低倍"
+    },
+    {
+      "clause_no": "9.4.4.2",
+      "node_type": "clause",
+      "title": "当低倍组织初验不符合本标准规定时，应在同一铸流初验取样部位的前后两侧，各取一个试样验收",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17196,
+        17310
+      ],
+      "own_text_span": [
+        17196,
+        17310
+      ],
+      "first_sentence": "当低倍组织初验不符合本标准规定时，应在同一铸流初验取样部位的前后两侧，各取一个试样验收。",
+      "line_start": 942,
+      "parent_title": "低倍",
+      "parent_first_sentence": "低倍"
+    },
+    {
+      "clause_no": "9.4.4.3",
+      "node_type": "clause",
+      "title": "当低倍组织缺陷难以瓣认时，可在更高的放大倍率下作进一步检查",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17310,
+        17350
+      ],
+      "own_text_span": [
+        17310,
+        17350
+      ],
+      "first_sentence": "当低倍组织缺陷难以瓣认时，可在更高的放大倍率下作进一步检查。",
+      "line_start": 946,
+      "parent_title": "低倍",
+      "parent_first_sentence": "低倍"
+    },
+    {
+      "clause_no": "9.4.5",
+      "node_type": "clause",
+      "title": "显微组织当检验结果不符合规定时，对在同一批中相邻的两支钢轨上取样复验",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": "9.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17350,
+        17535
+      ],
+      "own_text_span": [
+        17350,
+        17535
+      ],
+      "first_sentence": "显微组织当检验结果不符合规定时，对在同一批中相邻的两支钢轨上取样复验。",
+      "line_start": 948,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    {
+      "clause_no": "9.5",
+      "node_type": "clause",
+      "title": "数值修约力学性能检验结果的修约按GB/T 228.1 的规定进行,其他检验结果的数值修约按YB/T 081的规定进行",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        17535,
+        17603
+      ],
+      "own_text_span": [
+        17535,
+        17603
+      ],
+      "first_sentence": "数值修约力学性能检验结果的修约按GB/T 228.1 的规定进行,其他检验结果的数值修约按YB/T 081的规定进行。",
+      "line_start": 960,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "10",
+      "node_type": "chapter",
+      "title": "标志及质量证明书",
+      "page_start": 21,
+      "page_end": 23,
+      "parent": null,
+      "children": [
+        "10.1",
+        "10.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        17603,
+        18847
+      ],
+      "own_text_span": [
+        17603,
+        17616
+      ],
+      "first_sentence": "标志及质量证明书",
+      "line_start": 965,
+      "fixed_title": "标志及质量证明书",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "10.1",
+      "node_type": "clause",
+      "title": "标志",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10",
+      "children": [
+        "10.1.1",
+        "10.1.2",
+        "10.1.3",
+        "10.1.4",
+        "10.1.5",
+        "10.1.6",
+        "10.1.7"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        17616,
+        18601
+      ],
+      "own_text_span": [
+        17616,
+        17625
+      ],
+      "first_sentence": "标志",
+      "line_start": 967,
+      "parent_title": "标志及质量证明书",
+      "parent_first_sentence": "标志及质量证明书"
+    },
+    {
+      "clause_no": "10.1.1",
+      "node_type": "clause",
+      "title": "在每根钢轨一侧的轨腰上至少每 4m间隔应轧制出下列清晰、凸起的标志，字符高 20 mm～28 mm,起0.3 mm～1.5 mm",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17625,
+        17804
+      ],
+      "own_text_span": [
+        17625,
+        17804
+      ],
+      "first_sentence": "在每根钢轨一侧的轨腰上至少每 4m间隔应轧制出下列清晰、凸起的标志，字符高 20 mm～28 mm,起0.3 mm～1.5 mm:",
+      "line_start": 969,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.1.2",
+      "node_type": "clause",
+      "title": "未达到运营速度大于或等于 200 km/h 要求，但满足运营速度小于 200 km/h 要求的钢轨可降为运营速度小于 200 km/h 钢轨使用，但应把钢轨两端",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17804,
+        17907
+      ],
+      "own_text_span": [
+        17804,
+        17907
+      ],
+      "first_sentence": "未达到运营速度大于或等于 200 km/h 要求，但满足运营速度小于 200 km/h 要求的钢轨可降为运营速度小于 200 km/h 钢轨使用，但应把钢轨两端各一处热轧标志G”修磨去除。",
+      "line_start": 977,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.1.3",
+      "node_type": "clause",
+      "title": "在每根钢轨另一侧轨腰上，距轨端不小于 0.6 m、间隔不大于 15 m，,采用热压印机（不应冷压印)按顺序压上下列清晰的标志，压印的字符应具有平直或圆弧形表面，",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17907,
+        18364
+      ],
+      "own_text_span": [
+        17907,
+        18364
+      ],
+      "first_sentence": "在每根钢轨另一侧轨腰上，距轨端不小于 0.6 m、间隔不大于 15 m，,采用热压印机（不应冷压印)按顺序压上下列清晰的标志，压印的字符应具有平直或圆弧形表面，字符高10 mm～16 mm，深0.3 mm～1.5 mm,宽 1 mm～1.5",
+      "line_start": 979,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.1.4",
+      "node_type": "clause",
+      "title": "若热打印的标记漏打或有变动,则应在轨腰上喷标，小于或等于 25 m 的钢轨至少喷 2 处",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18364,
+        18440
+      ],
+      "own_text_span": [
+        18364,
+        18440
+      ],
+      "first_sentence": "若热打印的标记漏打或有变动,则应在轨腰上喷标，小于或等于 25 m 的钢轨至少喷 2 处;",
+      "line_start": 991,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.1.5",
+      "node_type": "clause",
+      "title": "钢轨精整后,在钢轨一个端面头部贴上标签，标签中所填写的内容应包括标准号、轨型、钢牌号、速度等级、炉号、长度等",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18440,
+        18523
+      ],
+      "own_text_span": [
+        18440,
+        18523
+      ],
+      "first_sentence": "钢轨精整后,在钢轨一个端面头部贴上标签，标签中所填写的内容应包括标准号、轨型、钢牌号、速度等级、炉号、长度等。",
+      "line_start": 993,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.1.6",
+      "node_type": "clause",
+      "title": "无标志或标志不清无法辨认时，不应出厂",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18523,
+        18549
+      ],
+      "own_text_span": [
+        18523,
+        18549
+      ],
+      "first_sentence": "无标志或标志不清无法辨认时，不应出厂",
+      "line_start": 995,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.1.7",
+      "node_type": "clause",
+      "title": "同一钢轨生产厂家采用不同万能线生产的钢轨，应能通过不同的热轧标志或热打印标记进行区分",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18549,
+        18601
+      ],
+      "own_text_span": [
+        18549,
+        18601
+      ],
+      "first_sentence": "同一钢轨生产厂家采用不同万能线生产的钢轨，应能通过不同的热轧标志或热打印标记进行区分。",
+      "line_start": 996,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    {
+      "clause_no": "10.2",
+      "node_type": "clause",
+      "title": "质量证明书交货钢轨应附有供方质量检验部门开具的质量证明书，质量证明书内容应包括",
+      "page_start": 21,
+      "page_end": 23,
+      "parent": "10",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18601,
+        18847
+      ],
+      "own_text_span": [
+        18601,
+        18847
+      ],
+      "first_sentence": "质量证明书交货钢轨应附有供方质量检验部门开具的质量证明书，质量证明书内容应包括：",
+      "line_start": 998,
+      "parent_title": "标志及质量证明书",
+      "parent_first_sentence": "标志及质量证明书"
+    },
+    {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 ",
+      "page_start": 23,
+      "page_end": 38,
+      "parent": null,
+      "children": [
+        "表A.1",
+        "表A.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18847,
+        22225
+      ],
+      "own_text_span": [
+        18847,
+        21380
+      ],
+      "first_sentence": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 钢轨；",
+      "line_start": 1026,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "表A.1",
+      "node_type": "table",
+      "title": "钢轨计算数据钢轨轨型项目43 50 60 60N75 75N横断面积/cm²49.5 56.77 65.55 77.40 77.01 95.04 94.58重心",
+      "page_start": 36,
+      "page_end": 37,
+      "parent": "附录A",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        21380,
+        21895
+      ],
+      "own_text_span": [
+        21380,
+        21895
+      ],
+      "first_sentence": "钢轨计算数据钢轨轨型项目43 50 60 60N75 75N横断面积/cm²49.5 56.77 65.55 77.40 77.01 95.04 94.58重心距轨底距离/cm6.67 6.83 7.07 8.12 8.07 8.82 8.",
+      "line_start": 1469,
+      "parent_title": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 ",
+      "parent_first_sentence": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 钢轨；"
+    },
+    {
+      "clause_no": "表A.2",
+      "node_type": "table",
+      "title": "钢轨的理论质量及金属分配钢轨轨型项目38 60 60N75N每米理论重量/(kg/m)38.73 44.56 51.46 60.76 60.45 74.60 7",
+      "page_start": 37,
+      "page_end": 38,
+      "parent": "附录A",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        21895,
+        22225
+      ],
+      "own_text_span": [
+        21895,
+        22225
+      ],
+      "first_sentence": "钢轨的理论质量及金属分配钢轨轨型项目38 60 60N75N每米理论重量/(kg/m)38.73 44.56 51.46 60.76 60.45 74.60 74.25轨头43.68 42.65 38.48 37.43 37.11 37.4",
+      "line_start": 1497,
+      "parent_title": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 ",
+      "parent_first_sentence": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 钢轨；"
+    },
+    {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "(规范性附录)钢轨尺寸检查样板图B.1公差数据基准见图B.1",
+      "page_start": 38,
+      "page_end": 51,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        22225,
+        24420
+      ],
+      "own_text_span": [
+        22225,
+        24420
+      ],
+      "first_sentence": "(规范性附录)钢轨尺寸检查样板图B.1公差数据基准见图B.1。",
+      "line_start": 1517,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1",
+      "page_start": 51,
+      "page_end": 63,
+      "parent": null,
+      "children": [
+        "表C.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        24420,
+        25664
+      ],
+      "own_text_span": [
+        24420,
+        24521
+      ],
+      "first_sentence": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1。",
+      "line_start": 1819,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "表C.1",
+      "node_type": "table",
+      "title": "低倍组织不合格条件图号不合格条件图 C.2白点图 C.3任何尺寸的缩孔图 C.4延伸至轨头的中心轨腰条纹图 C.5延伸至轨底的中心轨腰条纹图 C.6长度超过 6",
+      "page_start": 51,
+      "page_end": 63,
+      "parent": "附录C",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        24521,
+        25664
+      ],
+      "own_text_span": [
+        24521,
+        25664
+      ],
+      "first_sentence": "低倍组织不合格条件图号不合格条件图 C.2白点图 C.3任何尺寸的缩孔图 C.4延伸至轨头的中心轨腰条纹图 C.5延伸至轨底的中心轨腰条纹图 C.6长度超过 64 mm 的条纹图 C.7从轨腰延伸到轨头和轨底的分散分布的中心轨腰条纹图 C.",
+      "line_start": 1831,
+      "parent_title": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1",
+      "parent_first_sentence": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1。"
+    },
+    {
+      "clause_no": "附录D",
+      "node_type": "appendix",
+      "title": "（规范性附录）轨底残余应力试验方法D.1残余应力的测定方法首先将电阻应变片贴在轨底表面，然后将贴有应变片的部分与钢轨逐渐切割分离，用释放的应变值来评定原始残余应",
+      "page_start": 63,
+      "page_end": 65,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        25664,
+        26194
+      ],
+      "own_text_span": [
+        25664,
+        26194
+      ],
+      "first_sentence": "（规范性附录）轨底残余应力试验方法D.1残余应力的测定方法首先将电阻应变片贴在轨底表面，然后将贴有应变片的部分与钢轨逐渐切割分离，用释放的应变值来评定原始残余应力。",
+      "line_start": 1954,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录E",
+      "node_type": "appendix",
+      "title": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行",
+      "page_start": 65,
+      "page_end": 68,
+      "parent": null,
+      "children": [
+        "表E.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        26194,
+        28196
+      ],
+      "own_text_span": [
+        26194,
+        27935
+      ],
+      "first_sentence": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行。",
+      "line_start": 1997,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "表E.1",
+      "node_type": "table",
+      "title": "KIc及K的平均值和标准偏差记录表00.2(一20 ℃)KIc平均值试样标准偏差KQ平均值试样标准偏差钢号MPaMPa· m1/2KIc测量次数MPa· m1/",
+      "page_start": 67,
+      "page_end": 68,
+      "parent": "附录E",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        27935,
+        28196
+      ],
+      "own_text_span": [
+        27935,
+        28196
+      ],
+      "first_sentence": "KIc及K的平均值和标准偏差记录表00.2(一20 ℃)KIc平均值试样标准偏差KQ平均值试样标准偏差钢号MPaMPa· m1/2KIc测量次数MPa· m1/2MPa· m1/2KQ测量次数MPa· m1/264<!-- page:",
+      "line_start": 2107,
+      "parent_title": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行",
+      "parent_first_sentence": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行。"
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1755,
+        1862
+      ],
+      "own_text_span": [
+        1755,
+        1862
+      ],
+      "first_sentence": "范围本标准规定了铁路用钢轨的订货内容、分类、尺寸、外形、质量及允许偏差、技术要求、试验方法、检验规则、标志及质量证明书。",
+      "line_start": 108,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1862,
+        4641
+      ],
+      "own_text_span": [
+        1862,
+        4641
+      ],
+      "first_sentence": "规范性引用文件下列文件对于本文件的应用是必不可少的。",
+      "line_start": 114,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4641,
+        4819
+      ],
+      "own_text_span": [
+        4641,
+        4665
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 175,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "炉号heat一炉钢水浇铸的所有铸坏，直至某一钢坏完全由下一炉钢液浇注而成（不包括该钢坏）",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4665,
+        4716
+      ],
+      "own_text_span": [
+        4665,
+        4716
+      ],
+      "first_sentence": "炉号heat一炉钢水浇铸的所有铸坏，直至某一钢坏完全由下一炉钢液浇注而成（不包括该钢坏）。",
+      "line_start": 178,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "连浇sequence在中间包中连续浇铸同一牌号的不同炉号的钢水",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4716,
+        4754
+      ],
+      "own_text_span": [
+        4716,
+        4754
+      ],
+      "first_sentence": "连浇sequence在中间包中连续浇铸同一牌号的不同炉号的钢水。",
+      "line_start": 181,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.3": {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "在线热处理on line heat-treatment利用轧制余热直接进行加速冷却，得到细片状珠光体组织的热处理工艺",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4754,
+        4819
+      ],
+      "own_text_span": [
+        4754,
+        4819
+      ],
+      "first_sentence": "在线热处理on line heat-treatment利用轧制余热直接进行加速冷却，得到细片状珠光体组织的热处理工艺",
+      "line_start": 184,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "订货内容",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4819,
+        4938
+      ],
+      "own_text_span": [
+        4819,
+        4938
+      ],
+      "first_sentence": "订货内容订货时，需方应向供方提供以下资料：",
+      "line_start": 188,
+      "fixed_title": "订货内容",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "分类",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4938,
+        5029
+      ],
+      "own_text_span": [
+        4938,
+        5029
+      ],
+      "first_sentence": "分类按运营速度分成 200 km/h 以下钢轨和 200 km/h 及以上的钢轨。",
+      "line_start": 199,
+      "fixed_title": "分类",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "尺寸、外形、重量及允许偏差",
+      "page_start": 6,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        5029,
+        8907
+      ],
+      "own_text_span": [
+        5029,
+        5046
+      ],
+      "first_sentence": "尺寸、外形、重量及允许偏差",
+      "line_start": 209,
+      "fixed_title": "尺寸、外形、重量及允许偏差",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "尺寸及允许偏差",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "6",
+      "children": [
+        "6.1.1",
+        "6.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5046,
+        8072
+      ],
+      "own_text_span": [
+        5046,
+        5059
+      ],
+      "first_sentence": "尺寸及允许偏差",
+      "line_start": 211,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    "6.1.1": {
+      "clause_no": "6.1.1",
+      "node_type": "clause",
+      "title": "钢轨轨型包括38 kg/m、43 kg/m、50 kg/m、60 kg/m（60、60N）、75 kg/m（75、75N）,其断面尺寸应符合附录 A的规定,",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5059,
+        5145
+      ],
+      "own_text_span": [
+        5059,
+        5145
+      ],
+      "first_sentence": "钢轨轨型包括38 kg/m、43 kg/m、50 kg/m、60 kg/m（60、60N）、75 kg/m（75、75N）,其断面尺寸应符合附录 A的规定,",
+      "line_start": 213,
+      "parent_title": "尺寸及允许偏差",
+      "parent_first_sentence": "尺寸及允许偏差"
+    },
+    "6.1.2": {
+      "clause_no": "6.1.2",
+      "node_type": "clause",
+      "title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "6.1",
+      "children": [
+        "表1",
+        "表1(续)",
+        "表2",
+        "表2(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5145,
+        8072
+      ],
+      "own_text_span": [
+        5145,
+        5230
+      ],
+      "first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;",
+      "line_start": 215,
+      "parent_title": "尺寸及允许偏差",
+      "parent_first_sentence": "尺寸及允许偏差"
+    },
+    "表1": {
+      "clause_no": "表1",
+      "node_type": "table",
+      "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差允许偏差38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型轨头宽度",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5230,
+        6086
+      ],
+      "own_text_span": [
+        5230,
+        6086
+      ],
+      "first_sentence": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差允许偏差38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型轨头宽度（WH)±0.5 mm±0.5 mm图 B.3+0.6 mm轨冠饱满度a（C)图",
+      "line_start": 217,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    "表1(续)": {
+      "clause_no": "表1(续)",
+      "node_type": "table",
+      "title": "(续)允许偏差项目38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型当钢轨轨头向上立在检测台上能看见明显的|  |  ",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6086,
+        6802
+      ],
+      "own_text_span": [
+        6086,
+        6802
+      ],
+      "first_sentence": "(续)允许偏差项目38 kg/m、43 kg/m50 kg/m、60 kg/m、样板图轨型75 kg/m 轨型当钢轨轨头向上立在检测台上能看见明显的|  |  |  | 全长 | 扭曲时，用塞尺测量钢轨端部轨底面与检测 |  |  |  |",
+      "line_start": 272,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    "表2": {
+      "clause_no": "表2",
+      "node_type": "table",
+      "title": "运营速度200km/h及以上钢轨尺寸和外形的允许偏差允许偏差60 kg/m轨型样板图轨头宽度（WH)±0.5 mm图 B.3+0.6mm轨冠饱满度(C)图 B.",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6802,
+        7158
+      ],
+      "own_text_span": [
+        6802,
+        7158
+      ],
+      "first_sentence": "运营速度200km/h及以上钢轨尺寸和外形的允许偏差允许偏差60 kg/m轨型样板图轨头宽度（WH)±0.5 mm图 B.3+0.6mm轨冠饱满度(C)图 B.130.3 mm+1.0 mm轨腰厚度a（WT)图 B.6—0.5 mm钢轨断面",
+      "line_start": 297,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    "表2(续)": {
+      "clause_no": "表2(续)",
+      "node_type": "table",
+      "title": "(续)允许偏差项目60 kg/m轨型样板图0 m~l m",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "6.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7158,
+        8072
+      ],
+      "own_text_span": [
+        7158,
+        8072
+      ],
+      "first_sentence": "(续)允许偏差项目60 kg/m轨型样板图0 m~l m:",
+      "line_start": 331,
+      "parent_title": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定",
+      "parent_first_sentence": "运营速度 200 km/h 以下钢轨的尺寸和外形的允许偏差应符合表 1 的规定;"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "螺栓孔及轨端倒棱焊接钢轨不加工螺栓孔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8072,
+        8150
+      ],
+      "own_text_span": [
+        8072,
+        8150
+      ],
+      "first_sentence": "螺栓孔及轨端倒棱焊接钢轨不加工螺栓孔。",
+      "line_start": 369,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    "6.3": {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "钢轨长度及允许偏差",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "6",
+      "children": [
+        "6.3.1",
+        "6.3.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8150,
+        8861
+      ],
+      "own_text_span": [
+        8150,
+        8165
+      ],
+      "first_sentence": "钢轨长度及允许偏差",
+      "line_start": 373,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    "6.3.1": {
+      "clause_no": "6.3.1",
+      "node_type": "clause",
+      "title": "钢轨长度",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "6.3",
+      "children": [
+        "6.3.1.1",
+        "6.3.1.2",
+        "6.3.1.3",
+        "6.3.1.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8165,
+        8760
+      ],
+      "own_text_span": [
+        8165,
+        8177
+      ],
+      "first_sentence": "钢轨长度",
+      "line_start": 375,
+      "parent_title": "钢轨长度及允许偏差",
+      "parent_first_sentence": "钢轨长度及允许偏差"
+    },
+    "6.3.1.1": {
+      "clause_no": "6.3.1.1",
+      "node_type": "clause",
+      "title": "标准钢轨的定尺长度为",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8177,
+        8278
+      ],
+      "own_text_span": [
+        8177,
+        8278
+      ],
+      "first_sentence": "标准钢轨的定尺长度为：",
+      "line_start": 377,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    "6.3.1.2": {
+      "clause_no": "6.3.1.2",
+      "node_type": "clause",
+      "title": "曲线缩短钢轨的长度为",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8278,
+        8409
+      ],
+      "own_text_span": [
+        8278,
+        8409
+      ],
+      "first_sentence": "曲线缩短钢轨的长度为：",
+      "line_start": 381,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    "6.3.1.3": {
+      "clause_no": "6.3.1.3",
+      "node_type": "clause",
+      "title": "短尺钢轨长度为",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8409,
+        8698
+      ],
+      "own_text_span": [
+        8409,
+        8698
+      ],
+      "first_sentence": "短尺钢轨长度为：",
+      "line_start": 390,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    "6.3.1.4": {
+      "clause_no": "6.3.1.4",
+      "node_type": "clause",
+      "title": "定尺长度为 75 m 和100 m 钢轨的曲线缩短轨长度由供需双方协商,并在合同中注明短尺轨的搭配数量",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8698,
+        8760
+      ],
+      "own_text_span": [
+        8698,
+        8760
+      ],
+      "first_sentence": "定尺长度为 75 m 和100 m 钢轨的曲线缩短轨长度由供需双方协商,并在合同中注明短尺轨的搭配数量。",
+      "line_start": 398,
+      "parent_title": "钢轨长度",
+      "parent_first_sentence": "钢轨长度"
+    },
+    "6.3.2": {
+      "clause_no": "6.3.2",
+      "node_type": "clause",
+      "title": "长度允许偏差钢轨的长度允许偏差应符合表3规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3",
+      "children": [
+        "表3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8760,
+        8861
+      ],
+      "own_text_span": [
+        8760,
+        8793
+      ],
+      "first_sentence": "长度允许偏差钢轨的长度允许偏差应符合表3规定。",
+      "line_start": 400,
+      "parent_title": "钢轨长度及允许偏差",
+      "parent_first_sentence": "钢轨长度及允许偏差"
+    },
+    "表3": {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "长度允许偏差（环境温度20℃）长度(L)允许偏差（环境温度20℃）钻孔轨≤25±6≤25±10无孔轨>25±30",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8793,
+        8861
+      ],
+      "own_text_span": [
+        8793,
+        8861
+      ],
+      "first_sentence": "长度允许偏差（环境温度20℃）长度(L)允许偏差（环境温度20℃）钻孔轨≤25±6≤25±10无孔轨>25±30",
+      "line_start": 404,
+      "parent_title": "长度允许偏差钢轨的长度允许偏差应符合表3规定",
+      "parent_first_sentence": "长度允许偏差钢轨的长度允许偏差应符合表3规定。"
+    },
+    "6.4": {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "重量钢轨按理论重量交货,计算数据见附录 A,钢的密度为 7.85 g/cm3",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8861,
+        8907
+      ],
+      "own_text_span": [
+        8861,
+        8907
+      ],
+      "first_sentence": "重量钢轨按理论重量交货,计算数据见附录 A,钢的密度为 7.85 g/cm3",
+      "line_start": 413,
+      "parent_title": "尺寸、外形、重量及允许偏差",
+      "parent_first_sentence": "尺寸、外形、重量及允许偏差"
+    },
+    "7": {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 9,
+      "page_end": 15,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "7.10",
+        "7.11",
+        "7.12",
+        "7.13",
+        "7.14"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8907,
+        13333
+      ],
+      "own_text_span": [
+        8907,
+        8916
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 417,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "7.1": {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "制造方法",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7",
+      "children": [
+        "7.1.1",
+        "7.1.2",
+        "7.1.3",
+        "7.1.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8916,
+        9103
+      ],
+      "own_text_span": [
+        8916,
+        8926
+      ],
+      "first_sentence": "制造方法",
+      "line_start": 419,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.1.1": {
+      "clause_no": "7.1.1",
+      "node_type": "clause",
+      "title": "钢应采用氧气转炉或电弧炉冶炼，并应经炉外精炼和真空脱气处理",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8926,
+        8963
+      ],
+      "own_text_span": [
+        8926,
+        8963
+      ],
+      "first_sentence": "钢应采用氧气转炉或电弧炉冶炼，并应经炉外精炼和真空脱气处理。",
+      "line_start": 421,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    "7.1.2": {
+      "clause_no": "7.1.2",
+      "node_type": "clause",
+      "title": "在轧制过程中应采用高压喷射方法去除氧化铁皮",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8963,
+        8992
+      ],
+      "own_text_span": [
+        8963,
+        8992
+      ],
+      "first_sentence": "在轧制过程中应采用高压喷射方法去除氧化铁皮。",
+      "line_start": 422,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    "7.1.3": {
+      "clause_no": "7.1.3",
+      "node_type": "clause",
+      "title": "钢轨的轧制压缩比应不小于 9",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8992,
+        9016
+      ],
+      "own_text_span": [
+        8992,
+        9016
+      ],
+      "first_sentence": "钢轨的轧制压缩比应不小于 9：",
+      "line_start": 423,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    "7.1.4": {
+      "clause_no": "7.1.4",
+      "node_type": "clause",
+      "title": "钢轨应采用二段辊式矫直机对其断面的水平轴X-X和垂直轴Y-Y方向分别进行矫直，只应辊矫一次",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9016,
+        9103
+      ],
+      "own_text_span": [
+        9016,
+        9103
+      ],
+      "first_sentence": "钢轨应采用二段辊式矫直机对其断面的水平轴X-X和垂直轴Y-Y方向分别进行矫直，只应辊矫一次。",
+      "line_start": 424,
+      "parent_title": "制造方法",
+      "parent_first_sentence": "制造方法"
+    },
+    "7.2": {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "牌号和化学成分",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "7",
+      "children": [
+        "7.2.1",
+        "7.2.2",
+        "7.2.3",
+        "7.2.4",
+        "7.2.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        9103,
+        10161
+      ],
+      "own_text_span": [
+        9103,
+        9116
+      ],
+      "first_sentence": "牌号和化学成分",
+      "line_start": 427,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.2.1": {
+      "clause_no": "7.2.1",
+      "node_type": "clause",
+      "title": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [
+        "表4",
+        "表5"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9116,
+        9859
+      ],
+      "own_text_span": [
+        9116,
+        9236
+      ],
+      "first_sentence": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定。",
+      "line_start": 429,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    "表4": {
+      "clause_no": "表4",
+      "node_type": "table",
+      "title": "月牌号及化学成分化学成分（质量分数）牌号SiMnPaCrAlt bRE(加人量）U77MnCr0.71～0.820.10～0.500.80～1.10<0.025",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9236,
+        9737
+      ],
+      "own_text_span": [
+        9236,
+        9737
+      ],
+      "first_sentence": "月牌号及化学成分化学成分（质量分数）牌号SiMnPaCrAlt bRE(加人量）U77MnCr0.71～0.820.10～0.500.80～1.10<0.025<0.0250.25～0.40<0.010U77MnCrHU78CrV0.72～",
+      "line_start": 439,
+      "parent_title": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定",
+      "parent_first_sentence": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定。"
+    },
+    "表5": {
+      "clause_no": "表5",
+      "node_type": "table",
+      "title": "残余元素上限（质量分数）CrMoNiCuSnSbTiNbNi＋CuCu＋10SnCr+Mo+Ni+Cu0.15 0.02 0.10 0.15 0.030 0.0",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9737,
+        9859
+      ],
+      "own_text_span": [
+        9737,
+        9859
+      ],
+      "first_sentence": "残余元素上限（质量分数）CrMoNiCuSnSbTiNbNi＋CuCu＋10SnCr+Mo+Ni+Cu0.15 0.02 0.10 0.15 0.030 0.020 0.025 0.01 0.030 0.20 0.35 0.35",
+      "line_start": 464,
+      "parent_title": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定",
+      "parent_first_sentence": "钢的牌号和化学成分及残余元素（熔炼分析）应符合表4、表5，以及7.2.2和 7.2.3的规定。"
+    },
+    "7.2.2": {
+      "clause_no": "7.2.2",
+      "node_type": "clause",
+      "title": "钢水氢含量应不大于 2.5×10-4%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9859,
+        9942
+      ],
+      "own_text_span": [
+        9859,
+        9942
+      ],
+      "first_sentence": "钢水氢含量应不大于 2.5×10-4%。",
+      "line_start": 469,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    "7.2.3": {
+      "clause_no": "7.2.3",
+      "node_type": "clause",
+      "title": "钢水或成品钢轨总氧含量应不大于30×10-4%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9942,
+        10011
+      ],
+      "own_text_span": [
+        9942,
+        10011
+      ],
+      "first_sentence": "钢水或成品钢轨总氧含量应不大于30×10-4%。",
+      "line_start": 471,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    "7.2.4": {
+      "clause_no": "7.2.4",
+      "node_type": "clause",
+      "title": "对于 200 km/h 以下钢轨,钢水或钢轨的氮含量应不大于 90X10-4%",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10011,
+        10098
+      ],
+      "own_text_span": [
+        10011,
+        10098
+      ],
+      "first_sentence": "对于 200 km/h 以下钢轨,钢水或钢轨的氮含量应不大于 90X10-4%;",
+      "line_start": 474,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    "7.2.5": {
+      "clause_no": "7.2.5",
+      "node_type": "clause",
+      "title": "如果需方要求对成品化学成分进行验证分析时，与表4规定的成分范围允许偏差值应符合GB/T 222中相应的规定",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10098,
+        10161
+      ],
+      "own_text_span": [
+        10098,
+        10161
+      ],
+      "first_sentence": "如果需方要求对成品化学成分进行验证分析时，与表4规定的成分范围允许偏差值应符合GB/T 222中相应的规定。",
+      "line_start": 476,
+      "parent_title": "牌号和化学成分",
+      "parent_first_sentence": "牌号和化学成分"
+    },
+    "7.3": {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "交货状态钢轨应以热轧或在线热处理状态交货",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        10161,
+        10189
+      ],
+      "own_text_span": [
+        10161,
+        10189
+      ],
+      "first_sentence": "交货状态钢轨应以热轧或在线热处理状态交货",
+      "line_start": 479,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.4": {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "力学性能",
+      "page_start": 10,
+      "page_end": 12,
+      "parent": "7",
+      "children": [
+        "7.4.1",
+        "7.4.2",
+        "7.4.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        10189,
+        11456
+      ],
+      "own_text_span": [
+        10189,
+        10199
+      ],
+      "first_sentence": "力学性能",
+      "line_start": 483,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.4.1": {
+      "clause_no": "7.4.1",
+      "node_type": "clause",
+      "title": "热轧钢轨的力学性能应符合表6 的规定",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [
+        "表6"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10199,
+        10600
+      ],
+      "own_text_span": [
+        10199,
+        10296
+      ],
+      "first_sentence": "热轧钢轨的力学性能应符合表6 的规定。",
+      "line_start": 485,
+      "parent_title": "力学性能",
+      "parent_first_sentence": "力学性能"
+    },
+    "表6": {
+      "clause_no": "表6",
+      "node_type": "table",
+      "title": "热轧钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71Mn | ≥880 | ≥10",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        10296,
+        10600
+      ],
+      "own_text_span": [
+        10296,
+        10600
+      ],
+      "first_sentence": "热轧钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71Mn | ≥880 | ≥10 | 260～300 ||---|---|---|---|| U75V | ≥9",
+      "line_start": 492,
+      "parent_title": "热轧钢轨的力学性能应符合表6 的规定",
+      "parent_first_sentence": "热轧钢轨的力学性能应符合表6 的规定。"
+    },
+    "7.4.2": {
+      "clause_no": "7.4.2",
+      "node_type": "clause",
+      "title": "热处理钢轨的力学性能应符合表7的规定",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [
+        "表７"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10600,
+        10929
+      ],
+      "own_text_span": [
+        10600,
+        10654
+      ],
+      "first_sentence": "热处理钢轨的力学性能应符合表7的规定。",
+      "line_start": 508,
+      "parent_title": "力学性能",
+      "parent_first_sentence": "力学性能"
+    },
+    "表７": {
+      "clause_no": "表７",
+      "node_type": "table",
+      "title": "热处理钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71MnH | ≥1 080 |",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        10654,
+        10929
+      ],
+      "own_text_span": [
+        10654,
+        10929
+      ],
+      "first_sentence": "热处理钢轨的力学性能力学性能牌号抗拉强度（Rm）断后伸长率（A）轨头顶面中心线硬度(HBW10/3000)N/mm²HBW| U71MnH | ≥1 080 | ≥10 | 320～380 ||---|---|---|---|| U75VH",
+      "line_start": 511,
+      "parent_title": "热处理钢轨的力学性能应符合表7的规定",
+      "parent_first_sentence": "热处理钢轨的力学性能应符合表7的规定。"
+    },
+    "7.4.3": {
+      "clause_no": "7.4.3",
+      "node_type": "clause",
+      "title": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "7.4",
+      "children": [
+        "图1",
+        "表８"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        10929,
+        11456
+      ],
+      "own_text_span": [
+        10929,
+        11073
+      ],
+      "first_sentence": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定。",
+      "line_start": 527,
+      "parent_title": "力学性能",
+      "parent_first_sentence": "力学性能"
+    },
+    "图1": {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "横断面硬度检测点位置示意图8<!-- page",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "7.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        11073,
+        11136
+      ],
+      "own_text_span": [
+        11073,
+        11136
+      ],
+      "first_sentence": "横断面硬度检测点位置示意图8<!-- page:",
+      "line_start": 539,
+      "parent_title": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定",
+      "parent_first_sentence": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定。"
+    },
+    "表８": {
+      "clause_no": "表８",
+      "node_type": "table",
+      "title": "热处理钢轨横断面检测点硬度轨头横断面硬化层硬度| 牌号 |  |  | HRC |  |  ||---|---|---|---|---|---||  | A1 ",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "7.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        11136,
+        11456
+      ],
+      "own_text_span": [
+        11136,
+        11456
+      ],
+      "first_sentence": "热处理钢轨横断面检测点硬度轨头横断面硬化层硬度| 牌号 |  |  | HRC |  |  ||---|---|---|---|---|---||  | A1 、B1 、C1 、D1 、E1 检测点 |  |  | A4 、B5 、C5 、",
+      "line_start": 547,
+      "parent_title": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定",
+      "parent_first_sentence": "按图1所示位置对热处理钢轨进行横断面硬度检验,其检测结果应符合表8的规定。"
+    },
+    "7.5": {
+      "clause_no": "7.5",
+      "node_type": "clause",
+      "title": "显微组织钢轨的显微组织应为珠光体，可有少量沿晶界分布的铁素体，但不应有马氏体、贝氏体及沿晶界分布的网状渗碳体",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11456,
+        11520
+      ],
+      "own_text_span": [
+        11456,
+        11520
+      ],
+      "first_sentence": "显微组织钢轨的显微组织应为珠光体，可有少量沿晶界分布的铁素体，但不应有马氏体、贝氏体及沿晶界分布的网状渗碳体。",
+      "line_start": 561,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.6": {
+      "clause_no": "7.6",
+      "node_type": "clause",
+      "title": "脱碳层钢轨的脱碳层检验范围见图 2",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "7",
+      "children": [
+        "图2",
+        "图3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11520,
+        11710
+      ],
+      "own_text_span": [
+        11520,
+        11595
+      ],
+      "first_sentence": "脱碳层钢轨的脱碳层检验范围见图 2。",
+      "line_start": 566,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "图2": {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "轨头表面脱碳层检验范围钢轨表面连续的、封闭的铁素体网界铁100 μ",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "7.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11595,
+        11640
+      ],
+      "own_text_span": [
+        11595,
+        11640
+      ],
+      "first_sentence": "轨头表面脱碳层检验范围钢轨表面连续的、封闭的铁素体网界铁100 μ",
+      "line_start": 573,
+      "parent_title": "脱碳层钢轨的脱碳层检验范围见图 2",
+      "parent_first_sentence": "脱碳层钢轨的脱碳层检验范围见图 2。"
+    },
+    "图3": {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "轨头表面允许的脱碳层深度金相图（100×）<!-- page",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "7.6",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11640,
+        11710
+      ],
+      "own_text_span": [
+        11640,
+        11710
+      ],
+      "first_sentence": "轨头表面允许的脱碳层深度金相图（100×）<!-- page:",
+      "line_start": 582,
+      "parent_title": "脱碳层钢轨的脱碳层检验范围见图 2",
+      "parent_first_sentence": "脱碳层钢轨的脱碳层检验范围见图 2。"
+    },
+    "7.7": {
+      "clause_no": "7.7",
+      "node_type": "clause",
+      "title": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7",
+      "children": [
+        "表9"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11710,
+        11917
+      ],
+      "own_text_span": [
+        11710,
+        11743
+      ],
+      "first_sentence": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定",
+      "line_start": 589,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "表9": {
+      "clause_no": "表9",
+      "node_type": "table",
+      "title": "非金属夹杂物级别A类（硫化物）B类（氧化铝）C类(硅酸盐）D类（球状氧化物）DS 类夹杂物类型(单颗粒粗系细系粗系细系粗系细系粗系细系球状类)≥200 km/h",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.7",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11743,
+        11917
+      ],
+      "own_text_span": [
+        11743,
+        11917
+      ],
+      "first_sentence": "非金属夹杂物级别A类（硫化物）B类（氧化铝）C类(硅酸盐）D类（球状氧化物）DS 类夹杂物类型(单颗粒粗系细系粗系细系粗系细系粗系细系球状类)≥200 km/h<2.0<2.0<1.0<1.0<1.0<1.0<1.0<1.0<1.0<200",
+      "line_start": 593,
+      "parent_title": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定",
+      "parent_first_sentence": "非金属夹杂物钢轨的非金属夹杂物级别应符合表9的规定"
+    },
+    "7.8": {
+      "clause_no": "7.8",
+      "node_type": "clause",
+      "title": "低倍钢轨横断面酸蚀试片的低倍应符合附录C的规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11917,
+        11948
+      ],
+      "own_text_span": [
+        11917,
+        11948
+      ],
+      "first_sentence": "低倍钢轨横断面酸蚀试片的低倍应符合附录C的规定",
+      "line_start": 603,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.9": {
+      "clause_no": "7.9",
+      "node_type": "clause",
+      "title": "超声波探伤",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7",
+      "children": [
+        "7.9.1",
+        "7.9.2",
+        "7.9.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        11948,
+        12094
+      ],
+      "own_text_span": [
+        11948,
+        11959
+      ],
+      "first_sentence": "超声波探伤",
+      "line_start": 607,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.9.1": {
+      "clause_no": "7.9.1",
+      "node_type": "clause",
+      "title": "超声波探伤应符合YB/T 951 的规定",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11959,
+        11987
+      ],
+      "own_text_span": [
+        11959,
+        11987
+      ],
+      "first_sentence": "超声波探伤应符合YB/T 951 的规定。",
+      "line_start": 609,
+      "parent_title": "超声波探伤",
+      "parent_first_sentence": "超声波探伤"
+    },
+    "7.9.2": {
+      "clause_no": "7.9.2",
+      "node_type": "clause",
+      "title": "钢轨应逐支进行全长超声波探伤检查",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        11987,
+        12011
+      ],
+      "own_text_span": [
+        11987,
+        12011
+      ],
+      "first_sentence": "钢轨应逐支进行全长超声波探伤检查。",
+      "line_start": 610,
+      "parent_title": "超声波探伤",
+      "parent_first_sentence": "超声波探伤"
+    },
+    "7.9.3": {
+      "clause_no": "7.9.3",
+      "node_type": "clause",
+      "title": "被检验的钢轨的最小截面面积为",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9",
+      "children": [
+        "图4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12011,
+        12094
+      ],
+      "own_text_span": [
+        12011,
+        12073
+      ],
+      "first_sentence": "被检验的钢轨的最小截面面积为：",
+      "line_start": 611,
+      "parent_title": "超声波探伤",
+      "parent_first_sentence": "超声波探伤"
+    },
+    "图4": {
+      "clause_no": "图4",
+      "node_type": "figure",
+      "title": "钢轨轨底超声波探伤区域（阴影部分）",
+      "page_start": 13,
+      "page_end": 13,
+      "parent": "7.9.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        12073,
+        12094
+      ],
+      "own_text_span": [
+        12073,
+        12094
+      ],
+      "first_sentence": "钢轨轨底超声波探伤区域（阴影部分）",
+      "line_start": 616,
+      "parent_title": "被检验的钢轨的最小截面面积为",
+      "parent_first_sentence": "被检验的钢轨的最小截面面积为："
+    },
+    "7.10": {
+      "clause_no": "7.10",
+      "node_type": "clause",
+      "title": "表面质量",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7",
+      "children": [
+        "7.10.1",
+        "7.10.2",
+        "7.10.3",
+        "7.10.4",
+        "7.10.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12094,
+        12931
+      ],
+      "own_text_span": [
+        12094,
+        12105
+      ],
+      "first_sentence": "表面质量",
+      "line_start": 618,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.10.1": {
+      "clause_no": "7.10.1",
+      "node_type": "clause",
+      "title": "钢轨表面不应有裂纹",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12105,
+        12553
+      ],
+      "own_text_span": [
+        12105,
+        12553
+      ],
+      "first_sentence": "钢轨表面不应有裂纹。",
+      "line_start": 620,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    "7.10.2": {
+      "clause_no": "7.10.2",
+      "node_type": "clause",
+      "title": "钢轨端面和螺栓孔表面不应有分层、裂纹，其边缘上的毛刺应予清除",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12553,
+        12592
+      ],
+      "own_text_span": [
+        12553,
+        12592
+      ],
+      "first_sentence": "钢轨端面和螺栓孔表面不应有分层、裂纹，其边缘上的毛刺应予清除。",
+      "line_start": 638,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    "7.10.3": {
+      "clause_no": "7.10.3",
+      "node_type": "clause",
+      "title": "钢轨踏面、轨底下表面及距钢轨端部1 m内影响接头夹板装配的所有凸起部分应予清除（热轧标识除外）",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12592,
+        12649
+      ],
+      "own_text_span": [
+        12592,
+        12649
+      ],
+      "first_sentence": "钢轨踏面、轨底下表面及距钢轨端部1 m内影响接头夹板装配的所有凸起部分应予清除（热轧标识除外）。",
+      "line_start": 639,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    "7.10.4": {
+      "clause_no": "7.10.4",
+      "node_type": "clause",
+      "title": "钢轨表面缺陷可用打磨方法清理，清理应沿纵向进行，清理宽度应不小于深度的5倍，清理后应保证钢轨的尺寸符合表1的规定",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12649,
+        12735
+      ],
+      "own_text_span": [
+        12649,
+        12735
+      ],
+      "first_sentence": "钢轨表面缺陷可用打磨方法清理，清理应沿纵向进行，清理宽度应不小于深度的5倍，清理后应保证钢轨的尺寸符合表1的规定。",
+      "line_start": 641,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    "7.10.5": {
+      "clause_no": "7.10.5",
+      "node_type": "clause",
+      "title": "应沿钢轨全长对轨底进行自动检测",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10",
+      "children": [
+        "表10"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        12735,
+        12931
+      ],
+      "own_text_span": [
+        12735,
+        12881
+      ],
+      "first_sentence": "应沿钢轨全长对轨底进行自动检测。",
+      "line_start": 643,
+      "parent_title": "表面质量",
+      "parent_first_sentence": "表面质量"
+    },
+    "表10": {
+      "clause_no": "表10",
+      "node_type": "table",
+      "title": "人工缺陷尺寸单位为毫米缺陷深度缺陷长度缺陷宽度1.0 20 0.51.5 0.5",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.10.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        12881,
+        12931
+      ],
+      "own_text_span": [
+        12881,
+        12931
+      ],
+      "first_sentence": "人工缺陷尺寸单位为毫米缺陷深度缺陷长度缺陷宽度1.0 20 0.51.5 0.5",
+      "line_start": 647,
+      "parent_title": "应沿钢轨全长对轨底进行自动检测",
+      "parent_first_sentence": "应沿钢轨全长对轨底进行自动检测。"
+    },
+    "7.11": {
+      "clause_no": "7.11",
+      "node_type": "clause",
+      "title": "轨底残余应力钢轨的轨底最大纵向残余拉应力应不大于250 MPa",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12931,
+        12971
+      ],
+      "own_text_span": [
+        12931,
+        12971
+      ],
+      "first_sentence": "轨底残余应力钢轨的轨底最大纵向残余拉应力应不大于250 MPa。",
+      "line_start": 653,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.12": {
+      "clause_no": "7.12",
+      "node_type": "clause",
+      "title": "疲劳性能总应变幅为 1 350 με时,每个试样的疲劳寿命（即试样完全断裂时的循环次数)应大于 5X10次",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        12971,
+        13034
+      ],
+      "own_text_span": [
+        12971,
+        13034
+      ],
+      "first_sentence": "疲劳性能总应变幅为 1 350 με时,每个试样的疲劳寿命（即试样完全断裂时的循环次数)应大于 5X10次。",
+      "line_start": 656,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "7.13": {
+      "clause_no": "7.13",
+      "node_type": "clause",
+      "title": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7",
+      "children": [
+        "表11"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13034,
+        13143
+      ],
+      "own_text_span": [
+        13034,
+        13074
+      ],
+      "first_sentence": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定",
+      "line_start": 660,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "表11": {
+      "clause_no": "表11",
+      "node_type": "table",
+      "title": "疲劳裂纹扩展速率应力强度因子范围（△K）疲劳裂纹扩展速率（da/dN）MPa· m1/2m/Gc1013.5 <55",
+      "page_start": 14,
+      "page_end": 14,
+      "parent": "7.13",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13074,
+        13143
+      ],
+      "own_text_span": [
+        13074,
+        13143
+      ],
+      "first_sentence": "疲劳裂纹扩展速率应力强度因子范围（△K）疲劳裂纹扩展速率（da/dN）MPa· m1/2m/Gc1013.5 <55",
+      "line_start": 664,
+      "parent_title": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定",
+      "parent_first_sentence": "疲劳裂纹扩展速率疲劳裂纹扩展速率 da/dN应符合表11 规定"
+    },
+    "7.14": {
+      "clause_no": "7.14",
+      "node_type": "clause",
+      "title": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": "7",
+      "children": [
+        "表12"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13143,
+        13333
+      ],
+      "own_text_span": [
+        13143,
+        13260
+      ],
+      "first_sentence": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定。",
+      "line_start": 671,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "表12": {
+      "clause_no": "表12",
+      "node_type": "table",
+      "title": "断裂韧性KIc单个最小值KIc最小值平均值牌号MPa· m1/2MPa· m1/2U71MnH≥30≥32其他≥26≥29",
+      "page_start": 15,
+      "page_end": 15,
+      "parent": "7.14",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13260,
+        13333
+      ],
+      "own_text_span": [
+        13260,
+        13333
+      ],
+      "first_sentence": "断裂韧性KIc单个最小值KIc最小值平均值牌号MPa· m1/2MPa· m1/2U71MnH≥30≥32其他≥26≥29",
+      "line_start": 683,
+      "parent_title": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定",
+      "parent_first_sentence": "断裂韧性（KIc)钢轨按照附录D的要求在试验温度一20℃下测得的断裂韧性（KIc）的最小值及平均值应符合表12的规定。"
+    },
+    "8": {
+      "clause_no": "8",
+      "node_type": "chapter",
+      "title": "试验方法",
+      "page_start": 15,
+      "page_end": 19,
+      "parent": null,
+      "children": [
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "8.5",
+        "8.6",
+        "8.7",
+        "8.8",
+        "8.9",
+        "8.10"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        13333,
+        16140
+      ],
+      "own_text_span": [
+        13333,
+        13340
+      ],
+      "first_sentence": "试验方法",
+      "line_start": 691,
+      "fixed_title": "试验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "8.1": {
+      "clause_no": "8.1",
+      "node_type": "clause",
+      "title": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": "8",
+      "children": [
+        "表13",
+        "表13(续)"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13340,
+        14480
+      ],
+      "own_text_span": [
+        13340,
+        13397
+      ],
+      "first_sentence": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定。",
+      "line_start": 692,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "表13": {
+      "clause_no": "表13",
+      "node_type": "table",
+      "title": "检验项目、取样部位、取样数量和试验方法序号检验项目取样数量取样部位及方法试验方法第 2 章中 GB/T 223 相关部1 化学成分每炉1次分析见图5熔炼分析按G",
+      "page_start": 15,
+      "page_end": 16,
+      "parent": "8.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        13397,
+        14179
+      ],
+      "own_text_span": [
+        13397,
+        14179
+      ],
+      "first_sentence": "检验项目、取样部位、取样数量和试验方法序号检验项目取样数量取样部位及方法试验方法第 2 章中 GB/T 223 相关部1 化学成分每炉1次分析见图5熔炼分析按GB/T20066，成品分、GB/T 4336 、GB/T 20123、GB/T ",
+      "line_start": 694,
+      "parent_title": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定",
+      "parent_first_sentence": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定。"
+    },
+    "表13(续)": {
+      "clause_no": "表13(续)",
+      "node_type": "table",
+      "title": "（续）序号检验项目取样数量取样部位及方法试验方法距轨端 3 000 mm 处按图 816 断裂韧性每5年一次8.9切取距轨端 3 000 mm 处按图 717 ",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14179,
+        14480
+      ],
+      "own_text_span": [
+        14179,
+        14480
+      ],
+      "first_sentence": "（续）序号检验项目取样数量取样部位及方法试验方法距轨端 3 000 mm 处按图 816 断裂韧性每5年一次8.9切取距轨端 3 000 mm 处按图 717 疲劳每 5年一次8.8切取疲劳裂纹扩展距轨端3 000 mm 处按见图 818 ",
+      "line_start": 727,
+      "parent_title": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定",
+      "parent_first_sentence": "检验项目、取样部位、取样数量和试验方法钢轨的检验项目、取样部位、取样数量和试验方法应符合表13的规定。"
+    },
+    "8.2": {
+      "clause_no": "8.2",
+      "node_type": "clause",
+      "title": "成品化学成分分析取样",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8",
+      "children": [
+        "图5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14480,
+        14555
+      ],
+      "own_text_span": [
+        14480,
+        14530
+      ],
+      "first_sentence": "成品化学成分分析取样。",
+      "line_start": 747,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "图5": {
+      "clause_no": "图5",
+      "node_type": "figure",
+      "title": "成品化学成分、拉伸和显微组织试验取样位置",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14530,
+        14555
+      ],
+      "own_text_span": [
+        14530,
+        14555
+      ],
+      "first_sentence": "成品化学成分、拉伸和显微组织试验取样位置",
+      "line_start": 757,
+      "parent_title": "成品化学成分分析取样",
+      "parent_first_sentence": "成品化学成分分析取样。"
+    },
+    "8.3": {
+      "clause_no": "8.3",
+      "node_type": "clause",
+      "title": "显微组织检验显微组织检验在轨头取样，,取样位置见图5",
+      "page_start": 16,
+      "page_end": 16,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14555,
+        14627
+      ],
+      "own_text_span": [
+        14555,
+        14627
+      ],
+      "first_sentence": "显微组织检验显微组织检验在轨头取样，,取样位置见图5。",
+      "line_start": 759,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "8.4": {
+      "clause_no": "8.4",
+      "node_type": "clause",
+      "title": "脱碳层检验在图2所规定的轨头表层任何部位测量连续封闭铁素体网深度（见图3），试验按GB/T224的方法进行",
+      "page_start": 16,
+      "page_end": 17,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14627,
+        14736
+      ],
+      "own_text_span": [
+        14627,
+        14736
+      ],
+      "first_sentence": "脱碳层检验在图2所规定的轨头表层任何部位测量连续封闭铁素体网深度（见图3），试验按GB/T224的方法进行。",
+      "line_start": 764,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "8.5": {
+      "clause_no": "8.5",
+      "node_type": "clause",
+      "title": "氢、氧、氮含量检验",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8",
+      "children": [
+        "8.5.1",
+        "8.5.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14736,
+        15253
+      ],
+      "own_text_span": [
+        14736,
+        14751
+      ],
+      "first_sentence": "氢、氧、氮含量检验",
+      "line_start": 775,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "8.5.1": {
+      "clause_no": "8.5.1",
+      "node_type": "clause",
+      "title": "氢含量",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5",
+      "children": [
+        "8.5.1.1",
+        "8.5.1.2",
+        "8.5.1.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        14751,
+        15094
+      ],
+      "own_text_span": [
+        14751,
+        14762
+      ],
+      "first_sentence": "氢含量",
+      "line_start": 777,
+      "parent_title": "氢、氧、氮含量检验",
+      "parent_first_sentence": "氢、氧、氮含量检验"
+    },
+    "8.5.1.1": {
+      "clause_no": "8.5.1.1",
+      "node_type": "clause",
+      "title": "钢水的氢含量按氢在钢中的分压量值确定，用线浸入式探头系统进行测量",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        14762,
+        14949
+      ],
+      "own_text_span": [
+        14762,
+        14949
+      ],
+      "first_sentence": "钢水的氢含量按氢在钢中的分压量值确定，用线浸入式探头系统进行测量。",
+      "line_start": 779,
+      "parent_title": "氢含量",
+      "parent_first_sentence": "氢含量"
+    },
+    "8.5.1.2": {
+      "clause_no": "8.5.1.2",
+      "node_type": "clause",
+      "title": "钢轨中氢含量测定在热锯处随机取样，但对于一个连浇中的第一炉，应从相当于任一铸流第一个钢坏的最后部分切取",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        14949,
+        15056
+      ],
+      "own_text_span": [
+        14949,
+        15056
+      ],
+      "first_sentence": "钢轨中氢含量测定在热锯处随机取样，但对于一个连浇中的第一炉，应从相当于任一铸流第一个钢坏的最后部分切取。",
+      "line_start": 783,
+      "parent_title": "氢含量",
+      "parent_first_sentence": "氢含量"
+    },
+    "8.5.1.3": {
+      "clause_no": "8.5.1.3",
+      "node_type": "clause",
+      "title": "钢水及钢轨的氢含量测定也可按供需双方协议的其他方法进行",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        15056,
+        15094
+      ],
+      "own_text_span": [
+        15056,
+        15094
+      ],
+      "first_sentence": "钢水及钢轨的氢含量测定也可按供需双方协议的其他方法进行。",
+      "line_start": 786,
+      "parent_title": "氢含量",
+      "parent_first_sentence": "氢含量"
+    },
+    "8.5.2": {
+      "clause_no": "8.5.2",
+      "node_type": "clause",
+      "title": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5",
+      "children": [
+        "图6"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        15094,
+        15253
+      ],
+      "own_text_span": [
+        15094,
+        15230
+      ],
+      "first_sentence": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm。",
+      "line_start": 788,
+      "parent_title": "氢、氧、氮含量检验",
+      "parent_first_sentence": "氢、氧、氮含量检验"
+    },
+    "图6": {
+      "clause_no": "图6",
+      "node_type": "figure",
+      "title": "氢含量、氧含量、氮含量试样的取样位置",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8.5.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        15230,
+        15253
+      ],
+      "own_text_span": [
+        15230,
+        15253
+      ],
+      "first_sentence": "氢含量、氧含量、氮含量试样的取样位置",
+      "line_start": 799,
+      "parent_title": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm",
+      "parent_first_sentence": "氧含量、氮含量氧含量、氮含量测定在钢水中取样并使之凝固，或在钢轨头部取样，取样位置见图6，除非另有规定,试样所有公差为士0.2 mm。"
+    },
+    "8.6": {
+      "clause_no": "8.6",
+      "node_type": "clause",
+      "title": "非金属夹杂物评定钢轨头部距离顶面10 mm 部位纵向切取,检查面应平行于钢轨顶面且居中，面积不小于 200 mm²，试验按GB/T 10561一2005 中方法",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15253,
+        15347
+      ],
+      "own_text_span": [
+        15253,
+        15347
+      ],
+      "first_sentence": "非金属夹杂物评定钢轨头部距离顶面10 mm 部位纵向切取,检查面应平行于钢轨顶面且居中，面积不小于 200 mm²，试验按GB/T 10561一2005 中方法 A评定。",
+      "line_start": 801,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "8.7": {
+      "clause_no": "8.7",
+      "node_type": "clause",
+      "title": "轨底残余应力试验轨底残余应力试验按附录D规定的方法进行",
+      "page_start": 17,
+      "page_end": 17,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15347,
+        15383
+      ],
+      "own_text_span": [
+        15347,
+        15383
+      ],
+      "first_sentence": "轨底残余应力试验轨底残余应力试验按附录D规定的方法进行。",
+      "line_start": 806,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "8.8": {
+      "clause_no": "8.8",
+      "node_type": "clause",
+      "title": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶",
+      "page_start": 17,
+      "page_end": 18,
+      "parent": "8",
+      "children": [
+        "图７"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15383,
+        15693
+      ],
+      "own_text_span": [
+        15383,
+        15678
+      ],
+      "first_sentence": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶。",
+      "line_start": 810,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "图７": {
+      "clause_no": "图７",
+      "node_type": "figure",
+      "title": "疲劳试样取样位置及尺寸",
+      "page_start": 18,
+      "page_end": 18,
+      "parent": "8.8",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        15678,
+        15693
+      ],
+      "own_text_span": [
+        15678,
+        15693
+      ],
+      "first_sentence": "疲劳试样取样位置及尺寸",
+      "line_start": 838,
+      "parent_title": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶",
+      "parent_first_sentence": "疲劳试验按GB/T 3075的规定进行等幅疲劳试验,疲劳试验的取样部位及试样尺寸见图 7，半径R26 应与标准尺寸直径相切（基准直径A)不应有沟槽或台阶。"
+    },
+    "8.9": {
+      "clause_no": "8.9",
+      "node_type": "clause",
+      "title": "断裂韧性从经过矫直的成品钢轨中取3根样轨，样轨应分别取自不同的炉号和不同的连铸流号",
+      "page_start": 18,
+      "page_end": 18,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15693,
+        15799
+      ],
+      "own_text_span": [
+        15693,
+        15799
+      ],
+      "first_sentence": "断裂韧性从经过矫直的成品钢轨中取3根样轨，样轨应分别取自不同的炉号和不同的连铸流号。",
+      "line_start": 840,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "8.10": {
+      "clause_no": "8.10",
+      "node_type": "clause",
+      "title": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8",
+      "page_start": 18,
+      "page_end": 19,
+      "parent": "8",
+      "children": [
+        "图8"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        15799,
+        16140
+      ],
+      "own_text_span": [
+        15799,
+        16114
+      ],
+      "first_sentence": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8。",
+      "line_start": 845,
+      "parent_title": "试验方法",
+      "parent_first_sentence": "试验方法"
+    },
+    "图8": {
+      "clause_no": "图8",
+      "node_type": "figure",
+      "title": "断裂韧性和裂纹扩展速率试验试样尺寸和取样位置",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "8.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16114,
+        16140
+      ],
+      "own_text_span": [
+        16114,
+        16140
+      ],
+      "first_sentence": "断裂韧性和裂纹扩展速率试验试样尺寸和取样位置",
+      "line_start": 878,
+      "parent_title": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8",
+      "parent_first_sentence": "疲劳裂纹扩展速率采用3点弯曲、单边缺口试样进行疲劳裂纹扩展试验，取样部位及试样尺寸见图8。"
+    },
+    "9": {
+      "clause_no": "9",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 19,
+      "page_end": 21,
+      "parent": null,
+      "children": [
+        "9.1",
+        "9.2",
+        "9.3",
+        "9.4",
+        "9.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        16140,
+        17603
+      ],
+      "own_text_span": [
+        16140,
+        16148
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 880,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "9.1": {
+      "clause_no": "9.1",
+      "node_type": "clause",
+      "title": "检查和验收钢轨的检查和验收由供方质量检验部门负责",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16148,
+        16220
+      ],
+      "own_text_span": [
+        16148,
+        16220
+      ],
+      "first_sentence": "检查和验收钢轨的检查和验收由供方质量检验部门负责。",
+      "line_start": 882,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "9.2": {
+      "clause_no": "9.2",
+      "node_type": "clause",
+      "title": "型式检验",
+      "page_start": 19,
+      "page_end": 20,
+      "parent": "9",
+      "children": [
+        "9.2.1",
+        "9.2.2",
+        "9.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16220,
+        16482
+      ],
+      "own_text_span": [
+        16220,
+        16230
+      ],
+      "first_sentence": "型式检验",
+      "line_start": 887,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "9.2.1": {
+      "clause_no": "9.2.1",
+      "node_type": "clause",
+      "title": "在下列情况下应做型式检验",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "9.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16230,
+        16302
+      ],
+      "own_text_span": [
+        16230,
+        16302
+      ],
+      "first_sentence": "在下列情况下应做型式检验：",
+      "line_start": 889,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "9.2.2": {
+      "clause_no": "9.2.2",
+      "node_type": "clause",
+      "title": "型式检验项目包括表13中所有检验项目",
+      "page_start": 19,
+      "page_end": 19,
+      "parent": "9.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16302,
+        16327
+      ],
+      "own_text_span": [
+        16302,
+        16327
+      ],
+      "first_sentence": "型式检验项目包括表13中所有检验项目",
+      "line_start": 893,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "9.2.3": {
+      "clause_no": "9.2.3",
+      "node_type": "clause",
+      "title": "型式检验时，同一牌号钢轨大断面钢轨型式检验可替代小断面钢轨型式检验",
+      "page_start": 19,
+      "page_end": 20,
+      "parent": "9.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16327,
+        16482
+      ],
+      "own_text_span": [
+        16327,
+        16482
+      ],
+      "first_sentence": "型式检验时，同一牌号钢轨大断面钢轨型式检验可替代小断面钢轨型式检验；",
+      "line_start": 894,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "9.3": {
+      "clause_no": "9.3",
+      "node_type": "clause",
+      "title": "组批规则钢轨应成批验收",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16482,
+        16535
+      ],
+      "own_text_span": [
+        16482,
+        16535
+      ],
+      "first_sentence": "组批规则钢轨应成批验收。",
+      "line_start": 904,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "9.4": {
+      "clause_no": "9.4",
+      "node_type": "clause",
+      "title": "复验与判定",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": "9",
+      "children": [
+        "9.4.1",
+        "9.4.2",
+        "9.4.3",
+        "9.4.4",
+        "9.4.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        16535,
+        17535
+      ],
+      "own_text_span": [
+        16535,
+        16546
+      ],
+      "first_sentence": "复验与判定",
+      "line_start": 908,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "9.4.1": {
+      "clause_no": "9.4.1",
+      "node_type": "clause",
+      "title": "化学成分化学成分及氢含量不合格时不应复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16546,
+        16627
+      ],
+      "own_text_span": [
+        16546,
+        16627
+      ],
+      "first_sentence": "化学成分化学成分及氢含量不合格时不应复验。",
+      "line_start": 910,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    "9.4.2": {
+      "clause_no": "9.4.2",
+      "node_type": "clause",
+      "title": "拉伸试验当初验结果不合格时，同时应在同一炉另两支钢轨上各取一块复验样进行复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16627,
+        16868
+      ],
+      "own_text_span": [
+        16627,
+        16868
+      ],
+      "first_sentence": "拉伸试验当初验结果不合格时，同时应在同一炉另两支钢轨上各取一块复验样进行复验。",
+      "line_start": 915,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    "9.4.3": {
+      "clause_no": "9.4.3",
+      "node_type": "clause",
+      "title": "脱碳层、非金属夹杂物",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [
+        "9.4.3.1",
+        "9.4.3.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        16868,
+        17168
+      ],
+      "own_text_span": [
+        16868,
+        16886
+      ],
+      "first_sentence": "脱碳层、非金属夹杂物",
+      "line_start": 924,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    "9.4.3.1": {
+      "clause_no": "9.4.3.1",
+      "node_type": "clause",
+      "title": "脱碳层初验不合格时，应在同一批相邻的两支钢轨上各取一个试样进行复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        16886,
+        17014
+      ],
+      "own_text_span": [
+        16886,
+        17014
+      ],
+      "first_sentence": "脱碳层初验不合格时，应在同一批相邻的两支钢轨上各取一个试样进行复验。",
+      "line_start": 926,
+      "parent_title": "脱碳层、非金属夹杂物",
+      "parent_first_sentence": "脱碳层、非金属夹杂物"
+    },
+    "9.4.3.2": {
+      "clause_no": "9.4.3.2",
+      "node_type": "clause",
+      "title": "非金属夹杂物初验不合格时，应在初验同一炉另两支钢轨上各取一个复验样进行复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17014,
+        17168
+      ],
+      "own_text_span": [
+        17014,
+        17168
+      ],
+      "first_sentence": "非金属夹杂物初验不合格时，应在初验同一炉另两支钢轨上各取一个复验样进行复验。",
+      "line_start": 932,
+      "parent_title": "脱碳层、非金属夹杂物",
+      "parent_first_sentence": "脱碳层、非金属夹杂物"
+    },
+    "9.4.4": {
+      "clause_no": "9.4.4",
+      "node_type": "clause",
+      "title": "低倍",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4",
+      "children": [
+        "9.4.4.1",
+        "9.4.4.2",
+        "9.4.4.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17168,
+        17350
+      ],
+      "own_text_span": [
+        17168,
+        17178
+      ],
+      "first_sentence": "低倍",
+      "line_start": 939,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    "9.4.4.1": {
+      "clause_no": "9.4.4.1",
+      "node_type": "clause",
+      "title": "钢轨白点不应复验",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17178,
+        17196
+      ],
+      "own_text_span": [
+        17178,
+        17196
+      ],
+      "first_sentence": "钢轨白点不应复验。",
+      "line_start": 941,
+      "parent_title": "低倍",
+      "parent_first_sentence": "低倍"
+    },
+    "9.4.4.2": {
+      "clause_no": "9.4.4.2",
+      "node_type": "clause",
+      "title": "当低倍组织初验不符合本标准规定时，应在同一铸流初验取样部位的前后两侧，各取一个试样验收",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17196,
+        17310
+      ],
+      "own_text_span": [
+        17196,
+        17310
+      ],
+      "first_sentence": "当低倍组织初验不符合本标准规定时，应在同一铸流初验取样部位的前后两侧，各取一个试样验收。",
+      "line_start": 942,
+      "parent_title": "低倍",
+      "parent_first_sentence": "低倍"
+    },
+    "9.4.4.3": {
+      "clause_no": "9.4.4.3",
+      "node_type": "clause",
+      "title": "当低倍组织缺陷难以瓣认时，可在更高的放大倍率下作进一步检查",
+      "page_start": 20,
+      "page_end": 20,
+      "parent": "9.4.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        17310,
+        17350
+      ],
+      "own_text_span": [
+        17310,
+        17350
+      ],
+      "first_sentence": "当低倍组织缺陷难以瓣认时，可在更高的放大倍率下作进一步检查。",
+      "line_start": 946,
+      "parent_title": "低倍",
+      "parent_first_sentence": "低倍"
+    },
+    "9.4.5": {
+      "clause_no": "9.4.5",
+      "node_type": "clause",
+      "title": "显微组织当检验结果不符合规定时，对在同一批中相邻的两支钢轨上取样复验",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": "9.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17350,
+        17535
+      ],
+      "own_text_span": [
+        17350,
+        17535
+      ],
+      "first_sentence": "显微组织当检验结果不符合规定时，对在同一批中相邻的两支钢轨上取样复验。",
+      "line_start": 948,
+      "parent_title": "复验与判定",
+      "parent_first_sentence": "复验与判定"
+    },
+    "9.5": {
+      "clause_no": "9.5",
+      "node_type": "clause",
+      "title": "数值修约力学性能检验结果的修约按GB/T 228.1 的规定进行,其他检验结果的数值修约按YB/T 081的规定进行",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        17535,
+        17603
+      ],
+      "own_text_span": [
+        17535,
+        17603
+      ],
+      "first_sentence": "数值修约力学性能检验结果的修约按GB/T 228.1 的规定进行,其他检验结果的数值修约按YB/T 081的规定进行。",
+      "line_start": 960,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "10": {
+      "clause_no": "10",
+      "node_type": "chapter",
+      "title": "标志及质量证明书",
+      "page_start": 21,
+      "page_end": 23,
+      "parent": null,
+      "children": [
+        "10.1",
+        "10.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        17603,
+        18847
+      ],
+      "own_text_span": [
+        17603,
+        17616
+      ],
+      "first_sentence": "标志及质量证明书",
+      "line_start": 965,
+      "fixed_title": "标志及质量证明书",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "10.1": {
+      "clause_no": "10.1",
+      "node_type": "clause",
+      "title": "标志",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10",
+      "children": [
+        "10.1.1",
+        "10.1.2",
+        "10.1.3",
+        "10.1.4",
+        "10.1.5",
+        "10.1.6",
+        "10.1.7"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        17616,
+        18601
+      ],
+      "own_text_span": [
+        17616,
+        17625
+      ],
+      "first_sentence": "标志",
+      "line_start": 967,
+      "parent_title": "标志及质量证明书",
+      "parent_first_sentence": "标志及质量证明书"
+    },
+    "10.1.1": {
+      "clause_no": "10.1.1",
+      "node_type": "clause",
+      "title": "在每根钢轨一侧的轨腰上至少每 4m间隔应轧制出下列清晰、凸起的标志，字符高 20 mm～28 mm,起0.3 mm～1.5 mm",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17625,
+        17804
+      ],
+      "own_text_span": [
+        17625,
+        17804
+      ],
+      "first_sentence": "在每根钢轨一侧的轨腰上至少每 4m间隔应轧制出下列清晰、凸起的标志，字符高 20 mm～28 mm,起0.3 mm～1.5 mm:",
+      "line_start": 969,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.1.2": {
+      "clause_no": "10.1.2",
+      "node_type": "clause",
+      "title": "未达到运营速度大于或等于 200 km/h 要求，但满足运营速度小于 200 km/h 要求的钢轨可降为运营速度小于 200 km/h 钢轨使用，但应把钢轨两端",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17804,
+        17907
+      ],
+      "own_text_span": [
+        17804,
+        17907
+      ],
+      "first_sentence": "未达到运营速度大于或等于 200 km/h 要求，但满足运营速度小于 200 km/h 要求的钢轨可降为运营速度小于 200 km/h 钢轨使用，但应把钢轨两端各一处热轧标志G”修磨去除。",
+      "line_start": 977,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.1.3": {
+      "clause_no": "10.1.3",
+      "node_type": "clause",
+      "title": "在每根钢轨另一侧轨腰上，距轨端不小于 0.6 m、间隔不大于 15 m，,采用热压印机（不应冷压印)按顺序压上下列清晰的标志，压印的字符应具有平直或圆弧形表面，",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        17907,
+        18364
+      ],
+      "own_text_span": [
+        17907,
+        18364
+      ],
+      "first_sentence": "在每根钢轨另一侧轨腰上，距轨端不小于 0.6 m、间隔不大于 15 m，,采用热压印机（不应冷压印)按顺序压上下列清晰的标志，压印的字符应具有平直或圆弧形表面，字符高10 mm～16 mm，深0.3 mm～1.5 mm,宽 1 mm～1.5",
+      "line_start": 979,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.1.4": {
+      "clause_no": "10.1.4",
+      "node_type": "clause",
+      "title": "若热打印的标记漏打或有变动,则应在轨腰上喷标，小于或等于 25 m 的钢轨至少喷 2 处",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18364,
+        18440
+      ],
+      "own_text_span": [
+        18364,
+        18440
+      ],
+      "first_sentence": "若热打印的标记漏打或有变动,则应在轨腰上喷标，小于或等于 25 m 的钢轨至少喷 2 处;",
+      "line_start": 991,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.1.5": {
+      "clause_no": "10.1.5",
+      "node_type": "clause",
+      "title": "钢轨精整后,在钢轨一个端面头部贴上标签，标签中所填写的内容应包括标准号、轨型、钢牌号、速度等级、炉号、长度等",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18440,
+        18523
+      ],
+      "own_text_span": [
+        18440,
+        18523
+      ],
+      "first_sentence": "钢轨精整后,在钢轨一个端面头部贴上标签，标签中所填写的内容应包括标准号、轨型、钢牌号、速度等级、炉号、长度等。",
+      "line_start": 993,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.1.6": {
+      "clause_no": "10.1.6",
+      "node_type": "clause",
+      "title": "无标志或标志不清无法辨认时，不应出厂",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18523,
+        18549
+      ],
+      "own_text_span": [
+        18523,
+        18549
+      ],
+      "first_sentence": "无标志或标志不清无法辨认时，不应出厂",
+      "line_start": 995,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.1.7": {
+      "clause_no": "10.1.7",
+      "node_type": "clause",
+      "title": "同一钢轨生产厂家采用不同万能线生产的钢轨，应能通过不同的热轧标志或热打印标记进行区分",
+      "page_start": 21,
+      "page_end": 21,
+      "parent": "10.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        18549,
+        18601
+      ],
+      "own_text_span": [
+        18549,
+        18601
+      ],
+      "first_sentence": "同一钢轨生产厂家采用不同万能线生产的钢轨，应能通过不同的热轧标志或热打印标记进行区分。",
+      "line_start": 996,
+      "parent_title": "标志",
+      "parent_first_sentence": "标志"
+    },
+    "10.2": {
+      "clause_no": "10.2",
+      "node_type": "clause",
+      "title": "质量证明书交货钢轨应附有供方质量检验部门开具的质量证明书，质量证明书内容应包括",
+      "page_start": 21,
+      "page_end": 23,
+      "parent": "10",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        18601,
+        18847
+      ],
+      "own_text_span": [
+        18601,
+        18847
+      ],
+      "first_sentence": "质量证明书交货钢轨应附有供方质量检验部门开具的质量证明书，质量证明书内容应包括：",
+      "line_start": 998,
+      "parent_title": "标志及质量证明书",
+      "parent_first_sentence": "标志及质量证明书"
+    },
+    "附录A": {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 ",
+      "page_start": 23,
+      "page_end": 38,
+      "parent": null,
+      "children": [
+        "表A.1",
+        "表A.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        18847,
+        22225
+      ],
+      "own_text_span": [
+        18847,
+        21380
+      ],
+      "first_sentence": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 钢轨；",
+      "line_start": 1026,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "表A.1": {
+      "clause_no": "表A.1",
+      "node_type": "table",
+      "title": "钢轨计算数据钢轨轨型项目43 50 60 60N75 75N横断面积/cm²49.5 56.77 65.55 77.40 77.01 95.04 94.58重心",
+      "page_start": 36,
+      "page_end": 37,
+      "parent": "附录A",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        21380,
+        21895
+      ],
+      "own_text_span": [
+        21380,
+        21895
+      ],
+      "first_sentence": "钢轨计算数据钢轨轨型项目43 50 60 60N75 75N横断面积/cm²49.5 56.77 65.55 77.40 77.01 95.04 94.58重心距轨底距离/cm6.67 6.83 7.07 8.12 8.07 8.82 8.",
+      "line_start": 1469,
+      "parent_title": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 ",
+      "parent_first_sentence": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 钢轨；"
+    },
+    "表A.2": {
+      "clause_no": "表A.2",
+      "node_type": "table",
+      "title": "钢轨的理论质量及金属分配钢轨轨型项目38 60 60N75N每米理论重量/(kg/m)38.73 44.56 51.46 60.76 60.45 74.60 7",
+      "page_start": 37,
+      "page_end": 38,
+      "parent": "附录A",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        21895,
+        22225
+      ],
+      "own_text_span": [
+        21895,
+        22225
+      ],
+      "first_sentence": "钢轨的理论质量及金属分配钢轨轨型项目38 60 60N75N每米理论重量/(kg/m)38.73 44.56 51.46 60.76 60.45 74.60 74.25轨头43.68 42.65 38.48 37.43 37.11 37.4",
+      "line_start": 1497,
+      "parent_title": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 ",
+      "parent_first_sentence": "(规范性附录）钢轨断面型式尺寸图A.138 kg/m 、43 kg/m、50 kg/m、60 kg/m、75 kg/m 钢轨简称 38、43、50、60、75 钢轨；"
+    },
+    "附录B": {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "(规范性附录)钢轨尺寸检查样板图B.1公差数据基准见图B.1",
+      "page_start": 38,
+      "page_end": 51,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        22225,
+        24420
+      ],
+      "own_text_span": [
+        22225,
+        24420
+      ],
+      "first_sentence": "(规范性附录)钢轨尺寸检查样板图B.1公差数据基准见图B.1。",
+      "line_start": 1517,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录C": {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1",
+      "page_start": 51,
+      "page_end": 63,
+      "parent": null,
+      "children": [
+        "表C.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        24420,
+        25664
+      ],
+      "own_text_span": [
+        24420,
+        24521
+      ],
+      "first_sentence": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1。",
+      "line_start": 1819,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "表C.1": {
+      "clause_no": "表C.1",
+      "node_type": "table",
+      "title": "低倍组织不合格条件图号不合格条件图 C.2白点图 C.3任何尺寸的缩孔图 C.4延伸至轨头的中心轨腰条纹图 C.5延伸至轨底的中心轨腰条纹图 C.6长度超过 6",
+      "page_start": 51,
+      "page_end": 63,
+      "parent": "附录C",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        24521,
+        25664
+      ],
+      "own_text_span": [
+        24521,
+        25664
+      ],
+      "first_sentence": "低倍组织不合格条件图号不合格条件图 C.2白点图 C.3任何尺寸的缩孔图 C.4延伸至轨头的中心轨腰条纹图 C.5延伸至轨底的中心轨腰条纹图 C.6长度超过 64 mm 的条纹图 C.7从轨腰延伸到轨头和轨底的分散分布的中心轨腰条纹图 C.",
+      "line_start": 1831,
+      "parent_title": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1",
+      "parent_first_sentence": "(规范性附录）钢轨低倍组织评级图C.1钢轨断面分成轨头、轨腰、轨底三部分，钢轨横断面分区图见图C.1。"
+    },
+    "附录D": {
+      "clause_no": "附录D",
+      "node_type": "appendix",
+      "title": "（规范性附录）轨底残余应力试验方法D.1残余应力的测定方法首先将电阻应变片贴在轨底表面，然后将贴有应变片的部分与钢轨逐渐切割分离，用释放的应变值来评定原始残余应",
+      "page_start": 63,
+      "page_end": 65,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        25664,
+        26194
+      ],
+      "own_text_span": [
+        25664,
+        26194
+      ],
+      "first_sentence": "（规范性附录）轨底残余应力试验方法D.1残余应力的测定方法首先将电阻应变片贴在轨底表面，然后将贴有应变片的部分与钢轨逐渐切割分离，用释放的应变值来评定原始残余应力。",
+      "line_start": 1954,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录E": {
+      "clause_no": "附录E",
+      "node_type": "appendix",
+      "title": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行",
+      "page_start": 65,
+      "page_end": 68,
+      "parent": null,
+      "children": [
+        "表E.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        26194,
+        28196
+      ],
+      "own_text_span": [
+        26194,
+        27935
+      ],
+      "first_sentence": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行。",
+      "line_start": 1997,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "表E.1": {
+      "clause_no": "表E.1",
+      "node_type": "table",
+      "title": "KIc及K的平均值和标准偏差记录表00.2(一20 ℃)KIc平均值试样标准偏差KQ平均值试样标准偏差钢号MPaMPa· m1/2KIc测量次数MPa· m1/",
+      "page_start": 67,
+      "page_end": 68,
+      "parent": "附录E",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        27935,
+        28196
+      ],
+      "own_text_span": [
+        27935,
+        28196
+      ],
+      "first_sentence": "KIc及K的平均值和标准偏差记录表00.2(一20 ℃)KIc平均值试样标准偏差KQ平均值试样标准偏差钢号MPaMPa· m1/2KIc测量次数MPa· m1/2MPa· m1/2KQ测量次数MPa· m1/264<!-- page:",
+      "line_start": 2107,
+      "parent_title": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行",
+      "parent_first_sentence": "（规范性附录）钢轨平面应变断裂韧性（KIc）试验方法E.1试验方法除本标准中的规定外,该项试验的其余内容均应按 GB/T 4161 执行。"
+    }
+  }
+}

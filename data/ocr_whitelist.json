@@ -1,0 +1,116 @@
+[
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 7,
+    "token": "<140",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 8,
+    "token": ">220",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 11,
+    "token": ">400",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 11,
+    "token": ">160",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 12,
+    "token": "NMv<1.5",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 12,
+    "token": "Nmv<2.5",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 12,
+    "token": "NMv<3.5",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 12,
+    "token": "NMv<4.5",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T2585-2021.md",
+    "page": 9,
+    "token": ">25",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T2585-2021.md",
+    "page": 13,
+    "token": "<200",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T37330-2019.md",
+    "page": 6,
+    "token": "2.0%<a<3.0%",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "NRA-工程建设标准局部修订条文-2024年第12批.md",
+    "page": 10,
+    "token": "×100",
+    "verified_by": "Phase-8 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 21,
+    "token": "<5.9",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 21,
+    "token": "<5.4",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 21,
+    "token": "<20.0",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "GB-T5599-2019.md",
+    "page": 21,
+    "token": "<26.0",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "NRA-工程建设标准局部修订条文-2025年第8批.md",
+    "page": 8,
+    "token": ">1000",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "NRA-工程建设标准局部修订条文-2025年第8批.md",
+    "page": 20,
+    "token": "<28",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  },
+  {
+    "file": "NRA-工程建设标准局部修订条文-2025年第8批.md",
+    "page": 20,
+    "token": "<31",
+    "verified_by": "Phase-9 复核人（对照 PDF 页面）"
+  }
+]

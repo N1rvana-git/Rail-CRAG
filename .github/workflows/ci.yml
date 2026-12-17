@@ -1,0 +1,51 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: .
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONHASHSEED: "0"
+      PYTHONIOENCODING: utf-8
+      OPENAI_API_KEY: ""
+      OPENAI_BASE_URL: ""
+      TAVILY_API_KEY: ""
+      EMBEDDING_BACKEND: hashing
+      EMBEDDING_MODEL: ""
+      RERANKER: heuristic
+      QUERY_EXPANSION: "1"
+      CONTEXTUAL_CHUNK: "0"
+      RETRIEVAL_MODE: hybrid
+      RAG_RERANK: "1"
+      CHROMA_PERSIST_DIR: ${{ github.workspace }}/data/chroma
+      COLLECTION_NAME: ci_corpus
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements-dev.txt
+
+      - name: Unit tests
+        run: python -m pytest -q
+
+      # data/chroma and the official corpus are gitignored / external, so the
+      # full offline gate only runs when a prebuilt hashing index is present.
+      # No model directory is downloaded in this workflow.
+      - name: Offline CI gate (if hashing index is present)
+        shell: bash
+        run: |
+          if [ -d data/chroma ]; then
+            python scripts/ci_gate.py
+          else
+            echo "data/chroma not present (gitignored); skipping full ci_gate.py"
+          fi

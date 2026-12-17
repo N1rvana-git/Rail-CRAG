@@ -1,0 +1,90 @@
+{
+  "GB/T 16904.1-2006": {
+    "file": "GB-T16904.1-2006.json",
+    "nodes": 16,
+    "chapter": 5,
+    "clause": 11,
+    "appendix": 0,
+    "table": 0,
+    "figure": 0,
+    "depth_ge4": 0,
+    "depth_uncertain": []
+  },
+  "GB/T 16904.2-2025": {
+    "file": "GB-T16904.2-2025.json",
+    "nodes": 97,
+    "chapter": 8,
+    "clause": 81,
+    "appendix": 4,
+    "table": 3,
+    "figure": 1,
+    "depth_ge4": 0,
+    "depth_uncertain": []
+  },
+  "GB/T 2585-2021": {
+    "file": "GB-T2585-2021.json",
+    "nodes": 134,
+    "chapter": 10,
+    "clause": 91,
+    "appendix": 5,
+    "table": 20,
+    "figure": 8,
+    "depth_ge4": 12,
+    "depth_uncertain": []
+  },
+  "GB/T 37330-2019": {
+    "file": "GB-T37330-2019.json",
+    "nodes": 83,
+    "chapter": 7,
+    "clause": 69,
+    "appendix": 1,
+    "table": 2,
+    "figure": 4,
+    "depth_ge4": 0,
+    "depth_uncertain": []
+  },
+  "GB/T 37439-2019": {
+    "file": "GB-T37439-2019.json",
+    "nodes": 101,
+    "chapter": 7,
+    "clause": 78,
+    "appendix": 3,
+    "table": 13,
+    "figure": 0,
+    "depth_ge4": 0,
+    "depth_uncertain": []
+  },
+  "GB/T 5599-2019": {
+    "file": "GB-T5599-2019.json",
+    "nodes": 126,
+    "chapter": 11,
+    "clause": 97,
+    "appendix": 6,
+    "table": 9,
+    "figure": 3,
+    "depth_ge4": 44,
+    "depth_uncertain": []
+  },
+  "GB 146.1-2020": {
+    "file": "GB146.1-2020.json",
+    "nodes": 32,
+    "chapter": 7,
+    "clause": 21,
+    "appendix": 0,
+    "table": 0,
+    "figure": 4,
+    "depth_ge4": 0,
+    "depth_uncertain": []
+  },
+  "GB 146.2-2020": {
+    "file": "GB146.2-2020.json",
+    "nodes": 47,
+    "chapter": 6,
+    "clause": 32,
+    "appendix": 0,
+    "table": 0,
+    "figure": 9,
+    "depth_ge4": 3,
+    "depth_uncertain": []
+  }
+}

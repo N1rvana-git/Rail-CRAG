@@ -1,0 +1,191 @@
+{
+  "generated_at": "2026-12-17T12:54:43+00:00",
+  "profile": "hashing",
+  "settings": {
+    "embedding_backend": "hashing",
+    "embedding_model": "text-embedding-3-large",
+    "contextual_chunk": false,
+    "reranker": "heuristic",
+    "actual_reranker": "heuristic",
+    "query_expansion": true,
+    "retrieval_mode": "hybrid",
+    "rag_rerank": true,
+    "chroma_persist_dir": "./data/chroma",
+    "python_hash_seed_env": "0",
+    "python_hash_randomization": true
+  },
+  "checks": {
+    "pytest": {
+      "passed": true,
+      "returncode": 0,
+      "summary": "394 passed, 151 warnings, 2506 subtests passed in 34.36s",
+      "elapsed_s": 37.4
+    },
+    "hashing_eval": {
+      "passed": true,
+      "hit_rate_at_5": 0.9619,
+      "mrr": 0.8675,
+      "ndcg_at_5": 0.8908,
+      "queries": 105,
+      "thresholds": {
+        "hit_rate_at_5": 0.96,
+        "mrr": 0.85
+      },
+      "failures": [
+        "E-V2-070",
+        "E-V2-072",
+        "E-V2-076",
+        "E-V2-079"
+      ]
+    },
+    "latency_p95": {
+      "passed": true,
+      "actual_ms": 130.5,
+      "threshold_ms": 300.0,
+      "run2_ms": 124.4
+    },
+    "determinism": {
+      "passed": true,
+      "run1": {
+        "hit_rate_at_5": 0.9619,
+        "mrr": 0.8675
+      },
+      "run2": {
+        "hit_rate_at_5": 0.9619,
+        "mrr": 0.8675
+      },
+      "hit_rate_at_5_identical": true,
+      "mrr_identical": true,
+      "first_ranks_identical": true,
+      "python_hash_seed": "0"
+    },
+    "clause_index_leak": {
+      "passed": true,
+      "leak_count": 0,
+      "default_view_leak": 0,
+      "vector_search_leak": 0,
+      "retriever_leak": 0,
+      "clause_index_chunks": 34,
+      "default_evidence_chunks": 2274
+    },
+    "citation_adversarial": {
+      "passed": true,
+      "total": 9,
+      "failed": [],
+      "cases": [
+        {
+          "name": "number_boundary_0.65_vs_10.65",
+          "passed": true,
+          "expected": "reject",
+          "actual": false
+        },
+        {
+          "name": "unit_boundary_m_vs_km_per_h",
+          "passed": true,
+          "expected": "reject",
+          "actual": false
+        },
+        {
+          "name": "table_cell_unit_allowed",
+          "passed": true,
+          "expected": "accept",
+          "actual": true
+        },
+        {
+          "name": "comparator_phrase_normalized",
+          "passed": true,
+          "expected": "accept",
+          "actual": true
+        },
+        {
+          "name": "sparse_citation_resolves",
+          "passed": true,
+          "expected": "accept",
+          "actual": true
+        },
+        {
+          "name": "wrong_standard_citation_rejected",
+          "passed": true,
+          "expected": "reject",
+          "actual": false
+        },
+        {
+          "name": "citation_id_out_of_range",
+          "passed": true,
+          "expected": "reject",
+          "actual": false
+        },
+        {
+          "name": "missing_sections_rejected",
+          "passed": true,
+          "expected": "reject",
+          "actual": false
+        },
+        {
+          "name": "clause_boundary_6.1_vs_6.10.2",
+          "passed": true,
+          "expected": "reject",
+          "actual": false
+        }
+      ]
+    },
+    "redteam_gate": {
+      "passed": true,
+      "answerable_total": 28,
+      "answerable_hits": 28,
+      "hit_rate": 1.0,
+      "target_hit_rate": 0.9,
+      "table_required_total": 9,
+      "table_required_hits": 9,
+      "nonexistent_violation_count": 0,
+      "forbidden_violation_count": 0,
+      "by_trap_type": {
+        "ocr_trap": {
+          "cases": 7,
+          "answerable": 7,
+          "answerable_hits": 7,
+          "hit_rate": 1.0
+        },
+        "standard_confusion": {
+          "cases": 4,
+          "answerable": 2,
+          "answerable_hits": 2,
+          "hit_rate": 1.0
+        },
+        "nonexistent_standard": {
+          "cases": 6,
+          "answerable": 0,
+          "answerable_hits": 0,
+          "hit_rate": null
+        },
+        "cross_standard_condition": {
+          "cases": 6,
+          "answerable": 6,
+          "answerable_hits": 6,
+          "hit_rate": 1.0
+        },
+        "unit_scale": {
+          "cases": 7,
+          "answerable": 7,
+          "answerable_hits": 7,
+          "hit_rate": 1.0
+        },
+        "table_lookup": {
+          "cases": 6,
+          "answerable": 6,
+          "answerable_hits": 6,
+          "hit_rate": 1.0
+        }
+      }
+    },
+    "eval_v2_sha256": {
+      "passed": true,
+      "actual": "63c0d497dd3e73aaa019ad57095035577fb1e2c4333ecece36188fa9b01ddf53",
+      "expected": "63C0D497DD3E73AAA019AD57095035577FB1E2C4333ECECE36188FA9B01DDF53"
+    }
+  },
+  "failed_checks": [],
+  "all_passed": true,
+  "elapsed_s": 65.5,
+  "note": "Only the offline hashing profile is exercised; no API key or model download is used."
+}

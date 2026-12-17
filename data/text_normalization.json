@@ -1,0 +1,58 @@
+{
+  "description": "Global typography normalization and context-guarded OCR fixes applied at ingestion time. These rules do not change the original source files.",
+  "rules": [
+    {
+      "id": "NORM-001",
+      "description": "GB/T 1.1 thousands space: remove the space in groups such as 1 435 and 2 500. Table references such as 表 1 435 are protected from accidental merging.",
+      "pattern": "(?<![\\d..])(\\d{1,3}) (\\d{3})(?![\\d.])",
+      "replacement": "\\1\\2",
+      "protect_patterns": [
+        "表\\s*\\d+\\s+\\d{3}(?![\\d.])"
+      ],
+      "basis": "GB/T 1.1 千位分隔符排版；Phase-6 T1"
+    }
+  ],
+  "guarded_global_rules": [
+    {
+      "id": "GUARD-001",
+      "label": "砟",
+      "pattern": "碓",
+      "replacement": "砟",
+      "description": "“碓”在铁路标准文本中没有合法用法，对全部 A/B 级文件替换为“砟”。",
+      "basis": "Phase-7 T2"
+    },
+    {
+      "id": "GUARD-002",
+      "label": "±",
+      "pattern": "士(?=\\s*\\d)",
+      "replacement": "±",
+      "description": "“士”后紧跟数字只可能是 ±；保留“士”后不是数字的用法。",
+      "basis": "Phase-7 T2"
+    },
+    {
+      "id": "GUARD-003",
+      "label": "科学计数",
+      "pattern": "[Xx](10)(-?[1-9]\\d?)(?!\\d)",
+      "replacement": "×10",
+      "superscript_group": 2,
+      "description": "科学计数法：替换为 ×10 加以上标表示的指数。原计划模式 [Xx](10)(-?\\d{1,2}) 会命中普通编号 X100；上下文守卫要求指数首位非零且其后不再接数字，因此 X100、X10-04 保持不变，X10-4、X105、X104 正常转换。",
+      "basis": "Phase-7 T2"
+    },
+    {
+      "id": "GUARD-004",
+      "label": "负号",
+      "pattern": "[一—](?=\\d+\\s*℃)",
+      "replacement": "−",
+      "description": "负号误作“一”或“—”：仅当后接数字和 ℃ 时替换为减号 −；其他语境中的“一”不动。",
+      "basis": "Phase-9 T1"
+    },
+    {
+      "id": "GUARD-005",
+      "label": "入",
+      "pattern": "(注|装|嵌|凹|进|伸|导)人",
+      "replacement": "\\1入",
+      "description": "入/人混淆：在“注、装、嵌、凹、进、伸、导”之后，“人”改为“入”；“人员”“工人”等不含这些前缀的用法不动。",
+      "basis": "Phase-9 T1"
+    }
+  ]
+}

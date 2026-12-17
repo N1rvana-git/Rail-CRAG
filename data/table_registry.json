@@ -1,0 +1,689 @@
+{
+  "generated_at": "2026-12-16T14:07:28+00:00",
+  "unique_table_count": 12,
+  "part_count": 17,
+  "tables": [
+    {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表1",
+      "canonical_table_no": "表1",
+      "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差",
+      "file": "data/tables/GB-T2585-2021_table1.json",
+      "page": 6,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 60,
+      "verified_count": 60,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表1(续)"
+    },
+    {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表1(续)",
+      "canonical_table_no": "表1",
+      "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差（续）",
+      "file": "data/tables/GB-T2585-2021_table1_2.json",
+      "page": 7,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 18,
+      "verified_count": 18,
+      "verified_ratio": 1.0,
+      "continues": "表1",
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表2",
+      "canonical_table_no": "表2",
+      "title": "运营速度200 km/h及以上钢轨尺寸和外形的允许偏差",
+      "file": "data/tables/GB-T2585-2021_table2.json",
+      "page": 7,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 22,
+      "verified_count": 22,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表2(续)"
+    },
+    {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表2(续)",
+      "canonical_table_no": "表2",
+      "title": "运营速度200 km/h及以上钢轨尺寸和外形的允许偏差（续）",
+      "file": "data/tables/GB-T2585-2021_table2_2.json",
+      "page": 8,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 28,
+      "verified_count": 28,
+      "verified_ratio": 1.0,
+      "continues": "表2",
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表6",
+      "canonical_table_no": "表6",
+      "title": "热轧钢轨的力学性能",
+      "file": "data/tables/GB-T2585-2021_table6.json",
+      "page": 11,
+      "clause_no": "7.4.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 20,
+      "verified_count": 20,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表4",
+      "canonical_table_no": "表4",
+      "title": "脱轨系数评定限值表",
+      "file": "data/tables/GB-T5599-2019_table4.json",
+      "page": 11,
+      "clause_no": "10.1.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 9,
+      "verified_count": 9,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表5",
+      "canonical_table_no": "表5",
+      "title": "客车和动车组平稳性指标等级表",
+      "file": "data/tables/GB-T5599-2019_table5.json",
+      "page": 12,
+      "clause_no": "10.3.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 9,
+      "verified_count": 9,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表7",
+      "canonical_table_no": "表7",
+      "title": "机车平稳性指标等级表",
+      "file": "data/tables/GB-T5599-2019_table7.json",
+      "page": 12,
+      "clause_no": "10.3.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 9,
+      "verified_count": 9,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表8",
+      "canonical_table_no": "表8",
+      "title": "客车和动车组舒适度等级表",
+      "file": "data/tables/GB-T5599-2019_table8.json",
+      "page": 12,
+      "clause_no": "10.3.2.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 15,
+      "verified_count": 15,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 16904.2-2025",
+      "table_no": "表2",
+      "canonical_table_no": "表2",
+      "title": "限界仪示值误差要求",
+      "file": "data/tables/GB-T16904.2-2025_table2.json",
+      "page": 10,
+      "clause_no": "5.12",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 8,
+      "verified_count": 8,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 16904.2-2025",
+      "table_no": "表3",
+      "canonical_table_no": "表3",
+      "title": "出厂检验及型式检验项目",
+      "file": "data/tables/GB-T16904.2-2025_table3.json",
+      "page": 13,
+      "clause_no": "7.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 56,
+      "verified_count": 56,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表3(续)"
+    },
+    {
+      "standard_no": "GB/T 16904.2-2025",
+      "table_no": "表3(续)",
+      "canonical_table_no": "表3",
+      "title": "出厂检验及型式检验项目（续）",
+      "file": "data/tables/GB-T16904.2-2025_table3_2.json",
+      "page": 14,
+      "clause_no": "7.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 40,
+      "verified_count": 40,
+      "verified_ratio": 1.0,
+      "continues": "表3",
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 37330-2019",
+      "table_no": "表2",
+      "canonical_table_no": "表2",
+      "title": "轨枕各部尺寸偏差和外观质量要求",
+      "file": "data/tables/GB-T37330-2019_table2.json",
+      "page": 6,
+      "clause_no": "4.3.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 112,
+      "verified_count": 112,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表2(续)"
+    },
+    {
+      "standard_no": "GB/T 37330-2019",
+      "table_no": "表2(续)",
+      "canonical_table_no": "表2",
+      "title": "轨枕各部尺寸偏差和外观质量要求（续）",
+      "file": "data/tables/GB-T37330-2019_table2_2.json",
+      "page": 7,
+      "clause_no": "4.3.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 182,
+      "verified_count": 182,
+      "verified_ratio": 1.0,
+      "continues": "表2",
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 37439-2019",
+      "table_no": "表4",
+      "canonical_table_no": "表4",
+      "title": "预制梁产品外观、尺寸极限偏差及其他质量要求",
+      "file": "data/tables/GB-T37439-2019_table4.json",
+      "page": 11,
+      "clause_no": "3.4.8",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 66,
+      "verified_count": 66,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表4(续)"
+    },
+    {
+      "standard_no": "GB/T 37439-2019",
+      "table_no": "表4(续)",
+      "canonical_table_no": "表4",
+      "title": "预制梁产品外观、尺寸极限偏差及其他质量要求（续）",
+      "file": "data/tables/GB-T37439-2019_table4_2.json",
+      "page": 12,
+      "clause_no": "3.4.8",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 72,
+      "verified_count": 72,
+      "verified_ratio": 1.0,
+      "continues": "表4",
+      "continued_by": null
+    },
+    {
+      "standard_no": "GB/T 16904.1-2006",
+      "table_no": "表1",
+      "canonical_table_no": "表1",
+      "title": "内燃机车及蒸汽机车空车及全整备状态",
+      "file": "data/tables/GB-T16904.1-2006_table1.json",
+      "page": 3,
+      "clause_no": "3.2.3",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 24,
+      "verified_count": 24,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    }
+  ],
+  "by_key": {
+    "GB/T 2585-2021|表1": {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表1",
+      "canonical_table_no": "表1",
+      "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差",
+      "file": "data/tables/GB-T2585-2021_table1.json",
+      "page": 6,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 60,
+      "verified_count": 60,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表1(续)"
+    },
+    "GB/T 2585-2021|表1(续)": {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表1(续)",
+      "canonical_table_no": "表1",
+      "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差（续）",
+      "file": "data/tables/GB-T2585-2021_table1_2.json",
+      "page": 7,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 18,
+      "verified_count": 18,
+      "verified_ratio": 1.0,
+      "continues": "表1",
+      "continued_by": null
+    },
+    "GB/T 2585-2021|表2": {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表2",
+      "canonical_table_no": "表2",
+      "title": "运营速度200 km/h及以上钢轨尺寸和外形的允许偏差",
+      "file": "data/tables/GB-T2585-2021_table2.json",
+      "page": 7,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 22,
+      "verified_count": 22,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表2(续)"
+    },
+    "GB/T 2585-2021|表2(续)": {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表2(续)",
+      "canonical_table_no": "表2",
+      "title": "运营速度200 km/h及以上钢轨尺寸和外形的允许偏差（续）",
+      "file": "data/tables/GB-T2585-2021_table2_2.json",
+      "page": 8,
+      "clause_no": "6.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 28,
+      "verified_count": 28,
+      "verified_ratio": 1.0,
+      "continues": "表2",
+      "continued_by": null
+    },
+    "GB/T 2585-2021|表6": {
+      "standard_no": "GB/T 2585-2021",
+      "table_no": "表6",
+      "canonical_table_no": "表6",
+      "title": "热轧钢轨的力学性能",
+      "file": "data/tables/GB-T2585-2021_table6.json",
+      "page": 11,
+      "clause_no": "7.4.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 20,
+      "verified_count": 20,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    "GB/T 5599-2019|表4": {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表4",
+      "canonical_table_no": "表4",
+      "title": "脱轨系数评定限值表",
+      "file": "data/tables/GB-T5599-2019_table4.json",
+      "page": 11,
+      "clause_no": "10.1.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 9,
+      "verified_count": 9,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    "GB/T 5599-2019|表5": {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表5",
+      "canonical_table_no": "表5",
+      "title": "客车和动车组平稳性指标等级表",
+      "file": "data/tables/GB-T5599-2019_table5.json",
+      "page": 12,
+      "clause_no": "10.3.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 9,
+      "verified_count": 9,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    "GB/T 5599-2019|表7": {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表7",
+      "canonical_table_no": "表7",
+      "title": "机车平稳性指标等级表",
+      "file": "data/tables/GB-T5599-2019_table7.json",
+      "page": 12,
+      "clause_no": "10.3.1.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 9,
+      "verified_count": 9,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    "GB/T 5599-2019|表8": {
+      "standard_no": "GB/T 5599-2019",
+      "table_no": "表8",
+      "canonical_table_no": "表8",
+      "title": "客车和动车组舒适度等级表",
+      "file": "data/tables/GB-T5599-2019_table8.json",
+      "page": 12,
+      "clause_no": "10.3.2.2",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 15,
+      "verified_count": 15,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    "GB/T 16904.2-2025|表2": {
+      "standard_no": "GB/T 16904.2-2025",
+      "table_no": "表2",
+      "canonical_table_no": "表2",
+      "title": "限界仪示值误差要求",
+      "file": "data/tables/GB-T16904.2-2025_table2.json",
+      "page": 10,
+      "clause_no": "5.12",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 8,
+      "verified_count": 8,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    },
+    "GB/T 16904.2-2025|表3": {
+      "standard_no": "GB/T 16904.2-2025",
+      "table_no": "表3",
+      "canonical_table_no": "表3",
+      "title": "出厂检验及型式检验项目",
+      "file": "data/tables/GB-T16904.2-2025_table3.json",
+      "page": 13,
+      "clause_no": "7.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 56,
+      "verified_count": 56,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表3(续)"
+    },
+    "GB/T 16904.2-2025|表3(续)": {
+      "standard_no": "GB/T 16904.2-2025",
+      "table_no": "表3(续)",
+      "canonical_table_no": "表3",
+      "title": "出厂检验及型式检验项目（续）",
+      "file": "data/tables/GB-T16904.2-2025_table3_2.json",
+      "page": 14,
+      "clause_no": "7.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 40,
+      "verified_count": 40,
+      "verified_ratio": 1.0,
+      "continues": "表3",
+      "continued_by": null
+    },
+    "GB/T 37330-2019|表2": {
+      "standard_no": "GB/T 37330-2019",
+      "table_no": "表2",
+      "canonical_table_no": "表2",
+      "title": "轨枕各部尺寸偏差和外观质量要求",
+      "file": "data/tables/GB-T37330-2019_table2.json",
+      "page": 6,
+      "clause_no": "4.3.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 112,
+      "verified_count": 112,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表2(续)"
+    },
+    "GB/T 37330-2019|表2(续)": {
+      "standard_no": "GB/T 37330-2019",
+      "table_no": "表2(续)",
+      "canonical_table_no": "表2",
+      "title": "轨枕各部尺寸偏差和外观质量要求（续）",
+      "file": "data/tables/GB-T37330-2019_table2_2.json",
+      "page": 7,
+      "clause_no": "4.3.1",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 182,
+      "verified_count": 182,
+      "verified_ratio": 1.0,
+      "continues": "表2",
+      "continued_by": null
+    },
+    "GB/T 37439-2019|表4": {
+      "standard_no": "GB/T 37439-2019",
+      "table_no": "表4",
+      "canonical_table_no": "表4",
+      "title": "预制梁产品外观、尺寸极限偏差及其他质量要求",
+      "file": "data/tables/GB-T37439-2019_table4.json",
+      "page": 11,
+      "clause_no": "3.4.8",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 66,
+      "verified_count": 66,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": "表4(续)"
+    },
+    "GB/T 37439-2019|表4(续)": {
+      "standard_no": "GB/T 37439-2019",
+      "table_no": "表4(续)",
+      "canonical_table_no": "表4",
+      "title": "预制梁产品外观、尺寸极限偏差及其他质量要求（续）",
+      "file": "data/tables/GB-T37439-2019_table4_2.json",
+      "page": 12,
+      "clause_no": "3.4.8",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 72,
+      "verified_count": 72,
+      "verified_ratio": 1.0,
+      "continues": "表4",
+      "continued_by": null
+    },
+    "GB/T 16904.1-2006|表1": {
+      "standard_no": "GB/T 16904.1-2006",
+      "table_no": "表1",
+      "canonical_table_no": "表1",
+      "title": "内燃机车及蒸汽机车空车及全整备状态",
+      "file": "data/tables/GB-T16904.1-2006_table1.json",
+      "page": 3,
+      "clause_no": "3.2.3",
+      "row_dimensions": [
+        "项目"
+      ],
+      "column_dimensions": [
+        "列"
+      ],
+      "cell_count": 24,
+      "verified_count": 24,
+      "verified_ratio": 1.0,
+      "continues": null,
+      "continued_by": null
+    }
+  }
+}

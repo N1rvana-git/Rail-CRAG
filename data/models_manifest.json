@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-17",
+  "generator": "scripts/hash_dir.py + scripts/_model_info.py",
+  "sha256_algorithm": "SHA256 over UTF-8 lines '<file_sha256>  <posix_relative_path>\\n' sorted by relative path; files hashed by streaming raw bytes; empty directories ignored; symlinks not followed",
+  "hash_tool": "scripts/hash_dir.py",
+  "reverify_command": "python scripts/hash_dir.py models/<name>",
+  "note": "models/ is gitignored; this manifest is the repository record of the weights used by the model-capable profile. Paths are relative to the repository root.",
+  "models": [
+    {
+      "name": "models/bge-small-zh-v1.5",
+      "model_id": "BAAI/bge-small-zh-v1.5",
+      "source": "ModelScope",
+      "source_url": "https://www.modelscope.cn/models/BAAI/bge-small-zh-v1.5",
+      "license": "MIT",
+      "license_source": "model card models/bge-small-zh-v1.5/README.md (front matter: license: mit)",
+      "sha256": "961f71f23e51cd41e24a459be3eff055edc537395f36caf5c5f4a0f7f2b9ebfc",
+      "sha256_scope": "directory",
+      "file_count": 11,
+      "total_bytes": 96405966,
+      "parameters": 23954432,
+      "purpose": "BGE profile dense embedding backend (EMBEDDING_BACKEND=bge, EMBEDDING_MODEL=BAAI/bge-small-zh-v1.5, 512 dims).",
+      "downloaded_at": "2026-12-16",
+      "download_note": "Copied into models/ from the local Hugging Face cache during Phase 3; no new network download. Upstream file mtimes are 2026-09-19.",
+      "used_by": "EMBEDDING_BACKEND=bge (Phase 3 selected profile)"
+    },
+    {
+      "name": "models/bge-reranker-base",
+      "model_id": "BAAI/bge-reranker-base",
+      "source": "ModelScope",
+      "source_url": "https://www.modelscope.cn/models/BAAI/bge-reranker-base",
+      "license": "MIT",
+      "license_source": "upstream model card metadata (Hugging Face API cardData.license=mit; ModelScope mirrors the same FlagEmbedding model card); no README.md is stored in the local directory",
+      "sha256": "78fd60492c86b631f7ad3c1fc2d5fcde482fde32df1eee6b0389bce8502e7f55",
+      "sha256_scope": "directory",
+      "file_count": 6,
+      "total_bytes": 1134374819,
+      "parameters": 278044931,
+      "purpose": "Optional cross-encoder reranker (RERANKER=bge, RERANKER_MODEL=BAAI/bge-reranker-base); opt-in only, CPU P95 ~9 s exceeds the default latency gate.",
+      "downloaded_at": "2026-12-16",
+      "download_note": "Downloaded from ModelScope during Phase 3 after Hugging Face direct/mirror attempts failed; weights SHA256 ced967c4...e33fbd was verified at download time.",
+      "used_by": "RERANKER=bge (quality reference, not default)"
+    },
+    {
+      "name": "models/MinerU2.5",
+      "model_id": "OpenDataLab/MinerU2.5-2509-1.2B",
+      "source": "ModelScope",
+      "source_url": "https://www.modelscope.cn/models/OpenDataLab/MinerU2.5-2509-1.2B",
+      "license": "AGPL-3.0",
+      "license_source": "model card models/MinerU2.5/README.md (front matter: license: agpl-3.0)",
+      "sha256": "3c9190c1228c9460c36cd5544b45ab1782a5802e8de65cb24c9dea9fc0a8c259",
+      "sha256_scope": "directory",
+      "file_count": 16,
+      "total_bytes": 2323644939,
+      "parameters": 1156026624,
+      "purpose": "Candidate PDF-to-Markdown parser (MinerU2.5 vision-language model); present for optional PDF ingestion probes, not executed for the Markdown default corpus.",
+      "downloaded_at": "2026-02-02",
+      "download_note": "Local file mtimes; model pre-dates the Rail-CRAG repository phases.",
+      "used_by": "optional PDF ingestion (MinerU route; not run in Phase 3/4 defaults)"
+    }
+  ]
+}

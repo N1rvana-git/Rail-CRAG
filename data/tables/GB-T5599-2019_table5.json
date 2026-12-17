@@ -1,0 +1,169 @@
+{
+  "standard_no": "GB/T 5599-2019",
+  "table_no": "表5",
+  "title": "客车和动车组平稳性指标等级表",
+  "page": 12,
+  "source_file": "markdown/GB-T5599-2019.md",
+  "caption": "表 5 客车和动车组平稳性指标等级表",
+  "clause_no": "10.3.1.2",
+  "clause_path": [
+    "10",
+    "10.3",
+    "10.3.1",
+    "10.3.1.2"
+  ],
+  "column_dimensions": [
+    {
+      "label": "列",
+      "values": [
+        "平稳性等级",
+        "平稳性指标W",
+        "评定"
+      ]
+    }
+  ],
+  "row_dimensions": [
+    {
+      "label": "项目",
+      "values": [
+        "1级",
+        "2级",
+        "3级"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "row": "1级",
+      "row_idx": 1,
+      "col": "平稳性等级",
+      "col_idx": 1,
+      "value": "1级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "1级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "1级",
+      "row_idx": 1,
+      "col": "平稳性指标W",
+      "col_idx": 2,
+      "value": "2.50",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "W≤2.50",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": null,
+      "lower_comparator": null,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "1级",
+      "row_idx": 1,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "优",
+      "unit": "",
+      "comparator": "=",
+      "raw": "优",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "2级",
+      "row_idx": 2,
+      "col": "平稳性等级",
+      "col_idx": 1,
+      "value": "2级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "2级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "2级",
+      "row_idx": 2,
+      "col": "平稳性指标W",
+      "col_idx": 2,
+      "value": "2.75",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "2.50<W≤2.75",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "2.50",
+      "lower_comparator": "<",
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "2级",
+      "row_idx": 2,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "良好",
+      "unit": "",
+      "comparator": "=",
+      "raw": "良好",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "3级",
+      "row_idx": 3,
+      "col": "平稳性等级",
+      "col_idx": 1,
+      "value": "3级",
+      "unit": "",
+      "comparator": "=",
+      "raw": "3级",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "3级",
+      "row_idx": 3,
+      "col": "平稳性指标W",
+      "col_idx": 2,
+      "value": "3.00",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "2.75<W≤3.00",
+      "footnote_refs": [],
+      "verified": true,
+      "lower_bound": "2.75",
+      "lower_comparator": "<",
+      "verified_against": "PDF p12 人工目视"
+    },
+    {
+      "row": "3级",
+      "row_idx": 3,
+      "col": "评定",
+      "col_idx": 3,
+      "value": "合格",
+      "unit": "",
+      "comparator": "=",
+      "raw": "合格",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p12 人工目视"
+    }
+  ],
+  "footnotes": [],
+  "row_conditions": [
+    "客车和动车组"
+  ],
+  "ocr_source": "markdown",
+  "continues": null,
+  "continued_by": null,
+  "ocr_notes": "旧OCR把≤识别为<；按 PDF p12 目视核对。",
+  "group": ""
+}

@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv
+.venv*/
+venv/
+env/
+
+# Environment Variables (CRITICAL)
+.env*
+!.env.example
+
+# Data & Database
+chroma_db/
+data/chroma*/
+data/embeddings_cache/
+data/output/
+data/mineru_output/
+.ci-chroma/
+models/
+*.safetensors
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+!docs/ci_gate_pytest.log
+pip-*/
+docs/ocr_suspect_crops/
+
+# Personal job-search material; must not be published with the project.
+docs/resume-project.md
+
+# Generated after the final commit; it records the five commit hashes, so it
+# cannot itself be part of those commits without changing the recorded log.
+docs/phase6_commits.txt
+
+# --- Internal documentation ---
+docs/phase*
+docs/git_commit_plan.md
+docs/ci_gate_pytest.log
+docs/ocr_suspects.json

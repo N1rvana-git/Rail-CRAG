@@ -1,0 +1,204 @@
+{
+  "generated_at": "2026-12-16",
+  "source": "A 级标准「术语和定义」章，PDF 目视未逐条复核；定义逐字来自转录。",
+  "entries": [
+    {
+      "term": "轨平面坐标系",
+      "term_en": "rail plane coordinate system",
+      "definition": "在检查装置处以轨平面为基准建立起来的坐标系。注：以检查装置截面与轨顶平面的交线为X轴，以轨平面中垂线为Y轴,线路中心线为Z轴，且指向经纬仪方向为Z轴正方向,Z轴与X轴的交点为坐标系原点。",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.1",
+      "page": 7,
+      "source": "GB/T 16904.2-2025 3.1（第7页）"
+    },
+    {
+      "term": "横向尺寸",
+      "term_en": "horizontal size",
+      "definition": "检查装置工作点至轨面中垂线的距离。",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.2",
+      "page": 7,
+      "source": "GB/T 16904.2-2025 3.2（第7页）"
+    },
+    {
+      "term": "垂向尺寸",
+      "term_en": "vertical size",
+      "definition": "检查装置工作点至轨面的距离。",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.3",
+      "page": 7,
+      "source": "GB/T 16904.2-2025 3.3（第7页）"
+    },
+    {
+      "term": "测量坐标系",
+      "term_en": "measuring coordinate system",
+      "definition": "由两台经纬仪（A和B)通过精确互相瞄准建立的坐标系。注：以其中一台经纬仪A 的轴系交点为坐标系原点,经纬仪A与经纬仪B的连线在水平面内的投影，且由A指向B为X轴正方向,经过A 的铅垂方向向上为Z轴正方向，以右手坐标系确定Y轴。",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.4",
+      "page": 7,
+      "source": "GB/T 16904.2-2025 3.4（第7页）"
+    },
+    {
+      "term": "炉号",
+      "term_en": "heat",
+      "definition": "一炉钢水浇铸的所有铸坏，直至某一钢坏完全由下一炉钢液浇注而成（不包括该钢坏）。",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "3.1",
+      "page": 5,
+      "source": "GB/T 2585-2021 3.1（第5页）"
+    },
+    {
+      "term": "连浇",
+      "term_en": "sequence",
+      "definition": "在中间包中连续浇铸同一牌号的不同炉号的钢水。",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "3.2",
+      "page": 5,
+      "source": "GB/T 2585-2021 3.2（第5页）"
+    },
+    {
+      "term": "在线热处理",
+      "term_en": "on line heat-treatment",
+      "definition": "利用轧制余热直接进行加速冷却，得到细片状珠光体组织的热处理工艺",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "3.3",
+      "page": 5,
+      "source": "GB/T 2585-2021 3.3（第5页）"
+    },
+    {
+      "term": "油肩",
+      "term_en": "shoulder with oil penetrating",
+      "definition": "轨枕挡肩被油脂类物质渗入而造成的缺陷。",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.1",
+      "page": 4,
+      "source": "GB/T 37330-2019 3.1（第4页）"
+    },
+    {
+      "term": "粉肩",
+      "term_en": "pulverulent shoulder",
+      "definition": "轨枕挡肩部位由于漏浆引起的松散现象",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.2",
+      "page": 4,
+      "source": "GB/T 37330-2019 3.2（第4页）"
+    },
+    {
+      "term": "磕肩",
+      "term_en": "bumped shoulder",
+      "definition": "轨枕挡肩部位被磕碰造成的缺陷。",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.3",
+      "page": 4,
+      "source": "GB/T 37330-2019 3.3（第4页）"
+    },
+    {
+      "term": "露筋",
+      "term_en": "exposed reinforced steel",
+      "definition": "轨枕内部钢筋应被混凝土包裹而未包裹外露的现象。",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.4",
+      "page": 4,
+      "source": "GB/T 37330-2019 3.4（第4页）"
+    },
+    {
+      "term": "电容枕",
+      "term_en": "sleeper that have capacitor' s mounting groove",
+      "definition": "具有轨道电路电容器安装槽的轨枕。",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.5",
+      "page": 4,
+      "source": "GB/T 37330-2019 3.5（第4页）"
+    },
+    {
+      "term": "最高运营速度",
+      "term_en": "maximum operating speed",
+      "definition": "机车车辆能够适应长期持续运行的最高速度注：最高运营速度用干米每小时（km/h)表示",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.1",
+      "page": 4,
+      "source": "GB/T 5599-2019 3.1（第4页）"
+    },
+    {
+      "term": "运营速度",
+      "term_en": "operating speed",
+      "definition": "运输组织、线路、信号和机车车辆综合决定的运用速度。注：运营速度用干米每小时（km/h)表示。",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.2",
+      "page": 4,
+      "source": "GB/T 5599-2019 3.2（第4页）"
+    },
+    {
+      "term": "允许欠超高",
+      "term_en": "permissible cant deficiency",
+      "definition": "机车车辆通过曲线时允许最大未被平衡的超高。注：允许欠超高用毫米（mm)表示。",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.3",
+      "page": 4,
+      "source": "GB/T 5599-2019 3.3（第4页）"
+    },
+    {
+      "term": "轮轨力",
+      "term_en": "wheel-rail interaction force",
+      "definition": "车轮和钢轨之间的相互作用力。注：轮轨力分为轮轨垂向力P和轮轨横向力Q,在每个车轮上测量。轮轨力用千牛（kN)表示。",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.4",
+      "page": 4,
+      "source": "GB/T 5599-2019 3.4（第4页）"
+    },
+    {
+      "term": "轮轴横向力",
+      "term_en": "wheelset lateral force",
+      "definition": "左右轮轨横向力的向量和。注：轮轴横向力用千牛（kN)表示。",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.5",
+      "page": 4,
+      "source": "GB/T 5599-2019 3.5（第4页）"
+    },
+    {
+      "term": "振动加速度",
+      "term_en": "vibration acceleration",
+      "definition": "在轴箱、转向架和车体等部件上测得的线性加速度注：振动加速度用米每二次方秒(m/s²)表示",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.6",
+      "page": 5,
+      "source": "GB/T 5599-2019 3.6（第5页）"
+    },
+    {
+      "term": "机车车辆限界",
+      "term_en": "rolling stock gauge",
+      "definition": "与线路中心线垂直的，限制机车车辆外形尺寸的极限横断面轮廓",
+      "standard_no": "GB 146.1-2020",
+      "clause": "3.1",
+      "page": 3,
+      "source": "GB 146.1-2020 3.1（第3页）"
+    },
+    {
+      "term": "计算车辆",
+      "term_en": "basic car",
+      "definition": "在确定机车车辆最大宽度缩减量时所采用的具有给定车体长度和转向架中心距的名义车辆。",
+      "standard_no": "GB 146.1-2020",
+      "clause": "3.2",
+      "page": 3,
+      "source": "GB 146.1-2020 3.2（第3页）"
+    },
+    {
+      "term": "建筑限界",
+      "term_en": "structure gauge",
+      "definition": "与线路中心线垂直的极限横断面轮廓。此轮廓内，除机车车辆和与机车车辆有相互作用及相关的设备（车辆减速器，接触线、吊弦、定位器等)外，其他设备或建筑物均不得侵入。",
+      "standard_no": "GB 146.2-2020",
+      "clause": "2.1",
+      "page": 3,
+      "source": "GB 146.2-2020 2.1（第3页）"
+    },
+    {
+      "term": "线路设计速度",
+      "term_en": "design speed",
+      "definition": "线路设计的列车最大行车速度。注：线路设计速度用干米每小时表示。",
+      "standard_no": "GB 146.2-2020",
+      "clause": "2.2",
+      "page": 3,
+      "source": "GB 146.2-2020 2.2（第3页）"
+    }
+  ]
+}

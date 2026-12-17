@@ -1,0 +1,561 @@
+{
+  "corpus_version": "2026.12.16-1",
+  "fetch_date": "2026-12-16",
+  "generated_at": "2026-12-16T12:08:10+00:00",
+  "tier_counts": {
+    "A": 8,
+    "B": 2,
+    "C": 3,
+    "D": 2
+  },
+  "tier_rules": {
+    "A": "标准原文全文，可作证据",
+    "B": "官方局部修订条文，可作证据",
+    "C": "官方现行标准目录，仅作标准号/名称元数据",
+    "D": "二手综述，仅作召回辅助，不作证据"
+  },
+  "files": [
+    {
+      "file_id": "GB 146.1-2020",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB146.1-2020.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB 146.1-2020",
+      "title": "标准轨距铁路限界 第1部分：机车车辆限界",
+      "status": "现行",
+      "implement_date": "2021-05-01",
+      "replaces": "GB 146.1-1983",
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37FF930259D466E59FBC34A37670EB14",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 7,
+      "sha256": "1ec8ee77a26aedfc4b492f110b1ad845757ff268e83b6a613f87af55cd583571",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "公式上下标、分式与图形标注无法可靠还原（QA-REPORT §3）",
+        "复杂表格按 OCR 文字框线性化，引用时需回查原文页（QA-REPORT §3）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 23,
+      "stats": {
+        "clause_count": 15,
+        "table_count": 0,
+        "pages_with_anchor": 7
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB 146.2-2020",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB146.2-2020.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB 146.2-2020",
+      "title": "标准轨距铁路限界 第2部分：建筑限界",
+      "status": "现行",
+      "implement_date": "2021-05-01",
+      "replaces": "GB 146.2-1983",
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=711BC73069EA4C343DBE84865646446D",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 11,
+      "sha256": "90e2cca21bef19f2e8845105a3d904b4e8ab00333c2af0b6e5df737fa7dcb970",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "公式上下标、分式与图形标注无法可靠还原（QA-REPORT §3）",
+        "复杂表格按 OCR 文字框线性化，引用时需回查原文页（QA-REPORT §3）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 21,
+      "stats": {
+        "clause_count": 10,
+        "table_count": 2,
+        "pages_with_anchor": 11
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB/T 5599-2019",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB-T5599-2019.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB/T 5599-2019",
+      "title": "机车车辆动力学性能评定及试验鉴定规范",
+      "status": "现行",
+      "implement_date": "2020-07-01",
+      "replaces": "GB/T 5599-1985",
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDCDB3ECBAFBCC8B39CD35A739AB67F2",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 27,
+      "sha256": "08e337e87c6d522f7741cbcec21e114149a2e2478a3ef0a2e2563916c9538215",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "公式上下标、分式与图形标注无法可靠还原（QA-REPORT §3）",
+        "复杂表格按 OCR 文字框线性化，引用时需回查原文页（QA-REPORT §3）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 70,
+      "stats": {
+        "clause_count": 54,
+        "table_count": 9,
+        "pages_with_anchor": 27
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB/T 2585-2021",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB-T2585-2021.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB/T 2585-2021",
+      "title": "铁路用热轧钢轨",
+      "status": "现行",
+      "implement_date": "2021-10-01",
+      "replaces": "GB/T 2585-2007",
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD067A0DC89ECFC461EDA97F9987E6EA",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 68,
+      "sha256": "06b239e5eecd0679175400017ff3a4902d4b45a824e890213039e63f05c46fa5",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "表1 第6页核对：数字/单位一致；轨底“凹入”被 OCR 为“凹人”，未静默修正（QA-REPORT §1）",
+        "复杂表格线性化，需回查原文页（QA-REPORT §1）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 145,
+      "stats": {
+        "clause_count": 85,
+        "table_count": 11,
+        "pages_with_anchor": 68
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB/T 16904.1-2006",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB-T16904.1-2006.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB/T 16904.1-2006",
+      "title": "标准轨距铁路机车车辆限界检查 第1部分：检查方法",
+      "status": "现行",
+      "implement_date": "2007-05-01",
+      "replaces": "GB/T 16904.1-1997",
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB374D81AA44BD648282FCE6E81550F7",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 4,
+      "sha256": "67f1d343d4f5478d7d36d0df81f5a748ca10bd22e31da22314276fa5ed60d230",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "表2 第4页“乘务员”行漏识“无”字（QA-REPORT §2）",
+        "中华人民共和国扉页偶缺“中”字；保持 OCR 原文"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 11,
+      "stats": {
+        "clause_count": 6,
+        "table_count": 2,
+        "pages_with_anchor": 4
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB/T 16904.2-2025",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB-T16904.2-2025.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB/T 16904.2-2025",
+      "title": "标准轨距铁路机车车辆限界检查 第2部分：检查装置",
+      "status": "现行",
+      "implement_date": "2026-07-01",
+      "replaces": "GB/T 16904.2-2006",
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=912ABAB1A6EAFD84AAEC431A3ED3F141",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 27,
+      "sha256": "86391368feb96b00675dc1a56e1d52b40f326bc0201085d7946912387ccf8dbd",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "公式上下标、分式与图形标注无法可靠还原（QA-REPORT §3）",
+        "复杂表格按 OCR 文字框线性化，引用时需回查原文页（QA-REPORT §3）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 56,
+      "stats": {
+        "clause_count": 78,
+        "table_count": 5,
+        "pages_with_anchor": 27
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB/T 37330-2019",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB-T37330-2019.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB/T 37330-2019",
+      "title": "有砟轨道轨枕 混凝土枕",
+      "status": "现行",
+      "implement_date": "2019-07-01",
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A95C130685FB1AA2B44B40A8007344F",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 12,
+      "sha256": "67f073472830c76aa71c80c80e52347476a5ba1885137aa9068b575716399d05",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "公式上下标、分式与图形标注无法可靠还原（QA-REPORT §3）",
+        "复杂表格按 OCR 文字框线性化，引用时需回查原文页（QA-REPORT §3）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 45,
+      "stats": {
+        "clause_count": 70,
+        "table_count": 6,
+        "pages_with_anchor": 12
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "GB/T 37439-2019",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/GB-T37439-2019.md",
+      "tier": "A",
+      "doc_kind": "standard",
+      "standard_no": "GB/T 37439-2019",
+      "title": "高速铁路预制后张法预应力混凝土简支梁",
+      "status": "现行",
+      "implement_date": "2019-12-01",
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+      "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59CF688AA391CF1B1041C4F67C74369F",
+      "license_note": "官方免费公开，平台提供下载（强制/推荐性国家标准）",
+      "pages": 35,
+      "sha256": "e748a98282d59231d5d5bbed327dc149c03c3555bf233663f284829da5bc871e",
+      "ocr_engine": "RapidOCR(onnxruntime) 300dpi + 文本层数字补全",
+      "known_ocr_issues": [
+        "公式上下标、分式与图形标注无法可靠还原（QA-REPORT §3）",
+        "复杂表格按 OCR 文字框线性化，引用时需回查原文页（QA-REPORT §3）"
+      ],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "low_conf_boxes": 123,
+      "stats": {
+        "clause_count": 80,
+        "table_count": 21,
+        "pages_with_anchor": 35
+      },
+      "frontmatter_status": "现行"
+    },
+    {
+      "file_id": "NRA 2025年第31号",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/nra/NRA-工程建设标准局部修订条文-2025年第8批.md",
+      "tier": "B",
+      "doc_kind": "amendment",
+      "standard_no": null,
+      "standard_nos": [
+        "TB 10063-2016",
+        "TB 10064-2019",
+        "TB 10100-2018",
+        "TB 10305-2020",
+        "TB 10505-2019",
+        "TB 10621-2014",
+        "TB 10623-2014",
+        "TB 10301-2020",
+        "TB 10424-2018",
+        "TB 10001-2016",
+        "TB 10012-2019",
+        "TB 10025-2019",
+        "TB 10035-2018",
+        "TB 10038-2022",
+        "TB 10077-2019",
+        "TB 10450-2020",
+        "TB 10002-2017",
+        "TB 10091-2017",
+        "TB 10092-2017",
+        "TB 10093-2017",
+        "TB 10303-2020",
+        "TB 10003-2016",
+        "TB 10020-2017",
+        "TB 10120-2019",
+        "TB 10304-2020"
+      ],
+      "title": "国家铁路局关于发布铁道行业标准的公告（工程建设标准2025年第8批）及局部修订条文",
+      "status": "官方发布（局部修订条文，原条文同时废止）",
+      "implement_date": "自公布之日起实施",
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家铁路局",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/gcjshzjbz/jsbz/202602/P020260202594703699819.pdf",
+      "license_note": "官网公开发布（此件公开发布）",
+      "pages": 75,
+      "sha256": "36a3891476b3b43ca06293e28538e42cd31afd49cb898ca90d684afdc5122006",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "document_no": "2025年第31号"
+    },
+    {
+      "file_id": "NRA 2024年第27号",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/nra/NRA-工程建设标准局部修订条文-2024年第12批.md",
+      "tier": "B",
+      "doc_kind": "amendment",
+      "standard_no": null,
+      "standard_nos": [
+        "TB 10006-2016",
+        "TB 10007-2017",
+        "TB 10008-2015",
+        "TB 10009-2016",
+        "TB 10074-2016",
+        "TB 10089-2015"
+      ],
+      "title": "国家铁路局关于发布铁道行业标准的公告（工程建设标准2024年第12批）及局部修订条文",
+      "status": "官方发布（局部修订条文，原条文同时废止）",
+      "implement_date": "自公布之日起实施",
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家铁路局",
+      "source_url": "https://source.nra.gov.cn/xxgk/gkml/ztjg/bzgf/jsbz/202410/P020241029635228146872.pdf",
+      "license_note": "官网公开发布（此件公开发布）",
+      "pages": 28,
+      "sha256": "8c1a0a328fb39de110d0ace9c4d8195bfd7279ec4200d5f342ea06fafbd16a8a",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1",
+      "document_no": "2024年第27号"
+    },
+    {
+      "file_id": "NRA-现行标准目录-装备技术-2026-07",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/nra/NRA-现行标准目录-装备技术-2026-07.md",
+      "tier": "C",
+      "doc_kind": "catalog",
+      "standard_no": null,
+      "title": "现行铁路行业标准和铁路国家标准目录（装备技术标准）（截至2026年7月31日）",
+      "status": "官方发布（现行标准目录）",
+      "implement_date": null,
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家铁路局",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+      "license_note": "官网公开发布（此件公开发布）",
+      "pages": 39,
+      "sha256": "362628a256d0269e86315987baa13c7c9ebb1f182eaaa3472b18e589d3490a56",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1"
+    },
+    {
+      "file_id": "NRA-现行标准目录-工程建设-2026-07",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/nra/NRA-现行标准目录-工程建设-2026-07.md",
+      "tier": "C",
+      "doc_kind": "catalog",
+      "standard_no": null,
+      "title": "现行铁路行业标准和铁路国家标准目录（工程建设标准）（截至2026年7月31日）",
+      "status": "官方发布（现行标准目录）",
+      "implement_date": null,
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家铁路局",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+      "license_note": "官网公开发布（此件公开发布）",
+      "pages": 7,
+      "sha256": "a413340d5b1a6c47d9c9a05d6254df6f296ea20e6c910ad6af43bf8c003c96d3",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1"
+    },
+    {
+      "file_id": "NRA-现行标准目录-运输服务-2026-07",
+      "path": "D:/Projects-practice/Agent-Pingbot/railway-standards/markdown/nra/NRA-现行标准目录-运输服务-2026-07.md",
+      "tier": "C",
+      "doc_kind": "catalog",
+      "standard_no": null,
+      "title": "现行铁路行业标准和铁路国家标准目录（运输服务标准）（截至2026年7月31日）",
+      "status": "官方发布（现行标准目录）",
+      "implement_date": null,
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": "国家铁路局",
+      "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+      "license_note": "官网公开发布（此件公开发布）",
+      "pages": 2,
+      "sha256": "fd599828df980a331fa3547722650210c27204779010c9afa9451054925647f8",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": "2026-12-16",
+      "corpus_version": "2026.12.16-1"
+    },
+    {
+      "file_id": "D-railway-standard-guide",
+      "path": "D:/Projects-practice/Rail-CRAG/data/railway_standard_guide.md",
+      "tier": "D",
+      "doc_kind": "secondary",
+      "standard_no": null,
+      "title": "铁路领域标准体系架构与人工智能 Agent 知识库构建深度研究报告",
+      "status": "未知",
+      "implement_date": null,
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": null,
+      "source_url": "local://data/railway_standard_guide.md",
+      "license_note": "旧语料：AI 研究综述，非标准原文；降级为 D 级，仅作召回辅助，不作答案依据。",
+      "pages": null,
+      "sha256": "7ea3fbf3cb9977757c86e96aee4ea680c19b6e8b3e3be80e07a5dd7c9908756c",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": null,
+      "corpus_version": "2026.12.16-1"
+    },
+    {
+      "file_id": "D-sample-standard",
+      "path": "D:/Projects-practice/Rail-CRAG/data/sample_standard.md",
+      "tier": "D",
+      "doc_kind": "secondary",
+      "standard_no": null,
+      "title": "sample_standard（示例片段）",
+      "status": "未知",
+      "implement_date": null,
+      "replaces": null,
+      "superseded_by": null,
+      "issuer": null,
+      "source_url": "local://data/sample_standard.md",
+      "license_note": "旧语料：手写示例片段，非官方标准原文；降级为 D 级。",
+      "pages": null,
+      "sha256": "65dd56921ef7f50ec3010da7ca249d74eb823d03640a6bd9bce3f54920e57574",
+      "ocr_engine": null,
+      "known_ocr_issues": [],
+      "fetched_at": null,
+      "corpus_version": "2026.12.16-1"
+    }
+  ],
+  "stats": {
+    "GB 146.1-2020": {
+      "clause_count": 15,
+      "table_count": 0,
+      "pages_with_anchor": 7
+    },
+    "GB 146.2-2020": {
+      "clause_count": 10,
+      "table_count": 2,
+      "pages_with_anchor": 11
+    },
+    "GB/T 5599-2019": {
+      "clause_count": 54,
+      "table_count": 9,
+      "pages_with_anchor": 27
+    },
+    "GB/T 2585-2021": {
+      "clause_count": 85,
+      "table_count": 11,
+      "pages_with_anchor": 68
+    },
+    "GB/T 16904.1-2006": {
+      "clause_count": 6,
+      "table_count": 2,
+      "pages_with_anchor": 4
+    },
+    "GB/T 16904.2-2025": {
+      "clause_count": 78,
+      "table_count": 5,
+      "pages_with_anchor": 27
+    },
+    "GB/T 37330-2019": {
+      "clause_count": 70,
+      "table_count": 6,
+      "pages_with_anchor": 12
+    },
+    "GB/T 37439-2019": {
+      "clause_count": 80,
+      "table_count": 21,
+      "pages_with_anchor": 35
+    }
+  },
+  "stats_method": {
+    "clause_count": "正文中段首 X.Y / X.Y.Z 条款号去重计数（排除条款索引附录，且首段章号须出现在正文章标题中）",
+    "table_count": "正文 Markdown 表格分隔行（|---|）计数",
+    "pages_with_anchor": "正文中 <!-- page:N --> 锚点数量"
+  },
+  "integrity": {
+    "originals_sha256_verified": true,
+    "pdf_originals": [
+      {
+        "standard_no": "GB 146.1-2020",
+        "original": "originals/gb/GB146.1-2020.pdf",
+        "expected_sha256": "773c1cb5ca28fefecb4b0b10c906cd3bb20582f98d98e83df865d0dd37cbf541",
+        "actual_sha256": "773c1cb5ca28fefecb4b0b10c906cd3bb20582f98d98e83df865d0dd37cbf541",
+        "match": true
+      },
+      {
+        "standard_no": "GB 146.2-2020",
+        "original": "originals/gb/GB146.2-2020.pdf",
+        "expected_sha256": "5b9941dd5777033cd2638f1ad36ebc85965f9866aa6ec29979c288075a5ec1c6",
+        "actual_sha256": "5b9941dd5777033cd2638f1ad36ebc85965f9866aa6ec29979c288075a5ec1c6",
+        "match": true
+      },
+      {
+        "standard_no": "GB/T 5599-2019",
+        "original": "originals/gb/GB-T5599-2019.pdf",
+        "expected_sha256": "fddd708f7427396f6d7191dd9e67a205619bffaa56319cf6ff3d237c57174991",
+        "actual_sha256": "fddd708f7427396f6d7191dd9e67a205619bffaa56319cf6ff3d237c57174991",
+        "match": true
+      },
+      {
+        "standard_no": "GB/T 2585-2021",
+        "original": "originals/gb/GB-T2585-2021.pdf",
+        "expected_sha256": "5a2459f374ab8619238601344f86aed932b419f19cbe85ad69616c75947854ac",
+        "actual_sha256": "5a2459f374ab8619238601344f86aed932b419f19cbe85ad69616c75947854ac",
+        "match": true
+      },
+      {
+        "standard_no": "GB/T 16904.1-2006",
+        "original": "originals/gb/GB-T16904.1-2006.pdf",
+        "expected_sha256": "2c7100af42cdfb55141ebe012843cf50fda02eed6a0a18e806ad2b1ebaf60415",
+        "actual_sha256": "2c7100af42cdfb55141ebe012843cf50fda02eed6a0a18e806ad2b1ebaf60415",
+        "match": true
+      },
+      {
+        "standard_no": "GB/T 16904.2-2025",
+        "original": "originals/gb/GB-T16904.2-2025.pdf",
+        "expected_sha256": "0309db2910712fc10583b28d5f341842fb6c2386cb1ab71371a309e138d70fd8",
+        "actual_sha256": "0309db2910712fc10583b28d5f341842fb6c2386cb1ab71371a309e138d70fd8",
+        "match": true
+      },
+      {
+        "standard_no": "GB/T 37330-2019",
+        "original": "originals/gb/GB-T37330-2019.pdf",
+        "expected_sha256": "ebeeca8b2256fa9ff18acfd2bebc7b165aac7b3e1dae03de578fd3b271731c42",
+        "actual_sha256": "ebeeca8b2256fa9ff18acfd2bebc7b165aac7b3e1dae03de578fd3b271731c42",
+        "match": true
+      },
+      {
+        "standard_no": "GB/T 37439-2019",
+        "original": "originals/gb/GB-T37439-2019.pdf",
+        "expected_sha256": "ace3a8be4e35f12d9ba3444d3d60ecd3633430806aa0fa8f3e222f4c67c4ca9a",
+        "actual_sha256": "ace3a8be4e35f12d9ba3444d3d60ecd3633430806aa0fa8f3e222f4c67c4ca9a",
+        "match": true
+      }
+    ]
+  },
+  "eval_v2_version": "2026.12.16-2",
+  "eval_v2_question_count": 130
+}
