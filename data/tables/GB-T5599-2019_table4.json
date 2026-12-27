@@ -1,0 +1,164 @@
+{
+  "standard_no": "GB/T 5599-2019",
+  "table_no": "表4",
+  "title": "脱轨系数评定限值表",
+  "page": 11,
+  "source_file": "markdown/GB-T5599-2019.md",
+  "caption": "表 4 脱轨系数评定限值表",
+  "clause_no": "10.1.1.2",
+  "clause_path": [
+    "10",
+    "10.1",
+    "10.1.1",
+    "10.1.1.2"
+  ],
+  "column_dimensions": [
+    {
+      "label": "列",
+      "values": [
+        "车种",
+        "曲线半径250 m≤R≤400 m；侧向通过9#、12#道岔",
+        "其他线路（曲线半径R>400 m）"
+      ]
+    }
+  ],
+  "row_dimensions": [
+    {
+      "label": "项目",
+      "values": [
+        "客车、动车组",
+        "机车",
+        "货车"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "row": "客车、动车组",
+      "row_idx": 1,
+      "col": "车种",
+      "col_idx": 1,
+      "value": "客车、动车组",
+      "unit": "",
+      "comparator": "=",
+      "raw": "客车、动车组",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "客车、动车组",
+      "row_idx": 1,
+      "col": "曲线半径250 m≤R≤400 m；侧向通过9#、12#道岔",
+      "col_idx": 2,
+      "value": "1.0",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "≤1.0",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "客车、动车组",
+      "row_idx": 1,
+      "col": "其他线路（曲线半径R>400 m）",
+      "col_idx": 3,
+      "value": "0.8",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "≤0.8",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "机车",
+      "row_idx": 2,
+      "col": "车种",
+      "col_idx": 1,
+      "value": "机车",
+      "unit": "",
+      "comparator": "=",
+      "raw": "机车",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "机车",
+      "row_idx": 2,
+      "col": "曲线半径250 m≤R≤400 m；侧向通过9#、12#道岔",
+      "col_idx": 2,
+      "value": "0.9",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "≤0.9",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "机车",
+      "row_idx": 2,
+      "col": "其他线路（曲线半径R>400 m）",
+      "col_idx": 3,
+      "value": "0.8",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "≤0.8",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "货车",
+      "row_idx": 3,
+      "col": "车种",
+      "col_idx": 1,
+      "value": "货车",
+      "unit": "",
+      "comparator": "=",
+      "raw": "货车",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "货车",
+      "row_idx": 3,
+      "col": "曲线半径250 m≤R≤400 m；侧向通过9#、12#道岔",
+      "col_idx": 2,
+      "value": "1.2",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "≤1.2",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    },
+    {
+      "row": "货车",
+      "row_idx": 3,
+      "col": "其他线路（曲线半径R>400 m）",
+      "col_idx": 3,
+      "value": "1.0",
+      "unit": "",
+      "comparator": "≤",
+      "raw": "≤1.0",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p11 人工目视"
+    }
+  ],
+  "footnotes": [],
+  "row_conditions": [
+    "曲线半径250 m≤R≤400 m，侧向通过9#、12#道岔",
+    "其他线路（曲线半径R>400 m）"
+  ],
+  "ocr_source": "markdown",
+  "continues": null,
+  "continued_by": null,
+  "ocr_notes": "按 PDF p11 目视核对。",
+  "group": ""
+}

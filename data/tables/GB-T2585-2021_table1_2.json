@@ -1,0 +1,325 @@
+{
+  "standard_no": "GB/T 2585-2021",
+  "table_no": "表1(续)",
+  "title": "运营速度200 km/h以下钢轨尺寸和外形的允许偏差（续）",
+  "page": 7,
+  "source_file": "markdown/GB-T2585-2021.md",
+  "caption": "表 1（续）",
+  "clause_no": "6.1.2",
+  "clause_path": [
+    "6",
+    "6.1",
+    "6.1.2"
+  ],
+  "column_dimensions": [
+    {
+      "label": "列",
+      "values": [
+        "38 kg/m、43 kg/m 轨型",
+        "50 kg/m、60 kg/m、75 kg/m 轨型",
+        "样板图"
+      ]
+    }
+  ],
+  "row_dimensions": [
+    {
+      "label": "项目",
+      "values": [
+        "扭转—全长",
+        "扭转—轨端ᵈ",
+        "接头夹板安装斜度（以平行于接头夹板理论斜面的14 mm一段的倾斜为基准）（IF）",
+        "螺栓孔—直径",
+        "螺栓孔—位置",
+        "螺栓孔—直径和位置综合偏差"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "row": "扭转—全长",
+      "row_idx": 1,
+      "col": "38 kg/m、43 kg/m 轨型",
+      "col_idx": 1,
+      "value": "2.5",
+      "unit": "mm",
+      "comparator": "≤",
+      "raw": "当钢轨轨头向上立在检测台上能看见明显的扭曲时，用塞尺测量钢轨端部轨底面与检测台面的间隙应不大于2.5 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "扭转—全长",
+      "row_idx": 1,
+      "col": "50 kg/m、60 kg/m、75 kg/m 轨型",
+      "col_idx": 2,
+      "value": "2.5",
+      "unit": "mm",
+      "comparator": "≤",
+      "raw": "当钢轨轨头向上立在检测台上能看见明显的扭曲时，用塞尺测量钢轨端部轨底面与检测台面的间隙应不大于2.5 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "扭转—全长",
+      "row_idx": 1,
+      "col": "样板图",
+      "col_idx": 3,
+      "value": "图 B.12",
+      "unit": "",
+      "comparator": "=",
+      "raw": "图 B.12",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "扭转—轨端ᵈ",
+      "row_idx": 2,
+      "col": "38 kg/m、43 kg/m 轨型",
+      "col_idx": 1,
+      "value": "0.6",
+      "unit": "mm/1 m",
+      "comparator": "<",
+      "raw": "<0.6 mm/1 m",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "扭转—轨端ᵈ",
+      "row_idx": 2,
+      "col": "50 kg/m、60 kg/m、75 kg/m 轨型",
+      "col_idx": 2,
+      "value": "0.6",
+      "unit": "mm/1 m",
+      "comparator": "<",
+      "raw": "<0.6 mm/1 m",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "扭转—轨端ᵈ",
+      "row_idx": 2,
+      "col": "样板图",
+      "col_idx": 3,
+      "value": "图 B.12",
+      "unit": "",
+      "comparator": "=",
+      "raw": "图 B.12",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "接头夹板安装斜度（以平行于接头夹板理论斜面的14 mm一段的倾斜为基准）（IF）",
+      "row_idx": 3,
+      "col": "38 kg/m、43 kg/m 轨型",
+      "col_idx": 1,
+      "value": "+1.0/-0.5",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "+1.0/-0.5 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "接头夹板安装斜度（以平行于接头夹板理论斜面的14 mm一段的倾斜为基准）（IF）",
+      "row_idx": 3,
+      "col": "50 kg/m、60 kg/m、75 kg/m 轨型",
+      "col_idx": 2,
+      "value": "±0.5",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "±0.5 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "接头夹板安装斜度（以平行于接头夹板理论斜面的14 mm一段的倾斜为基准）（IF）",
+      "row_idx": 3,
+      "col": "样板图",
+      "col_idx": 3,
+      "value": "图 B.5",
+      "unit": "",
+      "comparator": "=",
+      "raw": "图 B.5",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—直径",
+      "row_idx": 4,
+      "col": "38 kg/m、43 kg/m 轨型",
+      "col_idx": 1,
+      "value": "±0.8",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "±0.8 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—直径",
+      "row_idx": 4,
+      "col": "50 kg/m、60 kg/m、75 kg/m 轨型",
+      "col_idx": 2,
+      "value": "±0.8",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "±0.8 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—直径",
+      "row_idx": 4,
+      "col": "样板图",
+      "col_idx": 3,
+      "value": "图 B.10",
+      "unit": "",
+      "comparator": "=",
+      "raw": "图 B.10",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—位置",
+      "row_idx": 5,
+      "col": "38 kg/m、43 kg/m 轨型",
+      "col_idx": 1,
+      "value": "±0.8",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "±0.8 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—位置",
+      "row_idx": 5,
+      "col": "50 kg/m、60 kg/m、75 kg/m 轨型",
+      "col_idx": 2,
+      "value": "±0.8",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "±0.8 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—位置",
+      "row_idx": 5,
+      "col": "样板图",
+      "col_idx": 3,
+      "value": "图 B.10",
+      "unit": "",
+      "comparator": "=",
+      "raw": "图 B.10",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—直径和位置综合偏差",
+      "row_idx": 6,
+      "col": "38 kg/m、43 kg/m 轨型",
+      "col_idx": 1,
+      "value": "2.0",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "2.0 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—直径和位置综合偏差",
+      "row_idx": 6,
+      "col": "50 kg/m、60 kg/m、75 kg/m 轨型",
+      "col_idx": 2,
+      "value": "2.0",
+      "unit": "mm",
+      "comparator": "=",
+      "raw": "2.0 mm",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    },
+    {
+      "row": "螺栓孔—直径和位置综合偏差",
+      "row_idx": 6,
+      "col": "样板图",
+      "col_idx": 3,
+      "value": "图 B.10",
+      "unit": "",
+      "comparator": "=",
+      "raw": "图 B.10",
+      "footnote_refs": [],
+      "verified": true,
+      "verified_against": "PDF p7 人工目视",
+      "row_group": "外形"
+    }
+  ],
+  "footnotes": [
+    {
+      "text": "50 kg/m 钢轨不要求。",
+      "applies_to": [
+        "轨冠饱满度"
+      ]
+    },
+    {
+      "text": "钢轨腰厚在最小厚度点测量。",
+      "applies_to": [
+        "轨腰厚度"
+      ]
+    },
+    {
+      "text": "以轨端断面为测量基准，用特制量规(扭曲尺，长1m)对轨底下表面的触点进行测量，触点中心与轨底边缘的距离为10 mm，触点接触表面面积为150 mm²～250 mm²，见图 B.12。",
+      "applies_to": [
+        "扭转—轨端"
+      ]
+    },
+    {
+      "text": "有孔钢轨不要求检测轨端扭转。",
+      "applies_to": [
+        "扭转—全长"
+      ]
+    }
+  ],
+  "row_conditions": [
+    "表1的续表"
+  ],
+  "ocr_source": "markdown",
+  "continues": "表1",
+  "continued_by": null,
+  "ocr_notes": "续表按 PDF p7 目视核对。",
+  "group": ""
+}

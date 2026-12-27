@@ -1,0 +1,4002 @@
+{
+  "standard_no": "GB/T 37330-2019",
+  "source_file": "markdown/GB-T37330-2019.md",
+  "body_start_offset": 890,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        890,
+        974
+      ],
+      "own_text_span": [
+        890,
+        974
+      ],
+      "first_sentence": "范围本标准规定了有诈轨道预应力混凝土枕的技术要求、检验方法、检验规则、标志及储运。",
+      "line_start": 70,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        974,
+        1176
+      ],
+      "own_text_span": [
+        974,
+        1176
+      ],
+      "first_sentence": "规范性引用文件件。",
+      "line_start": 75,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1176,
+        1466
+      ],
+      "own_text_span": [
+        1176,
+        1200
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 86,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "油肩shoulder with oil penetrating轨枕挡肩被油脂类物质渗入而造成的缺陷",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1200,
+        1256
+      ],
+      "own_text_span": [
+        1200,
+        1256
+      ],
+      "first_sentence": "油肩shoulder with oil penetrating轨枕挡肩被油脂类物质渗入而造成的缺陷。",
+      "line_start": 89,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "粉肩pulverulent shoulder轨枕挡肩部位由于漏浆引起的松散现象",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1256,
+        1301
+      ],
+      "own_text_span": [
+        1256,
+        1301
+      ],
+      "first_sentence": "粉肩pulverulent shoulder轨枕挡肩部位由于漏浆引起的松散现象",
+      "line_start": 92,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "磕肩bumped shoulder轨枕挡肩部位被磕碰造成的缺陷",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1301,
+        1339
+      ],
+      "own_text_span": [
+        1301,
+        1339
+      ],
+      "first_sentence": "磕肩bumped shoulder轨枕挡肩部位被磕碰造成的缺陷。",
+      "line_start": 95,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "露筋exposed reinforced steel轨枕内部钢筋应被混凝土包裹而未包裹外露的现象",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1339,
+        1394
+      ],
+      "own_text_span": [
+        1339,
+        1394
+      ],
+      "first_sentence": "露筋exposed reinforced steel轨枕内部钢筋应被混凝土包裹而未包裹外露的现象。",
+      "line_start": 98,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.5",
+      "node_type": "clause",
+      "title": "电容枕sleeper that have capacitor' s mounting groove具有轨道电路电容器安装槽的轨枕",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1394,
+        1466
+      ],
+      "own_text_span": [
+        1394,
+        1466
+      ],
+      "first_sentence": "电容枕sleeper that have capacitor' s mounting groove具有轨道电路电容器安装槽的轨枕。",
+      "line_start": 101,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 4,
+      "page_end": 8,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1466,
+        6310
+      ],
+      "own_text_span": [
+        1466,
+        1474
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 105,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "材料",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "4",
+      "children": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.1.6",
+        "4.1.7",
+        "4.1.8"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1474,
+        2185
+      ],
+      "own_text_span": [
+        1474,
+        1481
+      ],
+      "first_sentence": "材料",
+      "line_start": 107,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "4.1.1",
+      "node_type": "clause",
+      "title": "水泥应选用硅酸盐水泥或普通硅酸盐水泥",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1481,
+        1629
+      ],
+      "own_text_span": [
+        1481,
+        1629
+      ],
+      "first_sentence": "水泥应选用硅酸盐水泥或普通硅酸盐水泥。",
+      "line_start": 108,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.2",
+      "node_type": "clause",
+      "title": "骨料应符合下列规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1629,
+        1878
+      ],
+      "own_text_span": [
+        1629,
+        1878
+      ],
+      "first_sentence": "骨料应符合下列规定：",
+      "line_start": 116,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.3",
+      "node_type": "clause",
+      "title": "拌和水应符合 TB/T 3275 的相关规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1878,
+        1908
+      ],
+      "own_text_span": [
+        1878,
+        1908
+      ],
+      "first_sentence": "拌和水应符合 TB/T 3275 的相关规定。",
+      "line_start": 125,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.4",
+      "node_type": "clause",
+      "title": "减水剂应符合 TB/T 3275 的相关规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1908,
+        1938
+      ],
+      "own_text_span": [
+        1908,
+        1938
+      ],
+      "first_sentence": "减水剂应符合 TB/T 3275 的相关规定。",
+      "line_start": 126,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.5",
+      "node_type": "clause",
+      "title": "矿物掺和料应符合 TB/T 3275 的相关规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1938,
+        1970
+      ],
+      "own_text_span": [
+        1938,
+        1970
+      ],
+      "first_sentence": "矿物掺和料应符合 TB/T 3275 的相关规定。",
+      "line_start": 127,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.6",
+      "node_type": "clause",
+      "title": "钢材应符合下列规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1970,
+        2136
+      ],
+      "own_text_span": [
+        1970,
+        2136
+      ],
+      "first_sentence": "钢材应符合下列规定：",
+      "line_start": 128,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.7",
+      "node_type": "clause",
+      "title": "扣件预埋件（包括预埋套管和预埋铁座)应符合相关技术要求",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2136,
+        2171
+      ],
+      "own_text_span": [
+        2136,
+        2171
+      ],
+      "first_sentence": "扣件预埋件（包括预埋套管和预埋铁座)应符合相关技术要求。",
+      "line_start": 133,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.1.8",
+      "node_type": "clause",
+      "title": "厂检验报告单",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2171,
+        2185
+      ],
+      "own_text_span": [
+        2171,
+        2185
+      ],
+      "first_sentence": "厂检验报告单。",
+      "line_start": 134,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "制造",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4",
+      "children": [
+        "4.2.1",
+        "4.2.2",
+        "4.2.3",
+        "4.2.4",
+        "4.2.5",
+        "4.2.6",
+        "4.2.7"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2185,
+        3182
+      ],
+      "own_text_span": [
+        2185,
+        2193
+      ],
+      "first_sentence": "制造",
+      "line_start": 136,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "4.2.1",
+      "node_type": "clause",
+      "title": "预应力钢丝应采用自动张拉设备进行张拉",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2193,
+        2269
+      ],
+      "own_text_span": [
+        2193,
+        2269
+      ],
+      "first_sentence": "预应力钢丝应采用自动张拉设备进行张拉。",
+      "line_start": 138,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "4.2.2",
+      "node_type": "clause",
+      "title": "预应力钢筋下料、编组及张拉时应保证各预应力钢丝受力均匀",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2269,
+        2398
+      ],
+      "own_text_span": [
+        2269,
+        2398
+      ],
+      "first_sentence": "预应力钢筋下料、编组及张拉时应保证各预应力钢丝受力均匀。",
+      "line_start": 140,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "4.2.3",
+      "node_type": "clause",
+      "title": "预应力钢丝张拉应按照",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2398,
+        2445
+      ],
+      "own_text_span": [
+        2398,
+        2445
+      ],
+      "first_sentence": "预应力钢丝张拉应按照:",
+      "line_start": 143,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "4.2.4",
+      "node_type": "clause",
+      "title": "混凝土配合比应由工厂试验确定,混凝土胶凝材料用量不应大于 500 kg/m²",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2445,
+        2565
+      ],
+      "own_text_span": [
+        2445,
+        2565
+      ],
+      "first_sentence": "混凝土配合比应由工厂试验确定,混凝土胶凝材料用量不应大于 500 kg/m²。",
+      "line_start": 144,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "4.2.5",
+      "node_type": "clause",
+      "title": "轨枕养护应符合下列规定",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [
+        "表１"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2565,
+        3008
+      ],
+      "own_text_span": [
+        2565,
+        2880
+      ],
+      "first_sentence": "轨枕养护应符合下列规定：",
+      "line_start": 147,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "表１",
+      "node_type": "table",
+      "title": "枕芯混凝土养护温度三氧化硫含量α养护温度a<2.0%0.09>a=3.0%≤55℃2.0%<a<3.0%线性插值b)轨枕采用自然养护时，应在成型后立即覆盖混凝土",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        2880,
+        3008
+      ],
+      "own_text_span": [
+        2880,
+        3008
+      ],
+      "first_sentence": "枕芯混凝土养护温度三氧化硫含量α养护温度a<2.0%0.09>a=3.0%≤55℃2.0%<a<3.0%线性插值b)轨枕采用自然养护时，应在成型后立即覆盖混凝土保湿材料。",
+      "line_start": 162,
+      "parent_title": "轨枕养护应符合下列规定",
+      "parent_first_sentence": "轨枕养护应符合下列规定："
+    },
+    {
+      "clause_no": "4.2.6",
+      "node_type": "clause",
+      "title": "施加预应力时,混凝土脱模强度不应低于 45 MPa,脱模弹性模量不应低于 3.35X104 MPa",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3008,
+        3117
+      ],
+      "own_text_span": [
+        3008,
+        3117
+      ],
+      "first_sentence": "施加预应力时,混凝土脱模强度不应低于 45 MPa,脱模弹性模量不应低于 3.35X104 MPa;",
+      "line_start": 170,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "4.2.7",
+      "node_type": "clause",
+      "title": "轨枕脱模后,应继续保湿养护3d以上",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3117,
+        3182
+      ],
+      "own_text_span": [
+        3117,
+        3182
+      ],
+      "first_sentence": "轨枕脱模后,应继续保湿养护3d以上。",
+      "line_start": 172,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "质量",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "4",
+      "children": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3",
+        "4.3.4",
+        "4.3.5",
+        "4.3.6",
+        "4.3.7",
+        "4.3.8",
+        "4.3.9"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3182,
+        6310
+      ],
+      "own_text_span": [
+        3182,
+        3189
+      ],
+      "first_sentence": "质量",
+      "line_start": 174,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    {
+      "clause_no": "4.3.1",
+      "node_type": "clause",
+      "title": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [
+        "表2(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3189,
+        5931
+      ],
+      "own_text_span": [
+        3189,
+        4255
+      ],
+      "first_sentence": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定。",
+      "line_start": 175,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "表2(续)",
+      "node_type": "table",
+      "title": "(续)检验数量极限偏差或要求检验检验项目出厂速度小于或等速度大于型式项别检验于 200 km/h200 km/h检验(每批)| 6 | 上下排最外侧预应力钢丝之",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "4.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4255,
+        5931
+      ],
+      "own_text_span": [
+        4255,
+        5931
+      ],
+      "first_sentence": "(续)检验数量极限偏差或要求检验检验项目出厂速度小于或等速度大于型式项别检验于 200 km/h200 km/h检验(每批)| 6 | 上下排最外侧预应力钢丝之间距离/mm |  |  |  |  | ±2 |  | 20 | 10 ||-",
+      "line_start": 216,
+      "parent_title": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定",
+      "parent_first_sentence": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定。"
+    },
+    {
+      "clause_no": "4.3.2",
+      "node_type": "clause",
+      "title": "混凝土强度等级不应低于 C 60,混凝土 28 d 弹性模量不应低于 3.60X104 MPa",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5931,
+        5986
+      ],
+      "own_text_span": [
+        5931,
+        5986
+      ],
+      "first_sentence": "混凝土强度等级不应低于 C 60,混凝土 28 d 弹性模量不应低于 3.60X104 MPa。",
+      "line_start": 281,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.3",
+      "node_type": "clause",
+      "title": "混凝土的抗冻等级应满足F 300 的要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5986,
+        6014
+      ],
+      "own_text_span": [
+        5986,
+        6014
+      ],
+      "first_sentence": "混凝土的抗冻等级应满足F 300 的要求。",
+      "line_start": 282,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.4",
+      "node_type": "clause",
+      "title": "混凝土电通量应小于 1 200 C",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6014,
+        6039
+      ],
+      "own_text_span": [
+        6014,
+        6039
+      ],
+      "first_sentence": "混凝土电通量应小于 1 200 C。",
+      "line_start": 283,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.5",
+      "node_type": "clause",
+      "title": "",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6039,
+        6045
+      ],
+      "own_text_span": [
+        6039,
+        6045
+      ],
+      "first_sentence": "",
+      "line_start": 284,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.6",
+      "node_type": "clause",
+      "title": "混凝土内总碱含量不应大于3.5kg/m²",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6045,
+        6170
+      ],
+      "own_text_span": [
+        6045,
+        6170
+      ],
+      "first_sentence": "混凝土内总碱含量不应大于3.5kg/m²。",
+      "line_start": 285,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.7",
+      "node_type": "clause",
+      "title": "轨枕的静载抗裂强度、疲劳强度和破坏强度应符合设计要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6170,
+        6221
+      ],
+      "own_text_span": [
+        6170,
+        6221
+      ],
+      "first_sentence": "轨枕的静载抗裂强度、疲劳强度和破坏强度应符合设计要求。",
+      "line_start": 288,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.8",
+      "node_type": "clause",
+      "title": "扣件预埋件抗拔力应满足设计要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6221,
+        6279
+      ],
+      "own_text_span": [
+        6221,
+        6279
+      ],
+      "first_sentence": "扣件预埋件抗拔力应满足设计要求。",
+      "line_start": 290,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "4.3.9",
+      "node_type": "clause",
+      "title": "轨枕不应缺丝，表面不应有收缩或受力产生的裂纹",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6279,
+        6310
+      ],
+      "own_text_span": [
+        6279,
+        6310
+      ],
+      "first_sentence": "轨枕不应缺丝，表面不应有收缩或受力产生的裂纹。",
+      "line_start": 292,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "检验方法",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10",
+        "5.11"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        6310,
+        7204
+      ],
+      "own_text_span": [
+        6310,
+        6317
+      ],
+      "first_sentence": "检验方法",
+      "line_start": 294,
+      "fixed_title": "检验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "轨枕脱模前，混凝土试件应与轨枕相同条件成型和养护",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6317,
+        6382
+      ],
+      "own_text_span": [
+        6317,
+        6382
+      ],
+      "first_sentence": "轨枕脱模前，混凝土试件应与轨枕相同条件成型和养护；",
+      "line_start": 296,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "混凝土拌合物性能试验按 TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6382,
+        6415
+      ],
+      "own_text_span": [
+        6382,
+        6415
+      ],
+      "first_sentence": "混凝土拌合物性能试验按 TB/T 3275 的规定进行。",
+      "line_start": 298,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "混凝土抗压强度试验按TB/T 3275中立方体试件试验方法进行，,28 d混凝土强度按TB10425方法评定",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6415,
+        6476
+      ],
+      "own_text_span": [
+        6415,
+        6476
+      ],
+      "first_sentence": "混凝土抗压强度试验按TB/T 3275中立方体试件试验方法进行，,28 d混凝土强度按TB10425方法评定。",
+      "line_start": 299,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "混凝土弹性模量试验按TB/T 3275 中棱柱体试件试验方法进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6476,
+        6514
+      ],
+      "own_text_span": [
+        6476,
+        6514
+      ],
+      "first_sentence": "混凝土弹性模量试验按TB/T 3275 中棱柱体试件试验方法进行。",
+      "line_start": 301,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "混凝土抗冻等级试验按 TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6514,
+        6546
+      ],
+      "own_text_span": [
+        6514,
+        6546
+      ],
+      "first_sentence": "混凝土抗冻等级试验按 TB/T 3275 的规定进行。",
+      "line_start": 302,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.6",
+      "node_type": "clause",
+      "title": "混凝土电通量试验按 TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6546,
+        6577
+      ],
+      "own_text_span": [
+        6546,
+        6577
+      ],
+      "first_sentence": "混凝土电通量试验按 TB/T 3275 的规定进行。",
+      "line_start": 303,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.7",
+      "node_type": "clause",
+      "title": "混凝土氯离子扩散系数试验按TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6577,
+        6611
+      ],
+      "own_text_span": [
+        6577,
+        6611
+      ],
+      "first_sentence": "混凝土氯离子扩散系数试验按TB/T 3275 的规定进行。",
+      "line_start": 304,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.8",
+      "node_type": "clause",
+      "title": "混凝土总碱含量、氯离子含量、三氧化硫含量按TB/T 3275 的规定进行换算",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6611,
+        6655
+      ],
+      "own_text_span": [
+        6611,
+        6655
+      ],
+      "first_sentence": "混凝土总碱含量、氯离子含量、三氧化硫含量按TB/T 3275 的规定进行换算。",
+      "line_start": 305,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.9",
+      "node_type": "clause",
+      "title": "扣件预理件抗拔力试验按附录A的方法进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6655,
+        6680
+      ],
+      "own_text_span": [
+        6655,
+        6680
+      ],
+      "first_sentence": "扣件预理件抗拔力试验按附录A的方法进行。",
+      "line_start": 306,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "5.10",
+      "node_type": "clause",
+      "title": "轨枕静载抗裂强度试验应符合下列规定",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "图1"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6680,
+        7051
+      ],
+      "own_text_span": [
+        6680,
+        7025
+      ],
+      "first_sentence": "轨枕静载抗裂强度试验应符合下列规定：",
+      "line_start": 307,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "桥枕枕中截面负弯矩静载抗裂强度试验布置示意图",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7025,
+        7051
+      ],
+      "own_text_span": [
+        7025,
+        7051
+      ],
+      "first_sentence": "桥枕枕中截面负弯矩静载抗裂强度试验布置示意图",
+      "line_start": 327,
+      "parent_title": "轨枕静载抗裂强度试验应符合下列规定",
+      "parent_first_sentence": "轨枕静载抗裂强度试验应符合下列规定："
+    },
+    {
+      "clause_no": "5.11",
+      "node_type": "clause",
+      "title": "轨枕疲劳强度试验应符合下列规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "图2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7051,
+        7204
+      ],
+      "own_text_span": [
+        7051,
+        7180
+      ],
+      "first_sentence": "轨枕疲劳强度试验应符合下列规定：",
+      "line_start": 329,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "桥枕枕中截面负弯矩疲劳强度试验布置示意图",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.11",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7180,
+        7204
+      ],
+      "own_text_span": [
+        7180,
+        7204
+      ],
+      "first_sentence": "桥枕枕中截面负弯矩疲劳强度试验布置示意图",
+      "line_start": 339,
+      "parent_title": "轨枕疲劳强度试验应符合下列规定",
+      "parent_first_sentence": "轨枕疲劳强度试验应符合下列规定："
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        7204,
+        8554
+      ],
+      "own_text_span": [
+        7204,
+        7212
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 341,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "一般要求",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6",
+      "children": [
+        "6.1.1",
+        "6.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7212,
+        7282
+      ],
+      "own_text_span": [
+        7212,
+        7222
+      ],
+      "first_sentence": "一般要求",
+      "line_start": 343,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "6.1.1",
+      "node_type": "clause",
+      "title": "制造厂检验部门应对轨枕质量进行检验，检验合格的轨枕方可出厂",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7222,
+        7258
+      ],
+      "own_text_span": [
+        7222,
+        7258
+      ],
+      "first_sentence": "制造厂检验部门应对轨枕质量进行检验，检验合格的轨枕方可出厂",
+      "line_start": 345,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "6.1.2",
+      "node_type": "clause",
+      "title": "轨枕检验分为型式检验和出厂检验",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7258,
+        7282
+      ],
+      "own_text_span": [
+        7258,
+        7282
+      ],
+      "first_sentence": "轨枕检验分为型式检验和出厂检验。",
+      "line_start": 346,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "型式检验",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "6",
+      "children": [
+        "6.2.1",
+        "6.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7282,
+        7566
+      ],
+      "own_text_span": [
+        7282,
+        7292
+      ],
+      "first_sentence": "型式检验",
+      "line_start": 348,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "6.2.1",
+      "node_type": "clause",
+      "title": "有下列情况之一时，应进行型式检验",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7292,
+        7380
+      ],
+      "own_text_span": [
+        7292,
+        7380
+      ],
+      "first_sentence": "有下列情况之一时，应进行型式检验：",
+      "line_start": 350,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "6.2.2",
+      "node_type": "clause",
+      "title": "型式检验项目为轨枕外观质量和各部尺寸、混凝土抗压强度、混凝土弹性模量、混凝土抗冻等级、混凝土电通量、混凝土总碱含量、混凝土氯离子含量、混凝土三氧化硫含量、混凝土",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7380,
+        7566
+      ],
+      "own_text_span": [
+        7380,
+        7566
+      ],
+      "first_sentence": "型式检验项目为轨枕外观质量和各部尺寸、混凝土抗压强度、混凝土弹性模量、混凝土抗冻等级、混凝土电通量、混凝土总碱含量、混凝土氯离子含量、混凝土三氧化硫含量、混凝土氯离子扩散系数、扣件预埋件抗拔力（预留孔轨枕除外）、缺丝、表面裂纹以及轨枕静载抗",
+      "line_start": 355,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "出厂检验",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6",
+      "children": [
+        "6.3.1",
+        "6.3.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7566,
+        7750
+      ],
+      "own_text_span": [
+        7566,
+        7576
+      ],
+      "first_sentence": "出厂检验",
+      "line_start": 365,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "6.3.1",
+      "node_type": "clause",
+      "title": "出厂检验项目为外观质量和各部尺寸、缺丝、表面裂纹、混凝土抗压强度、混凝土弹性模量、扣件预理件抗拔力（预留孔轨枕除外）及静载抗裂强度",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7576,
+        7650
+      ],
+      "own_text_span": [
+        7576,
+        7650
+      ],
+      "first_sentence": "出厂检验项目为外观质量和各部尺寸、缺丝、表面裂纹、混凝土抗压强度、混凝土弹性模量、扣件预理件抗拔力（预留孔轨枕除外）及静载抗裂强度。",
+      "line_start": 367,
+      "parent_title": "出厂检验",
+      "parent_first_sentence": "出厂检验"
+    },
+    {
+      "clause_no": "6.3.2",
+      "node_type": "clause",
+      "title": "轨枕应按批检验，每批轨枕应为同一班次、同样材料和同种工艺制成的同一型号轨枕",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7650,
+        7750
+      ],
+      "own_text_span": [
+        7650,
+        7750
+      ],
+      "first_sentence": "轨枕应按批检验，每批轨枕应为同一班次、同样材料和同种工艺制成的同一型号轨枕。",
+      "line_start": 369,
+      "parent_title": "出厂检验",
+      "parent_first_sentence": "出厂检验"
+    },
+    {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "抽样及判别规则",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6",
+      "children": [
+        "6.4.1",
+        "6.4.2",
+        "6.4.3",
+        "6.4.4",
+        "6.4.5",
+        "6.4.6",
+        "6.4.7",
+        "6.4.8",
+        "6.4.9",
+        "6.4.10"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7750,
+        8554
+      ],
+      "own_text_span": [
+        7750,
+        7763
+      ],
+      "first_sentence": "抽样及判别规则",
+      "line_start": 372,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    {
+      "clause_no": "6.4.1",
+      "node_type": "clause",
+      "title": "每养护窑或每一长线台座检验1组混凝土脱模强度",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7763,
+        7793
+      ],
+      "own_text_span": [
+        7763,
+        7793
+      ],
+      "first_sentence": "每养护窑或每一长线台座检验1组混凝土脱模强度。",
+      "line_start": 374,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.2",
+      "node_type": "clause",
+      "title": "每批检验1 组 28 d混凝土抗压强度",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7793,
+        7820
+      ],
+      "own_text_span": [
+        7793,
+        7820
+      ],
+      "first_sentence": "每批检验1 组 28 d混凝土抗压强度。",
+      "line_start": 375,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.3",
+      "node_type": "clause",
+      "title": "每 10批检验1组混凝土脱模弹性模量和1组28 d弹性模量，",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7820,
+        7857
+      ],
+      "own_text_span": [
+        7820,
+        7857
+      ],
+      "first_sentence": "每 10批检验1组混凝土脱模弹性模量和1组28 d弹性模量，",
+      "line_start": 376,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.4",
+      "node_type": "clause",
+      "title": "扣件预埋件抗拔力的抽检数量为每批3根，每根轨枕仅检验1个预埋件，受检产品全部满足要求时，该项判为合格",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7857,
+        7916
+      ],
+      "own_text_span": [
+        7857,
+        7916
+      ],
+      "first_sentence": "扣件预埋件抗拔力的抽检数量为每批3根，每根轨枕仅检验1个预埋件，受检产品全部满足要求时，该项判为合格。",
+      "line_start": 377,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.5",
+      "node_type": "clause",
+      "title": "静载抗裂强度试验中，随机抽取3根外观及各部尺寸合格的轨枕（桥枕抽取5根)进行试验，每枕3个检验截面，应测试6个轨下截面正弯矩和3个枕中截面负弯矩",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7916,
+        8123
+      ],
+      "own_text_span": [
+        7916,
+        8123
+      ],
+      "first_sentence": "静载抗裂强度试验中，随机抽取3根外观及各部尺寸合格的轨枕（桥枕抽取5根)进行试验，每枕3个检验截面，应测试6个轨下截面正弯矩和3个枕中截面负弯矩。",
+      "line_start": 379,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.6",
+      "node_type": "clause",
+      "title": "疲劳强度试验中，随机抽取6根外观及各部尺寸合格的产品进行试验，每枕仅用于1个截面的试验，应测试3个轨下截面正弯矩和3个枕中截面负弯矩，全部受检截面符合要求时，该",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8123,
+        8217
+      ],
+      "own_text_span": [
+        8123,
+        8217
+      ],
+      "first_sentence": "疲劳强度试验中，随机抽取6根外观及各部尺寸合格的产品进行试验，每枕仅用于1个截面的试验，应测试3个轨下截面正弯矩和3个枕中截面负弯矩，全部受检截面符合要求时，该项判为合格。",
+      "line_start": 384,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.7",
+      "node_type": "clause",
+      "title": "各部尺寸及外观质量抽样数量见表2，A类项别单项项点数的合格率不小于95%,B类项别单项项点数的合格率不小于 90%,C类项别各单项合格项点数之和不小于C类总项点",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8217,
+        8319
+      ],
+      "own_text_span": [
+        8217,
+        8319
+      ],
+      "first_sentence": "各部尺寸及外观质量抽样数量见表2，A类项别单项项点数的合格率不小于95%,B类项别单项项点数的合格率不小于 90%,C类项别各单项合格项点数之和不小于C类总项点数的 90%时，判为合格。",
+      "line_start": 386,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.8",
+      "node_type": "clause",
+      "title": "缺丝或表面裂纹型式检验抽样数量为20根，出厂检验逐根检查",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8319,
+        8377
+      ],
+      "own_text_span": [
+        8319,
+        8377
+      ],
+      "first_sentence": "缺丝或表面裂纹型式检验抽样数量为20根，出厂检验逐根检查。",
+      "line_start": 389,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.9",
+      "node_type": "clause",
+      "title": "型式检验所有检验项均符合要求，型式检验判为合格",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8377,
+        8408
+      ],
+      "own_text_span": [
+        8377,
+        8408
+      ],
+      "first_sentence": "型式检验所有检验项均符合要求，型式检验判为合格。",
+      "line_start": 391,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "6.4.10",
+      "node_type": "clause",
+      "title": "允许工厂对该批轨枕逐根检验不合格项目",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8408,
+        8554
+      ],
+      "own_text_span": [
+        8408,
+        8554
+      ],
+      "first_sentence": "允许工厂对该批轨枕逐根检验不合格项目。",
+      "line_start": 392,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "标志及储运",
+      "page_start": 10,
+      "page_end": 12,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8554,
+        8964
+      ],
+      "own_text_span": [
+        8554,
+        8563
+      ],
+      "first_sentence": "标志及储运",
+      "line_start": 397,
+      "fixed_title": "标志及储运",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "轨枕顶面应有型号、模号、制造厂名和制造年份等永久性标志",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8563,
+        8595
+      ],
+      "own_text_span": [
+        8563,
+        8595
+      ],
+      "first_sentence": "轨枕顶面应有型号、模号、制造厂名和制造年份等永久性标志",
+      "line_start": 399,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "轨枕制造厂应对每批轨枕附有合格证明书",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8595,
+        8687
+      ],
+      "own_text_span": [
+        8595,
+        8687
+      ],
+      "first_sentence": "轨枕制造厂应对每批轨枕附有合格证明书。",
+      "line_start": 400,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "轨枕应按批存放，不合格的轨枕应单独存放<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8687,
+        8757
+      ],
+      "own_text_span": [
+        8687,
+        8757
+      ],
+      "first_sentence": "轨枕应按批存放，不合格的轨枕应单独存放<!-- page:",
+      "line_start": 408,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7",
+      "children": [
+        "图3",
+        "图3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8757,
+        8868
+      ],
+      "own_text_span": [
+        8757,
+        8851
+      ],
+      "first_sentence": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐。",
+      "line_start": 415,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8851,
+        8857
+      ],
+      "own_text_span": [
+        8851,
+        8857
+      ],
+      "first_sentence": "。",
+      "line_start": 417,
+      "parent_title": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐",
+      "parent_first_sentence": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐。"
+    },
+    {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "轨枕码垛示意图",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8857,
+        8868
+      ],
+      "own_text_span": [
+        8857,
+        8868
+      ],
+      "first_sentence": "轨枕码垛示意图",
+      "line_start": 419,
+      "parent_title": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐",
+      "parent_first_sentence": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐。"
+    },
+    {
+      "clause_no": "7.5",
+      "node_type": "clause",
+      "title": "轨枕装卸时应采用吊装工具，不应损伤轨枕",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8868,
+        8893
+      ],
+      "own_text_span": [
+        8868,
+        8893
+      ],
+      "first_sentence": "轨枕装卸时应采用吊装工具，不应损伤轨枕。",
+      "line_start": 421,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    {
+      "clause_no": "7.6",
+      "node_type": "clause",
+      "title": "轨枕运输时应满足相应的货物运输条件",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8893,
+        8964
+      ],
+      "own_text_span": [
+        8893,
+        8964
+      ],
+      "first_sentence": "轨枕运输时应满足相应的货物运输条件。",
+      "line_start": 422,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性附录）扣件预理件抗拔力试验方法A.1加载设备加载速率为 50 kN/min士10 kN/min,静态垂向最大加载能力宜为 150 kN",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8964,
+        9402
+      ],
+      "own_text_span": [
+        8964,
+        9402
+      ],
+      "first_sentence": "（规范性附录）扣件预理件抗拔力试验方法A.1加载设备加载速率为 50 kN/min士10 kN/min,静态垂向最大加载能力宜为 150 kN。",
+      "line_start": 431,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        890,
+        974
+      ],
+      "own_text_span": [
+        890,
+        974
+      ],
+      "first_sentence": "范围本标准规定了有诈轨道预应力混凝土枕的技术要求、检验方法、检验规则、标志及储运。",
+      "line_start": 70,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        974,
+        1176
+      ],
+      "own_text_span": [
+        974,
+        1176
+      ],
+      "first_sentence": "规范性引用文件件。",
+      "line_start": 75,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1176,
+        1466
+      ],
+      "own_text_span": [
+        1176,
+        1200
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 86,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "油肩shoulder with oil penetrating轨枕挡肩被油脂类物质渗入而造成的缺陷",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1200,
+        1256
+      ],
+      "own_text_span": [
+        1200,
+        1256
+      ],
+      "first_sentence": "油肩shoulder with oil penetrating轨枕挡肩被油脂类物质渗入而造成的缺陷。",
+      "line_start": 89,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "粉肩pulverulent shoulder轨枕挡肩部位由于漏浆引起的松散现象",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1256,
+        1301
+      ],
+      "own_text_span": [
+        1256,
+        1301
+      ],
+      "first_sentence": "粉肩pulverulent shoulder轨枕挡肩部位由于漏浆引起的松散现象",
+      "line_start": 92,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.3": {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "磕肩bumped shoulder轨枕挡肩部位被磕碰造成的缺陷",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1301,
+        1339
+      ],
+      "own_text_span": [
+        1301,
+        1339
+      ],
+      "first_sentence": "磕肩bumped shoulder轨枕挡肩部位被磕碰造成的缺陷。",
+      "line_start": 95,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.4": {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "露筋exposed reinforced steel轨枕内部钢筋应被混凝土包裹而未包裹外露的现象",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1339,
+        1394
+      ],
+      "own_text_span": [
+        1339,
+        1394
+      ],
+      "first_sentence": "露筋exposed reinforced steel轨枕内部钢筋应被混凝土包裹而未包裹外露的现象。",
+      "line_start": 98,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.5": {
+      "clause_no": "3.5",
+      "node_type": "clause",
+      "title": "电容枕sleeper that have capacitor' s mounting groove具有轨道电路电容器安装槽的轨枕",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1394,
+        1466
+      ],
+      "own_text_span": [
+        1394,
+        1466
+      ],
+      "first_sentence": "电容枕sleeper that have capacitor' s mounting groove具有轨道电路电容器安装槽的轨枕。",
+      "line_start": 101,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "技术要求",
+      "page_start": 4,
+      "page_end": 8,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1466,
+        6310
+      ],
+      "own_text_span": [
+        1466,
+        1474
+      ],
+      "first_sentence": "技术要求",
+      "line_start": 105,
+      "fixed_title": "技术要求",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "4.1": {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "材料",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "4",
+      "children": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.1.6",
+        "4.1.7",
+        "4.1.8"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1474,
+        2185
+      ],
+      "own_text_span": [
+        1474,
+        1481
+      ],
+      "first_sentence": "材料",
+      "line_start": 107,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "4.1.1": {
+      "clause_no": "4.1.1",
+      "node_type": "clause",
+      "title": "水泥应选用硅酸盐水泥或普通硅酸盐水泥",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1481,
+        1629
+      ],
+      "own_text_span": [
+        1481,
+        1629
+      ],
+      "first_sentence": "水泥应选用硅酸盐水泥或普通硅酸盐水泥。",
+      "line_start": 108,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.2": {
+      "clause_no": "4.1.2",
+      "node_type": "clause",
+      "title": "骨料应符合下列规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1629,
+        1878
+      ],
+      "own_text_span": [
+        1629,
+        1878
+      ],
+      "first_sentence": "骨料应符合下列规定：",
+      "line_start": 116,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.3": {
+      "clause_no": "4.1.3",
+      "node_type": "clause",
+      "title": "拌和水应符合 TB/T 3275 的相关规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1878,
+        1908
+      ],
+      "own_text_span": [
+        1878,
+        1908
+      ],
+      "first_sentence": "拌和水应符合 TB/T 3275 的相关规定。",
+      "line_start": 125,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.4": {
+      "clause_no": "4.1.4",
+      "node_type": "clause",
+      "title": "减水剂应符合 TB/T 3275 的相关规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1908,
+        1938
+      ],
+      "own_text_span": [
+        1908,
+        1938
+      ],
+      "first_sentence": "减水剂应符合 TB/T 3275 的相关规定。",
+      "line_start": 126,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.5": {
+      "clause_no": "4.1.5",
+      "node_type": "clause",
+      "title": "矿物掺和料应符合 TB/T 3275 的相关规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1938,
+        1970
+      ],
+      "own_text_span": [
+        1938,
+        1970
+      ],
+      "first_sentence": "矿物掺和料应符合 TB/T 3275 的相关规定。",
+      "line_start": 127,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.6": {
+      "clause_no": "4.1.6",
+      "node_type": "clause",
+      "title": "钢材应符合下列规定",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        1970,
+        2136
+      ],
+      "own_text_span": [
+        1970,
+        2136
+      ],
+      "first_sentence": "钢材应符合下列规定：",
+      "line_start": 128,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.7": {
+      "clause_no": "4.1.7",
+      "node_type": "clause",
+      "title": "扣件预埋件（包括预埋套管和预埋铁座)应符合相关技术要求",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2136,
+        2171
+      ],
+      "own_text_span": [
+        2136,
+        2171
+      ],
+      "first_sentence": "扣件预埋件（包括预埋套管和预埋铁座)应符合相关技术要求。",
+      "line_start": 133,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.1.8": {
+      "clause_no": "4.1.8",
+      "node_type": "clause",
+      "title": "厂检验报告单",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2171,
+        2185
+      ],
+      "own_text_span": [
+        2171,
+        2185
+      ],
+      "first_sentence": "厂检验报告单。",
+      "line_start": 134,
+      "parent_title": "材料",
+      "parent_first_sentence": "材料"
+    },
+    "4.2": {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "制造",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4",
+      "children": [
+        "4.2.1",
+        "4.2.2",
+        "4.2.3",
+        "4.2.4",
+        "4.2.5",
+        "4.2.6",
+        "4.2.7"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2185,
+        3182
+      ],
+      "own_text_span": [
+        2185,
+        2193
+      ],
+      "first_sentence": "制造",
+      "line_start": 136,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "4.2.1": {
+      "clause_no": "4.2.1",
+      "node_type": "clause",
+      "title": "预应力钢丝应采用自动张拉设备进行张拉",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2193,
+        2269
+      ],
+      "own_text_span": [
+        2193,
+        2269
+      ],
+      "first_sentence": "预应力钢丝应采用自动张拉设备进行张拉。",
+      "line_start": 138,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "4.2.2": {
+      "clause_no": "4.2.2",
+      "node_type": "clause",
+      "title": "预应力钢筋下料、编组及张拉时应保证各预应力钢丝受力均匀",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2269,
+        2398
+      ],
+      "own_text_span": [
+        2269,
+        2398
+      ],
+      "first_sentence": "预应力钢筋下料、编组及张拉时应保证各预应力钢丝受力均匀。",
+      "line_start": 140,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "4.2.3": {
+      "clause_no": "4.2.3",
+      "node_type": "clause",
+      "title": "预应力钢丝张拉应按照",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2398,
+        2445
+      ],
+      "own_text_span": [
+        2398,
+        2445
+      ],
+      "first_sentence": "预应力钢丝张拉应按照:",
+      "line_start": 143,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "4.2.4": {
+      "clause_no": "4.2.4",
+      "node_type": "clause",
+      "title": "混凝土配合比应由工厂试验确定,混凝土胶凝材料用量不应大于 500 kg/m²",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2445,
+        2565
+      ],
+      "own_text_span": [
+        2445,
+        2565
+      ],
+      "first_sentence": "混凝土配合比应由工厂试验确定,混凝土胶凝材料用量不应大于 500 kg/m²。",
+      "line_start": 144,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "4.2.5": {
+      "clause_no": "4.2.5",
+      "node_type": "clause",
+      "title": "轨枕养护应符合下列规定",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [
+        "表１"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        2565,
+        3008
+      ],
+      "own_text_span": [
+        2565,
+        2880
+      ],
+      "first_sentence": "轨枕养护应符合下列规定：",
+      "line_start": 147,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "表１": {
+      "clause_no": "表１",
+      "node_type": "table",
+      "title": "枕芯混凝土养护温度三氧化硫含量α养护温度a<2.0%0.09>a=3.0%≤55℃2.0%<a<3.0%线性插值b)轨枕采用自然养护时，应在成型后立即覆盖混凝土",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        2880,
+        3008
+      ],
+      "own_text_span": [
+        2880,
+        3008
+      ],
+      "first_sentence": "枕芯混凝土养护温度三氧化硫含量α养护温度a<2.0%0.09>a=3.0%≤55℃2.0%<a<3.0%线性插值b)轨枕采用自然养护时，应在成型后立即覆盖混凝土保湿材料。",
+      "line_start": 162,
+      "parent_title": "轨枕养护应符合下列规定",
+      "parent_first_sentence": "轨枕养护应符合下列规定："
+    },
+    "4.2.6": {
+      "clause_no": "4.2.6",
+      "node_type": "clause",
+      "title": "施加预应力时,混凝土脱模强度不应低于 45 MPa,脱模弹性模量不应低于 3.35X104 MPa",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3008,
+        3117
+      ],
+      "own_text_span": [
+        3008,
+        3117
+      ],
+      "first_sentence": "施加预应力时,混凝土脱模强度不应低于 45 MPa,脱模弹性模量不应低于 3.35X104 MPa;",
+      "line_start": 170,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "4.2.7": {
+      "clause_no": "4.2.7",
+      "node_type": "clause",
+      "title": "轨枕脱模后,应继续保湿养护3d以上",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "4.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3117,
+        3182
+      ],
+      "own_text_span": [
+        3117,
+        3182
+      ],
+      "first_sentence": "轨枕脱模后,应继续保湿养护3d以上。",
+      "line_start": 172,
+      "parent_title": "制造",
+      "parent_first_sentence": "制造"
+    },
+    "4.3": {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "质量",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "4",
+      "children": [
+        "4.3.1",
+        "4.3.2",
+        "4.3.3",
+        "4.3.4",
+        "4.3.5",
+        "4.3.6",
+        "4.3.7",
+        "4.3.8",
+        "4.3.9"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3182,
+        6310
+      ],
+      "own_text_span": [
+        3182,
+        3189
+      ],
+      "first_sentence": "质量",
+      "line_start": 174,
+      "parent_title": "技术要求",
+      "parent_first_sentence": "技术要求"
+    },
+    "4.3.1": {
+      "clause_no": "4.3.1",
+      "node_type": "clause",
+      "title": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定",
+      "page_start": 6,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [
+        "表2(续)"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3189,
+        5931
+      ],
+      "own_text_span": [
+        3189,
+        4255
+      ],
+      "first_sentence": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定。",
+      "line_start": 175,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "表2(续)": {
+      "clause_no": "表2(续)",
+      "node_type": "table",
+      "title": "(续)检验数量极限偏差或要求检验检验项目出厂速度小于或等速度大于型式项别检验于 200 km/h200 km/h检验(每批)| 6 | 上下排最外侧预应力钢丝之",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "4.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4255,
+        5931
+      ],
+      "own_text_span": [
+        4255,
+        5931
+      ],
+      "first_sentence": "(续)检验数量极限偏差或要求检验检验项目出厂速度小于或等速度大于型式项别检验于 200 km/h200 km/h检验(每批)| 6 | 上下排最外侧预应力钢丝之间距离/mm |  |  |  |  | ±2 |  | 20 | 10 ||-",
+      "line_start": 216,
+      "parent_title": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定",
+      "parent_first_sentence": "轨枕型式尺寸应符合设计要求，其各部尺寸偏差和外观质量应符合表2的规定。"
+    },
+    "4.3.2": {
+      "clause_no": "4.3.2",
+      "node_type": "clause",
+      "title": "混凝土强度等级不应低于 C 60,混凝土 28 d 弹性模量不应低于 3.60X104 MPa",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5931,
+        5986
+      ],
+      "own_text_span": [
+        5931,
+        5986
+      ],
+      "first_sentence": "混凝土强度等级不应低于 C 60,混凝土 28 d 弹性模量不应低于 3.60X104 MPa。",
+      "line_start": 281,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.3": {
+      "clause_no": "4.3.3",
+      "node_type": "clause",
+      "title": "混凝土的抗冻等级应满足F 300 的要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5986,
+        6014
+      ],
+      "own_text_span": [
+        5986,
+        6014
+      ],
+      "first_sentence": "混凝土的抗冻等级应满足F 300 的要求。",
+      "line_start": 282,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.4": {
+      "clause_no": "4.3.4",
+      "node_type": "clause",
+      "title": "混凝土电通量应小于 1 200 C",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6014,
+        6039
+      ],
+      "own_text_span": [
+        6014,
+        6039
+      ],
+      "first_sentence": "混凝土电通量应小于 1 200 C。",
+      "line_start": 283,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.5": {
+      "clause_no": "4.3.5",
+      "node_type": "clause",
+      "title": "",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6039,
+        6045
+      ],
+      "own_text_span": [
+        6039,
+        6045
+      ],
+      "first_sentence": "",
+      "line_start": 284,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.6": {
+      "clause_no": "4.3.6",
+      "node_type": "clause",
+      "title": "混凝土内总碱含量不应大于3.5kg/m²",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6045,
+        6170
+      ],
+      "own_text_span": [
+        6045,
+        6170
+      ],
+      "first_sentence": "混凝土内总碱含量不应大于3.5kg/m²。",
+      "line_start": 285,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.7": {
+      "clause_no": "4.3.7",
+      "node_type": "clause",
+      "title": "轨枕的静载抗裂强度、疲劳强度和破坏强度应符合设计要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6170,
+        6221
+      ],
+      "own_text_span": [
+        6170,
+        6221
+      ],
+      "first_sentence": "轨枕的静载抗裂强度、疲劳强度和破坏强度应符合设计要求。",
+      "line_start": 288,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.8": {
+      "clause_no": "4.3.8",
+      "node_type": "clause",
+      "title": "扣件预埋件抗拔力应满足设计要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6221,
+        6279
+      ],
+      "own_text_span": [
+        6221,
+        6279
+      ],
+      "first_sentence": "扣件预埋件抗拔力应满足设计要求。",
+      "line_start": 290,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "4.3.9": {
+      "clause_no": "4.3.9",
+      "node_type": "clause",
+      "title": "轨枕不应缺丝，表面不应有收缩或受力产生的裂纹",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "4.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6279,
+        6310
+      ],
+      "own_text_span": [
+        6279,
+        6310
+      ],
+      "first_sentence": "轨枕不应缺丝，表面不应有收缩或受力产生的裂纹。",
+      "line_start": 292,
+      "parent_title": "质量",
+      "parent_first_sentence": "质量"
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "检验方法",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10",
+        "5.11"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        6310,
+        7204
+      ],
+      "own_text_span": [
+        6310,
+        6317
+      ],
+      "first_sentence": "检验方法",
+      "line_start": 294,
+      "fixed_title": "检验方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "轨枕脱模前，混凝土试件应与轨枕相同条件成型和养护",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6317,
+        6382
+      ],
+      "own_text_span": [
+        6317,
+        6382
+      ],
+      "first_sentence": "轨枕脱模前，混凝土试件应与轨枕相同条件成型和养护；",
+      "line_start": 296,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "混凝土拌合物性能试验按 TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6382,
+        6415
+      ],
+      "own_text_span": [
+        6382,
+        6415
+      ],
+      "first_sentence": "混凝土拌合物性能试验按 TB/T 3275 的规定进行。",
+      "line_start": 298,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.3": {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "混凝土抗压强度试验按TB/T 3275中立方体试件试验方法进行，,28 d混凝土强度按TB10425方法评定",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6415,
+        6476
+      ],
+      "own_text_span": [
+        6415,
+        6476
+      ],
+      "first_sentence": "混凝土抗压强度试验按TB/T 3275中立方体试件试验方法进行，,28 d混凝土强度按TB10425方法评定。",
+      "line_start": 299,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.4": {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "混凝土弹性模量试验按TB/T 3275 中棱柱体试件试验方法进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6476,
+        6514
+      ],
+      "own_text_span": [
+        6476,
+        6514
+      ],
+      "first_sentence": "混凝土弹性模量试验按TB/T 3275 中棱柱体试件试验方法进行。",
+      "line_start": 301,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.5": {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "混凝土抗冻等级试验按 TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6514,
+        6546
+      ],
+      "own_text_span": [
+        6514,
+        6546
+      ],
+      "first_sentence": "混凝土抗冻等级试验按 TB/T 3275 的规定进行。",
+      "line_start": 302,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.6": {
+      "clause_no": "5.6",
+      "node_type": "clause",
+      "title": "混凝土电通量试验按 TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6546,
+        6577
+      ],
+      "own_text_span": [
+        6546,
+        6577
+      ],
+      "first_sentence": "混凝土电通量试验按 TB/T 3275 的规定进行。",
+      "line_start": 303,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.7": {
+      "clause_no": "5.7",
+      "node_type": "clause",
+      "title": "混凝土氯离子扩散系数试验按TB/T 3275 的规定进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6577,
+        6611
+      ],
+      "own_text_span": [
+        6577,
+        6611
+      ],
+      "first_sentence": "混凝土氯离子扩散系数试验按TB/T 3275 的规定进行。",
+      "line_start": 304,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.8": {
+      "clause_no": "5.8",
+      "node_type": "clause",
+      "title": "混凝土总碱含量、氯离子含量、三氧化硫含量按TB/T 3275 的规定进行换算",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6611,
+        6655
+      ],
+      "own_text_span": [
+        6611,
+        6655
+      ],
+      "first_sentence": "混凝土总碱含量、氯离子含量、三氧化硫含量按TB/T 3275 的规定进行换算。",
+      "line_start": 305,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.9": {
+      "clause_no": "5.9",
+      "node_type": "clause",
+      "title": "扣件预理件抗拔力试验按附录A的方法进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6655,
+        6680
+      ],
+      "own_text_span": [
+        6655,
+        6680
+      ],
+      "first_sentence": "扣件预理件抗拔力试验按附录A的方法进行。",
+      "line_start": 306,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "5.10": {
+      "clause_no": "5.10",
+      "node_type": "clause",
+      "title": "轨枕静载抗裂强度试验应符合下列规定",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "图1"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6680,
+        7051
+      ],
+      "own_text_span": [
+        6680,
+        7025
+      ],
+      "first_sentence": "轨枕静载抗裂强度试验应符合下列规定：",
+      "line_start": 307,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "图1": {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "桥枕枕中截面负弯矩静载抗裂强度试验布置示意图",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.10",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7025,
+        7051
+      ],
+      "own_text_span": [
+        7025,
+        7051
+      ],
+      "first_sentence": "桥枕枕中截面负弯矩静载抗裂强度试验布置示意图",
+      "line_start": 327,
+      "parent_title": "轨枕静载抗裂强度试验应符合下列规定",
+      "parent_first_sentence": "轨枕静载抗裂强度试验应符合下列规定："
+    },
+    "5.11": {
+      "clause_no": "5.11",
+      "node_type": "clause",
+      "title": "轨枕疲劳强度试验应符合下列规定",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5",
+      "children": [
+        "图2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7051,
+        7204
+      ],
+      "own_text_span": [
+        7051,
+        7180
+      ],
+      "first_sentence": "轨枕疲劳强度试验应符合下列规定：",
+      "line_start": 329,
+      "parent_title": "检验方法",
+      "parent_first_sentence": "检验方法"
+    },
+    "图2": {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "桥枕枕中截面负弯矩疲劳强度试验布置示意图",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "5.11",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7180,
+        7204
+      ],
+      "own_text_span": [
+        7180,
+        7204
+      ],
+      "first_sentence": "桥枕枕中截面负弯矩疲劳强度试验布置示意图",
+      "line_start": 339,
+      "parent_title": "轨枕疲劳强度试验应符合下列规定",
+      "parent_first_sentence": "轨枕疲劳强度试验应符合下列规定："
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "检验规则",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        7204,
+        8554
+      ],
+      "own_text_span": [
+        7204,
+        7212
+      ],
+      "first_sentence": "检验规则",
+      "line_start": 341,
+      "fixed_title": "检验规则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "一般要求",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6",
+      "children": [
+        "6.1.1",
+        "6.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7212,
+        7282
+      ],
+      "own_text_span": [
+        7212,
+        7222
+      ],
+      "first_sentence": "一般要求",
+      "line_start": 343,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "6.1.1": {
+      "clause_no": "6.1.1",
+      "node_type": "clause",
+      "title": "制造厂检验部门应对轨枕质量进行检验，检验合格的轨枕方可出厂",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7222,
+        7258
+      ],
+      "own_text_span": [
+        7222,
+        7258
+      ],
+      "first_sentence": "制造厂检验部门应对轨枕质量进行检验，检验合格的轨枕方可出厂",
+      "line_start": 345,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "6.1.2": {
+      "clause_no": "6.1.2",
+      "node_type": "clause",
+      "title": "轨枕检验分为型式检验和出厂检验",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7258,
+        7282
+      ],
+      "own_text_span": [
+        7258,
+        7282
+      ],
+      "first_sentence": "轨枕检验分为型式检验和出厂检验。",
+      "line_start": 346,
+      "parent_title": "一般要求",
+      "parent_first_sentence": "一般要求"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "型式检验",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "6",
+      "children": [
+        "6.2.1",
+        "6.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7282,
+        7566
+      ],
+      "own_text_span": [
+        7282,
+        7292
+      ],
+      "first_sentence": "型式检验",
+      "line_start": 348,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "6.2.1": {
+      "clause_no": "6.2.1",
+      "node_type": "clause",
+      "title": "有下列情况之一时，应进行型式检验",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7292,
+        7380
+      ],
+      "own_text_span": [
+        7292,
+        7380
+      ],
+      "first_sentence": "有下列情况之一时，应进行型式检验：",
+      "line_start": 350,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "6.2.2": {
+      "clause_no": "6.2.2",
+      "node_type": "clause",
+      "title": "型式检验项目为轨枕外观质量和各部尺寸、混凝土抗压强度、混凝土弹性模量、混凝土抗冻等级、混凝土电通量、混凝土总碱含量、混凝土氯离子含量、混凝土三氧化硫含量、混凝土",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "6.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7380,
+        7566
+      ],
+      "own_text_span": [
+        7380,
+        7566
+      ],
+      "first_sentence": "型式检验项目为轨枕外观质量和各部尺寸、混凝土抗压强度、混凝土弹性模量、混凝土抗冻等级、混凝土电通量、混凝土总碱含量、混凝土氯离子含量、混凝土三氧化硫含量、混凝土氯离子扩散系数、扣件预埋件抗拔力（预留孔轨枕除外）、缺丝、表面裂纹以及轨枕静载抗",
+      "line_start": 355,
+      "parent_title": "型式检验",
+      "parent_first_sentence": "型式检验"
+    },
+    "6.3": {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "出厂检验",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6",
+      "children": [
+        "6.3.1",
+        "6.3.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7566,
+        7750
+      ],
+      "own_text_span": [
+        7566,
+        7576
+      ],
+      "first_sentence": "出厂检验",
+      "line_start": 365,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "6.3.1": {
+      "clause_no": "6.3.1",
+      "node_type": "clause",
+      "title": "出厂检验项目为外观质量和各部尺寸、缺丝、表面裂纹、混凝土抗压强度、混凝土弹性模量、扣件预理件抗拔力（预留孔轨枕除外）及静载抗裂强度",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7576,
+        7650
+      ],
+      "own_text_span": [
+        7576,
+        7650
+      ],
+      "first_sentence": "出厂检验项目为外观质量和各部尺寸、缺丝、表面裂纹、混凝土抗压强度、混凝土弹性模量、扣件预理件抗拔力（预留孔轨枕除外）及静载抗裂强度。",
+      "line_start": 367,
+      "parent_title": "出厂检验",
+      "parent_first_sentence": "出厂检验"
+    },
+    "6.3.2": {
+      "clause_no": "6.3.2",
+      "node_type": "clause",
+      "title": "轨枕应按批检验，每批轨枕应为同一班次、同样材料和同种工艺制成的同一型号轨枕",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7650,
+        7750
+      ],
+      "own_text_span": [
+        7650,
+        7750
+      ],
+      "first_sentence": "轨枕应按批检验，每批轨枕应为同一班次、同样材料和同种工艺制成的同一型号轨枕。",
+      "line_start": 369,
+      "parent_title": "出厂检验",
+      "parent_first_sentence": "出厂检验"
+    },
+    "6.4": {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "抽样及判别规则",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6",
+      "children": [
+        "6.4.1",
+        "6.4.2",
+        "6.4.3",
+        "6.4.4",
+        "6.4.5",
+        "6.4.6",
+        "6.4.7",
+        "6.4.8",
+        "6.4.9",
+        "6.4.10"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7750,
+        8554
+      ],
+      "own_text_span": [
+        7750,
+        7763
+      ],
+      "first_sentence": "抽样及判别规则",
+      "line_start": 372,
+      "parent_title": "检验规则",
+      "parent_first_sentence": "检验规则"
+    },
+    "6.4.1": {
+      "clause_no": "6.4.1",
+      "node_type": "clause",
+      "title": "每养护窑或每一长线台座检验1组混凝土脱模强度",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7763,
+        7793
+      ],
+      "own_text_span": [
+        7763,
+        7793
+      ],
+      "first_sentence": "每养护窑或每一长线台座检验1组混凝土脱模强度。",
+      "line_start": 374,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.2": {
+      "clause_no": "6.4.2",
+      "node_type": "clause",
+      "title": "每批检验1 组 28 d混凝土抗压强度",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7793,
+        7820
+      ],
+      "own_text_span": [
+        7793,
+        7820
+      ],
+      "first_sentence": "每批检验1 组 28 d混凝土抗压强度。",
+      "line_start": 375,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.3": {
+      "clause_no": "6.4.3",
+      "node_type": "clause",
+      "title": "每 10批检验1组混凝土脱模弹性模量和1组28 d弹性模量，",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7820,
+        7857
+      ],
+      "own_text_span": [
+        7820,
+        7857
+      ],
+      "first_sentence": "每 10批检验1组混凝土脱模弹性模量和1组28 d弹性模量，",
+      "line_start": 376,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.4": {
+      "clause_no": "6.4.4",
+      "node_type": "clause",
+      "title": "扣件预埋件抗拔力的抽检数量为每批3根，每根轨枕仅检验1个预埋件，受检产品全部满足要求时，该项判为合格",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7857,
+        7916
+      ],
+      "own_text_span": [
+        7857,
+        7916
+      ],
+      "first_sentence": "扣件预埋件抗拔力的抽检数量为每批3根，每根轨枕仅检验1个预埋件，受检产品全部满足要求时，该项判为合格。",
+      "line_start": 377,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.5": {
+      "clause_no": "6.4.5",
+      "node_type": "clause",
+      "title": "静载抗裂强度试验中，随机抽取3根外观及各部尺寸合格的轨枕（桥枕抽取5根)进行试验，每枕3个检验截面，应测试6个轨下截面正弯矩和3个枕中截面负弯矩",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7916,
+        8123
+      ],
+      "own_text_span": [
+        7916,
+        8123
+      ],
+      "first_sentence": "静载抗裂强度试验中，随机抽取3根外观及各部尺寸合格的轨枕（桥枕抽取5根)进行试验，每枕3个检验截面，应测试6个轨下截面正弯矩和3个枕中截面负弯矩。",
+      "line_start": 379,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.6": {
+      "clause_no": "6.4.6",
+      "node_type": "clause",
+      "title": "疲劳强度试验中，随机抽取6根外观及各部尺寸合格的产品进行试验，每枕仅用于1个截面的试验，应测试3个轨下截面正弯矩和3个枕中截面负弯矩，全部受检截面符合要求时，该",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8123,
+        8217
+      ],
+      "own_text_span": [
+        8123,
+        8217
+      ],
+      "first_sentence": "疲劳强度试验中，随机抽取6根外观及各部尺寸合格的产品进行试验，每枕仅用于1个截面的试验，应测试3个轨下截面正弯矩和3个枕中截面负弯矩，全部受检截面符合要求时，该项判为合格。",
+      "line_start": 384,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.7": {
+      "clause_no": "6.4.7",
+      "node_type": "clause",
+      "title": "各部尺寸及外观质量抽样数量见表2，A类项别单项项点数的合格率不小于95%,B类项别单项项点数的合格率不小于 90%,C类项别各单项合格项点数之和不小于C类总项点",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8217,
+        8319
+      ],
+      "own_text_span": [
+        8217,
+        8319
+      ],
+      "first_sentence": "各部尺寸及外观质量抽样数量见表2，A类项别单项项点数的合格率不小于95%,B类项别单项项点数的合格率不小于 90%,C类项别各单项合格项点数之和不小于C类总项点数的 90%时，判为合格。",
+      "line_start": 386,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.8": {
+      "clause_no": "6.4.8",
+      "node_type": "clause",
+      "title": "缺丝或表面裂纹型式检验抽样数量为20根，出厂检验逐根检查",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8319,
+        8377
+      ],
+      "own_text_span": [
+        8319,
+        8377
+      ],
+      "first_sentence": "缺丝或表面裂纹型式检验抽样数量为20根，出厂检验逐根检查。",
+      "line_start": 389,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.9": {
+      "clause_no": "6.4.9",
+      "node_type": "clause",
+      "title": "型式检验所有检验项均符合要求，型式检验判为合格",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8377,
+        8408
+      ],
+      "own_text_span": [
+        8377,
+        8408
+      ],
+      "first_sentence": "型式检验所有检验项均符合要求，型式检验判为合格。",
+      "line_start": 391,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "6.4.10": {
+      "clause_no": "6.4.10",
+      "node_type": "clause",
+      "title": "允许工厂对该批轨枕逐根检验不合格项目",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "6.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8408,
+        8554
+      ],
+      "own_text_span": [
+        8408,
+        8554
+      ],
+      "first_sentence": "允许工厂对该批轨枕逐根检验不合格项目。",
+      "line_start": 392,
+      "parent_title": "抽样及判别规则",
+      "parent_first_sentence": "抽样及判别规则"
+    },
+    "7": {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "标志及储运",
+      "page_start": 10,
+      "page_end": 12,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5",
+        "7.6"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8554,
+        8964
+      ],
+      "own_text_span": [
+        8554,
+        8563
+      ],
+      "first_sentence": "标志及储运",
+      "line_start": 397,
+      "fixed_title": "标志及储运",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "7.1": {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "轨枕顶面应有型号、模号、制造厂名和制造年份等永久性标志",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8563,
+        8595
+      ],
+      "own_text_span": [
+        8563,
+        8595
+      ],
+      "first_sentence": "轨枕顶面应有型号、模号、制造厂名和制造年份等永久性标志",
+      "line_start": 399,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    "7.2": {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "轨枕制造厂应对每批轨枕附有合格证明书",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8595,
+        8687
+      ],
+      "own_text_span": [
+        8595,
+        8687
+      ],
+      "first_sentence": "轨枕制造厂应对每批轨枕附有合格证明书。",
+      "line_start": 400,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    "7.3": {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "轨枕应按批存放，不合格的轨枕应单独存放<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8687,
+        8757
+      ],
+      "own_text_span": [
+        8687,
+        8757
+      ],
+      "first_sentence": "轨枕应按批存放，不合格的轨枕应单独存放<!-- page:",
+      "line_start": 408,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    "7.4": {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7",
+      "children": [
+        "图3",
+        "图3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8757,
+        8868
+      ],
+      "own_text_span": [
+        8757,
+        8851
+      ],
+      "first_sentence": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐。",
+      "line_start": 415,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    "图3": {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8851,
+        8857
+      ],
+      "own_text_span": [
+        8851,
+        8857
+      ],
+      "first_sentence": "。",
+      "line_start": 417,
+      "parent_title": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐",
+      "parent_first_sentence": "轨枕存放和运输中应按水平层次（枕底向下)放置，层间应设置承垫物，各层轨枕间留有一定的空隙，承垫物应上下对齐。"
+    },
+    "7.5": {
+      "clause_no": "7.5",
+      "node_type": "clause",
+      "title": "轨枕装卸时应采用吊装工具，不应损伤轨枕",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8868,
+        8893
+      ],
+      "own_text_span": [
+        8868,
+        8893
+      ],
+      "first_sentence": "轨枕装卸时应采用吊装工具，不应损伤轨枕。",
+      "line_start": 421,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    "7.6": {
+      "clause_no": "7.6",
+      "node_type": "clause",
+      "title": "轨枕运输时应满足相应的货物运输条件",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8893,
+        8964
+      ],
+      "own_text_span": [
+        8893,
+        8964
+      ],
+      "first_sentence": "轨枕运输时应满足相应的货物运输条件。",
+      "line_start": 422,
+      "parent_title": "标志及储运",
+      "parent_first_sentence": "标志及储运"
+    },
+    "附录A": {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性附录）扣件预理件抗拔力试验方法A.1加载设备加载速率为 50 kN/min士10 kN/min,静态垂向最大加载能力宜为 150 kN",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        8964,
+        9402
+      ],
+      "own_text_span": [
+        8964,
+        9402
+      ],
+      "first_sentence": "（规范性附录）扣件预理件抗拔力试验方法A.1加载设备加载速率为 50 kN/min士10 kN/min,静态垂向最大加载能力宜为 150 kN。",
+      "line_start": 431,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    }
+  }
+}

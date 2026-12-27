@@ -1,0 +1,1401 @@
+[
+  {
+    "standard_no": "GB 146.1-2020",
+    "aliases": [
+      "GB 146.1",
+      "GB146.1",
+      "GB/T 146.1"
+    ],
+    "title": "标准轨距铁路限界 第1部分：机车车辆限界",
+    "doc_kind": "强制性国家标准",
+    "status": "现行",
+    "implement_date": "2021-05-01",
+    "replaces": "GB 146.1-1983",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37FF930259D466E59FBC34A37670EB14",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。",
+    "cover": {
+      "title_zh": "标准轨距铁路限界 第1部分：机车车辆限界",
+      "title_en": "Gauge for standard gauge railways—Part 1: Rolling stock gauge",
+      "ics": [
+        "45.060.01"
+      ],
+      "ics_raw": "45.060.01",
+      "publish_date": "2020-10-11",
+      "implement_date": "2021-05-01",
+      "replaces": "GB 146.1—1983",
+      "replaces_normalized": "GB 146.1-1983",
+      "issuers": [
+        "国家市场监督管理总局",
+        "国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB 146.2-2020",
+    "aliases": [
+      "GB 146.2",
+      "GB146.2",
+      "GB/T 146.2"
+    ],
+    "title": "标准轨距铁路限界 第2部分：建筑限界",
+    "doc_kind": "强制性国家标准",
+    "status": "现行",
+    "implement_date": "2021-05-01",
+    "replaces": "GB 146.2-1983",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=711BC73069EA4C343DBE84865646446D",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。",
+    "cover": {
+      "title_zh": "标准轨距铁路限界 第2部分：建筑限界",
+      "title_en": "Gauge for standard gauge railways—Part 2: Structure gauge",
+      "ics": [
+        "93.100"
+      ],
+      "ics_raw": "93.100",
+      "publish_date": "2020-10-11",
+      "implement_date": "2021-05-01",
+      "replaces": "GB 146.2—1983",
+      "replaces_normalized": "GB 146.2-1983",
+      "issuers": [
+        "国家市场监督管理总局",
+        "国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB/T 16904.1-2006",
+    "aliases": [
+      "GB/T 16904.1",
+      "GB/T16904.1",
+      "GB 16904.1"
+    ],
+    "title": "标准轨距铁路机车车辆限界检查 第1部分：检查方法",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2007-05-01",
+    "replaces": "GB/T 16904.1-1997",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB374D81AA44BD648282FCE6E81550F7",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。",
+    "cover": {
+      "title_zh": "标准轨距铁路机车车辆限界检查 第1部分：检查方法",
+      "title_en": "Checking of rolling stock clearance for standard gauge railways—Part 1: Methods for inspecting",
+      "ics": [
+        "45.060.01"
+      ],
+      "ics_raw": "45.060.01",
+      "publish_date": "2006-12-14",
+      "implement_date": "2007-05-01",
+      "replaces": "GB/T 16904.1—1997",
+      "replaces_normalized": "GB/T 16904.1-1997",
+      "issuers": [
+        "中华人民共和国国家质量监督检验检疫总局",
+        "中国国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB/T 16904.2-2025",
+    "aliases": [
+      "GB/T 16904.2",
+      "GB/T16904.2",
+      "GB 16904.2"
+    ],
+    "title": "标准轨距铁路机车车辆限界检查 第2部分：检查装置",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2026-07-01",
+    "replaces": "GB/T 16904.2-2006",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=912ABAB1A6EAFD84AAEC431A3ED3F141",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。 旧语料未区分该标准为 2025 版；2006 版已被代替。",
+    "cover": {
+      "title_zh": "标准轨距铁路机车车辆限界检查 第2部分：检查装置",
+      "title_en": "Checking of rolling stock clearance for standard gauge railways—Part 2: Inspection device",
+      "ics": [
+        "45.060.01"
+      ],
+      "ics_raw": "45.060.01",
+      "publish_date": "2025-12-31",
+      "implement_date": "2026-07-01",
+      "replaces": "GB/T 16904.2—2006",
+      "replaces_normalized": "GB/T 16904.2-2006",
+      "issuers": [
+        "国家市场监督管理总局",
+        "国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB/T 2585-2021",
+    "aliases": [
+      "GB/T 2585",
+      "GB/T2585",
+      "GB 2585"
+    ],
+    "title": "铁路用热轧钢轨",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2021-10-01",
+    "replaces": "GB/T 2585-2007",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD067A0DC89ECFC461EDA97F9987E6EA",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。 旧语料写作 GB/T 2585《铁路用热轧钢轨》，现行版本为 2021 版。",
+    "cover": {
+      "title_zh": "铁路用热轧钢轨",
+      "title_en": "Hot-rolled steel rails for railway",
+      "ics": [
+        "77.140.60",
+        "45.080"
+      ],
+      "ics_raw": "77.140.60;45.080",
+      "publish_date": "2021-03-09",
+      "implement_date": "2021-10-01",
+      "replaces": "GB/T 2585—2007",
+      "replaces_normalized": "GB/T 2585-2007",
+      "issuers": [
+        "国家市场监督管理总局",
+        "国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB/T 37330-2019",
+    "aliases": [
+      "GB/T 37330",
+      "GB/T37330",
+      "GB 37330"
+    ],
+    "title": "有砟轨道轨枕 混凝土枕",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2019-07-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A95C130685FB1AA2B44B40A8007344F",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。",
+    "cover": {
+      "title_zh": "有砟轨道轨枕 混凝土枕",
+      "title_en": "Sleeper for ballasted track—Concrete sleeper",
+      "ics": [
+        "45.080"
+      ],
+      "ics_raw": "45.080",
+      "publish_date": "2019-03-25",
+      "implement_date": "2019-07-01",
+      "replaces": "无",
+      "replaces_normalized": "",
+      "issuers": [
+        "国家市场监督管理总局",
+        "中国国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB/T 37439-2019",
+    "aliases": [
+      "GB/T 37439",
+      "GB/T37439",
+      "GB 37439"
+    ],
+    "title": "高速铁路预制后张法预应力混凝土简支梁",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2019-12-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59CF688AA391CF1B1041C4F67C74369F",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。",
+    "cover": {
+      "title_zh": "高速铁路预制后张法预应力混凝土简支梁",
+      "title_en": "Precast post-tensioned prestressed concrete simply-supported beam of high-speed railway",
+      "ics": [
+        "45.040"
+      ],
+      "ics_raw": "45.040",
+      "publish_date": "2019-05-10",
+      "implement_date": "2019-12-01",
+      "replaces": "无",
+      "replaces_normalized": "",
+      "issuers": [
+        "国家市场监督管理总局",
+        "中国国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "GB/T 5599-2019",
+    "aliases": [
+      "GB/T 5599",
+      "GB/T5599",
+      "GB 5599"
+    ],
+    "title": "机车车辆动力学性能评定及试验鉴定规范",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2020-07-01",
+    "replaces": "GB/T 5599-1985",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDCDB3ECBAFBCC8B39CD35A739AB67F2",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": true,
+    "corpus_tier": "A",
+    "notes": "A 级原文全文已入库；OCR 质量说明见 QA-REPORT.md。 旧语料误写为 GB 5599《铁道车辆动力学性能评定和试验鉴定规范》；官方为推荐性国家标准 GB/T 5599-2019。",
+    "cover": {
+      "title_zh": "机车车辆动力学性能评定及试验鉴定规范",
+      "title_en": "Specification for dynamic performance assessment and testing verification of rolling stock",
+      "ics": [
+        "45.060.01"
+      ],
+      "ics_raw": "45.060.01",
+      "publish_date": "2019-12-10",
+      "implement_date": "2020-07-01",
+      "replaces": "GB/T 5599—1985",
+      "replaces_normalized": "GB/T 5599-1985",
+      "issuers": [
+        "国家市场监督管理总局",
+        "国家标准化管理委员会"
+      ],
+      "verified_against": "PDF p1 人工目视核对 + markdown p1 转录",
+      "verified": true
+    }
+  },
+  {
+    "standard_no": "TB 10001-2016",
+    "aliases": [
+      "TB 10001",
+      "TB10001",
+      "TB/T 10001"
+    ],
+    "title": "铁路路基设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": "TB 10001-2005",
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "TB 10002-2017",
+    "aliases": [
+      "TB 10002",
+      "TB10002",
+      "TB/T 10002"
+    ],
+    "title": "铁路桥涵设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": "TB 10002.1-2005",
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "TB 10003-2016",
+    "aliases": [
+      "TB 10003",
+      "TB10003",
+      "TB/T 10003"
+    ],
+    "title": "铁路隧道设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": "TB 10003-2005",
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "TB 10006-2016",
+    "aliases": [
+      "TB 10006",
+      "TB10006",
+      "TB/T 10006"
+    ],
+    "title": "铁路通信设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10007-2017",
+    "aliases": [
+      "TB 10007",
+      "TB10007",
+      "TB/T 10007"
+    ],
+    "title": "铁路信号设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10008-2015",
+    "aliases": [
+      "TB 10008",
+      "TB10008",
+      "TB/T 10008"
+    ],
+    "title": "铁路电力设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10009-2016",
+    "aliases": [
+      "TB 10009",
+      "TB10009",
+      "TB/T 10009"
+    ],
+    "title": "铁路电力牵引供电设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": "TB 10009-2005",
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "TB 10012-2019",
+    "aliases": [
+      "TB 10012",
+      "TB10012",
+      "TB/T 10012"
+    ],
+    "title": "铁路工程地质勘察规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10020-2017",
+    "aliases": [
+      "TB 10020",
+      "TB10020",
+      "TB/T 10020"
+    ],
+    "title": "铁路隧道防灾疏散救援工程设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10025-2019",
+    "aliases": [
+      "TB 10025",
+      "TB10025",
+      "TB/T 10025"
+    ],
+    "title": "铁路路基支挡结构设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10035-2018",
+    "aliases": [
+      "TB 10035",
+      "TB10035",
+      "TB/T 10035"
+    ],
+    "title": "铁路特殊路基设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10038-2022",
+    "aliases": [
+      "TB 10038",
+      "TB10038",
+      "TB/T 10038"
+    ],
+    "title": "铁路工程特殊岩土勘察规程",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 2025年第8批修订说明称《铁路工程特殊岩土勘察规范》，2026-07 现行目录称《铁路工程特殊岩土勘察规程》；此处采用现行目录名称。"
+  },
+  {
+    "standard_no": "TB 10063-2016",
+    "aliases": [
+      "TB 10063",
+      "TB10063",
+      "TB/T 10063"
+    ],
+    "title": "铁路工程设计防火规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": "TB 10063-2007",
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "TB 10064-2019",
+    "aliases": [
+      "TB 10064",
+      "TB10064",
+      "TB/T 10064"
+    ],
+    "title": "铁路工程混凝土配筋设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10074-2016",
+    "aliases": [
+      "TB 10074",
+      "TB10074",
+      "TB/T 10074"
+    ],
+    "title": "铁路客运服务信息系统设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10077-2019",
+    "aliases": [
+      "TB 10077",
+      "TB10077",
+      "TB/T 10077"
+    ],
+    "title": "铁路工程岩土分类标准",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10089-2015",
+    "aliases": [
+      "TB 10089",
+      "TB10089",
+      "TB/T 10089"
+    ],
+    "title": "铁路照明设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10091-2017",
+    "aliases": [
+      "TB 10091",
+      "TB10091",
+      "TB/T 10091"
+    ],
+    "title": "铁路桥梁钢结构设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10092-2017",
+    "aliases": [
+      "TB 10092",
+      "TB10092",
+      "TB/T 10092"
+    ],
+    "title": "铁路桥涵混凝土结构设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10093-2017",
+    "aliases": [
+      "TB 10093",
+      "TB10093",
+      "TB/T 10093"
+    ],
+    "title": "铁路桥涵地基和基础设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10100-2018",
+    "aliases": [
+      "TB 10100",
+      "TB10100",
+      "TB/T 10100"
+    ],
+    "title": "铁路旅客车站设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10120-2019",
+    "aliases": [
+      "TB 10120",
+      "TB10120",
+      "TB/T 10120"
+    ],
+    "title": "铁路瓦斯隧道技术规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10301-2020",
+    "aliases": [
+      "TB 10301",
+      "TB10301",
+      "TB/T 10301"
+    ],
+    "title": "铁路工程基本作业施工安全技术规程",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10303-2020",
+    "aliases": [
+      "TB 10303",
+      "TB10303",
+      "TB/T 10303"
+    ],
+    "title": "铁路桥涵工程施工安全技术规程",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10304-2020",
+    "aliases": [
+      "TB 10304",
+      "TB10304",
+      "TB/T 10304"
+    ],
+    "title": "铁路隧道工程施工安全技术规程",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10305-2020",
+    "aliases": [
+      "TB 10305",
+      "TB10305",
+      "TB/T 10305"
+    ],
+    "title": "铁路轨道工程施工安全技术规程",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10424-2018",
+    "aliases": [
+      "TB 10424",
+      "TB10424",
+      "TB/T 10424"
+    ],
+    "title": "铁路混凝土工程施工质量验收标准",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10450-2020",
+    "aliases": [
+      "TB 10450",
+      "TB10450",
+      "TB/T 10450"
+    ],
+    "title": "铁路路基支挡结构检测规程",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10505-2019",
+    "aliases": [
+      "TB 10505",
+      "TB10505",
+      "TB/T 10505"
+    ],
+    "title": "铁路声屏障工程设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10621-2014",
+    "aliases": [
+      "TB 10621",
+      "TB10621",
+      "TB/T 10621"
+    ],
+    "title": "高速铁路设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": "TB 10621-2009",
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "TB 10623-2014",
+    "aliases": [
+      "TB 10623",
+      "TB10623",
+      "TB/T 10623"
+    ],
+    "title": "城际铁路设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": "B",
+    "notes": "B 级仅收录国家铁路局局部修订条文，无标准全文；名称/现行状态见现行标准目录（截至2026-07-31）。 manifest pending：标准全文未获取，仅登记元数据/局部修订。"
+  },
+  {
+    "standard_no": "GB 50012-2012",
+    "aliases": [
+      "GB 50012",
+      "GB50012",
+      "GB/T 50012"
+    ],
+    "title": "Ⅲ、Ⅳ级铁路设计规范",
+    "doc_kind": "强制性国家标准",
+    "status": "现行",
+    "implement_date": "2012-12-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "住房城乡建设部",
+    "competent_authority": null,
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending：住建部仅发布公告，未提供全文 PDF；名称/现行状态见国家铁路局现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "GB 50111-2006",
+    "aliases": [
+      "GB 50111",
+      "GB50111",
+      "GB/T 50111"
+    ],
+    "title": "铁路工程抗震设计规范（2009年版）",
+    "doc_kind": "强制性国家标准",
+    "status": "现行",
+    "implement_date": "2006-12-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "建设部",
+    "competent_authority": null,
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending：住建部仅发布公告，未提供全文 PDF；名称/现行状态见国家铁路局现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "GB 50216-2019",
+    "aliases": [
+      "GB 50216",
+      "GB50216",
+      "GB/T 50216"
+    ],
+    "title": "铁路工程结构可靠性设计统一标准",
+    "doc_kind": "强制性国家标准",
+    "status": "现行",
+    "implement_date": "2020-03-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "住房城乡建设部",
+    "competent_authority": null,
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending：住建部仅发布公告，未提供全文 PDF；名称/现行状态见国家铁路局现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "GB/T 21562-2008",
+    "aliases": [
+      "GB/T 21562",
+      "GB/T21562",
+      "GB 21562"
+    ],
+    "title": "轨道交通 可靠性、可用性、可维修性和安全性规范及示例",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": null,
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending（采标（IEC 62278））：openstd 不提供下载；本阶段仅登记元数据，未入全文。"
+  },
+  {
+    "standard_no": "GB/T 32592-2023",
+    "aliases": [
+      "GB/T 32592",
+      "GB/T32592",
+      "GB 32592"
+    ],
+    "title": "轨道交通 受流系统 受电弓与接触网动态相互作用测量的要求和验证",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": null,
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending（采标（EN 50317））：openstd 不提供下载；本阶段仅登记元数据，未入全文。"
+  },
+  {
+    "standard_no": "GB/T 43790-2024",
+    "aliases": [
+      "GB/T 43790",
+      "GB/T43790",
+      "GB 43790"
+    ],
+    "title": "轨道交通 受流系统 受电弓与接触网相互作用准则",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": null,
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending（采标（IEC 62733））：openstd 不提供下载；本阶段仅登记元数据，未入全文。"
+  },
+  {
+    "standard_no": "GB/T 50262-2024",
+    "aliases": [
+      "GB/T 50262",
+      "GB/T50262",
+      "GB 50262"
+    ],
+    "title": "铁路工程术语标准",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2024-11-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "住房城乡建设部",
+    "competent_authority": null,
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending：住建部仅发布公告，未提供全文 PDF；名称/现行状态见国家铁路局现行标准目录（截至2026-07-31）。"
+  },
+  {
+    "standard_no": "TB 10625-2017",
+    "aliases": [
+      "TB 10625",
+      "TB10625",
+      "TB/T 10625"
+    ],
+    "title": "重载铁路设计规范",
+    "doc_kind": "铁道行业标准",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://biaozhun.tdpress.com/front/viewArticleFn?id=ff8080816440e32b0164410ec417004a",
+    "verified": true,
+    "verified_by": "manifest",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "manifest pending：平台仅提供 PageOffice 在线阅读，未获取原文；本阶段仅登记元数据，未入全文。manifest 状态为“现行（以平台显示为准）”。"
+  },
+  {
+    "standard_no": "GB/T 12817-2021",
+    "aliases": [
+      "GB/T 12817",
+      "GB/T12817",
+      "GB 12817"
+    ],
+    "title": "铁路客车通用技术条件",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2021-10-01",
+    "replaces": "GB/T 12817-2004",
+    "superseded_by": null,
+    "issuer": "国家市场监督管理总局、中国国家标准化管理委员会",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8471F7EA9CA8DD14CC9BB8A3E76E0477",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为 GB/T 12817《铁道工程基本术语标准》；官方为 GB/T 12817-2021《铁路客车通用技术条件》（铁路工程术语标准为 GB/T 50262-2024）。"
+  },
+  {
+    "standard_no": "GB/T 32357-2015",
+    "aliases": [
+      "GB/T 32357",
+      "GB/T32357",
+      "GB 32357"
+    ],
+    "title": "废弃电器电子产品回收处理污染控制导则",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2016-07-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "中华人民共和国国家质量监督检验检疫总局、中国国家标准化管理委员会",
+    "competent_authority": "国家标准委",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A0539419213BB10DA859B35A89EEDB5A",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《轨道交通 机车车辆 阻燃材料》；官方为《废弃电器电子产品回收处理污染控制导则》，与车辆阻燃无关。"
+  },
+  {
+    "standard_no": "GB/T 32593-2016",
+    "aliases": [
+      "GB/T 32593",
+      "GB/T32593",
+      "GB 32593"
+    ],
+    "title": "轨道交通 地面装置 变电所用电力电子变流器",
+    "doc_kind": "推荐性国家标准",
+    "status": "现行",
+    "implement_date": "2016-11-01",
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": null,
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FCDC28482A1EBD36290782E4F2EE9A47",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《高速铁路 客运服务》；官方为采标标准《轨道交通 地面装置 变电所用电力电子变流器》。"
+  },
+  {
+    "standard_no": "GB/T 3317-2006",
+    "aliases": [
+      "GB/T 3317",
+      "GB/T3317",
+      "GB 3317"
+    ],
+    "title": "电力机车通用技术条件",
+    "doc_kind": "推荐性国家标准",
+    "status": "废止",
+    "implement_date": "2007-05-01",
+    "replaces": "GB/T 3317-1982",
+    "superseded_by": null,
+    "issuer": null,
+    "competent_authority": "国家铁路局",
+    "source_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=45F19F3772354DF09751347C58ACCDA4",
+    "verified": true,
+    "verified_by": "openstd",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料将其列为现行；国家标准全文公开系统标注废止，未见替代标准。"
+  },
+  {
+    "standard_no": "TB/T 2344.1-2020",
+    "aliases": [
+      "TB/T 2344.1",
+      "TB/T2344.1",
+      "TB 2344.1"
+    ],
+    "title": "钢轨 第1部分：43kg/m～75kg/m钢轨",
+    "doc_kind": "铁道行业标准（推荐性）",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《高速铁路钢轨》；官方为《钢轨 第1部分：43kg/m～75kg/m钢轨》。 旧语料审计对照条目；未收录全文，未纳入本阶段证据语料。"
+  },
+  {
+    "standard_no": "TB/T 2710.1-2015",
+    "aliases": [
+      "TB/T 2710.1",
+      "TB/T2710.1",
+      "TB 2710.1"
+    ],
+    "title": "机车、动车组用空气压缩机组技术条件 第1部分：活塞空气压缩机组",
+    "doc_kind": "铁道行业标准（推荐性）",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《机车车辆 轮对组装技术条件》；官方为机车、动车组用空气压缩机组技术条件第1部分。 旧语料审计对照条目；未收录全文，未纳入本阶段证据语料。"
+  },
+  {
+    "standard_no": "TB/T 2710.2-2015",
+    "aliases": [
+      "TB/T 2710.2",
+      "TB/T2710.2",
+      "TB 2710.2"
+    ],
+    "title": "机车、动车组用空气压缩机组技术条件 第2部分：螺杆空气压缩机组",
+    "doc_kind": "铁道行业标准（推荐性）",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《机车车辆 轮对组装技术条件》；官方为机车、动车组用空气压缩机组技术条件第2部分。 旧语料审计对照条目；未收录全文，未纳入本阶段证据语料。"
+  },
+  {
+    "standard_no": "TB/T 3027-2015",
+    "aliases": [
+      "TB/T 3027",
+      "TB/T3027",
+      "TB 3027"
+    ],
+    "title": "铁路车站计算机联锁技术条件",
+    "doc_kind": "铁道行业标准（推荐性）",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《列车运行控制系统技术规范》；官方为《铁路车站计算机联锁技术条件》。 旧语料审计对照条目；未收录全文，未纳入本阶段证据语料。"
+  },
+  {
+    "standard_no": "TB/T 3275-2018",
+    "aliases": [
+      "TB/T 3275",
+      "TB/T3275",
+      "TB 3275"
+    ],
+    "title": "铁路混凝土",
+    "doc_kind": "铁道行业标准（推荐性）",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《高速铁路无砟轨道轨道板》并用于 CRTS III 轨道板题；官方为《铁路混凝土》。 旧语料审计对照条目；未收录全文，未纳入本阶段证据语料。"
+  },
+  {
+    "standard_no": "TB/T 3355-2023",
+    "aliases": [
+      "TB/T 3355",
+      "TB/T3355",
+      "TB 3355"
+    ],
+    "title": "轨道检测 轨道几何状态动态检测",
+    "doc_kind": "铁道行业标准（推荐性）",
+    "status": "现行",
+    "implement_date": null,
+    "replaces": null,
+    "superseded_by": null,
+    "issuer": "国家铁路局",
+    "competent_authority": "国家铁路局",
+    "source_url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml",
+    "verified": true,
+    "verified_by": "nra",
+    "full_text_available": false,
+    "corpus_tier": null,
+    "notes": "旧语料误记为《高速铁路扣件系统》；官方为《轨道检测 轨道几何状态动态检测》。 旧语料审计对照条目；未收录全文，未纳入本阶段证据语料。"
+  }
+]

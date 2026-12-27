@@ -1,0 +1,57 @@
+services:
+  backend:
+    build: .
+    # The image defaults to the fixed unprivileged user railcrag (10001).
+    # Compose starts the entrypoint as root only to normalise the Chroma bind
+    # mount ownership, then execs uvicorn as 10001. On Linux, set
+    # RAIL_CRAG_RUNTIME_USER to the host uid:gid that owns ./data/chroma (or
+    user: "${RAIL_CRAG_RUNTIME_USER:-0:0}"
+    # keep loopback-only publication and backend-only ownership of ./data/chroma.
+    container_name: ${RAIL_CRAG_API_CONTAINER:-rail-crag-api}
+    env_file:
+      - ${RAIL_CRAG_ENV_FILE:-.env}
+    environment:
+      CHROMA_PERSIST_DIR: /app/chroma_db
+      HOME: /tmp
+    command: uvicorn src.server:app --host 0.0.0.0 --port 8000
+    volumes:
+      # The backend is the only process that owns the writable index.
+      - "${RAIL_CRAG_CHROMA_DIR:-./data/chroma}:/app/chroma_db"
+    ports:
+      # Host loopback only by default. Remote/LAN access requires an explicit
+      # bind change plus a TLS-terminating, authenticating reverse proxy.
+      - "${RAIL_CRAG_API_BIND:-127.0.0.1}:${RAIL_CRAG_API_PORT:-8000}:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3)"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  frontend:
+    build: .
+    container_name: ${RAIL_CRAG_UI_CONTAINER:-rail-crag-ui}
+    environment:
+      # UI is a read-only API client; it never receives ingest settings/token.
+      BACKEND_URL: http://backend:8000
+      HOME: /tmp
+    command: streamlit run ui.py --server.port 8501 --server.address 0.0.0.0 --server.headless true
+    ports:
+      - "${RAIL_CRAG_UI_BIND:-127.0.0.1}:${RAIL_CRAG_UI_PORT:-8501}:8501"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8501/_stcore/health', timeout=3)"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s

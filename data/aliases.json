@@ -1,0 +1,1351 @@
+{
+  "corpus_version": "2026.12.16-1",
+  "generated_from": "data/glossary.json（术语章） + data/standards_meta.json + Phase 1 人工同义关系（source=manual 均带 basis）",
+  "standard_aliases": [
+    {
+      "alias": "GB 146.1",
+      "canonical": "GB 146.1-2020",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37FF930259D466E59FBC34A37670EB14"
+    },
+    {
+      "alias": "GB146.1",
+      "canonical": "GB 146.1-2020",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37FF930259D466E59FBC34A37670EB14"
+    },
+    {
+      "alias": "GB/T 146.1",
+      "canonical": "GB 146.1-2020",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=37FF930259D466E59FBC34A37670EB14"
+    },
+    {
+      "alias": "GB 146.2",
+      "canonical": "GB 146.2-2020",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=711BC73069EA4C343DBE84865646446D"
+    },
+    {
+      "alias": "GB146.2",
+      "canonical": "GB 146.2-2020",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=711BC73069EA4C343DBE84865646446D"
+    },
+    {
+      "alias": "GB/T 146.2",
+      "canonical": "GB 146.2-2020",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=711BC73069EA4C343DBE84865646446D"
+    },
+    {
+      "alias": "GB/T 16904.1",
+      "canonical": "GB/T 16904.1-2006",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB374D81AA44BD648282FCE6E81550F7"
+    },
+    {
+      "alias": "GB/T16904.1",
+      "canonical": "GB/T 16904.1-2006",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB374D81AA44BD648282FCE6E81550F7"
+    },
+    {
+      "alias": "GB 16904.1",
+      "canonical": "GB/T 16904.1-2006",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FB374D81AA44BD648282FCE6E81550F7"
+    },
+    {
+      "alias": "GB/T 16904.2",
+      "canonical": "GB/T 16904.2-2025",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=912ABAB1A6EAFD84AAEC431A3ED3F141"
+    },
+    {
+      "alias": "GB/T16904.2",
+      "canonical": "GB/T 16904.2-2025",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=912ABAB1A6EAFD84AAEC431A3ED3F141"
+    },
+    {
+      "alias": "GB 16904.2",
+      "canonical": "GB/T 16904.2-2025",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=912ABAB1A6EAFD84AAEC431A3ED3F141"
+    },
+    {
+      "alias": "GB/T 2585",
+      "canonical": "GB/T 2585-2021",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD067A0DC89ECFC461EDA97F9987E6EA"
+    },
+    {
+      "alias": "GB/T2585",
+      "canonical": "GB/T 2585-2021",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD067A0DC89ECFC461EDA97F9987E6EA"
+    },
+    {
+      "alias": "GB 2585",
+      "canonical": "GB/T 2585-2021",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=AD067A0DC89ECFC461EDA97F9987E6EA"
+    },
+    {
+      "alias": "GB/T 37330",
+      "canonical": "GB/T 37330-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A95C130685FB1AA2B44B40A8007344F"
+    },
+    {
+      "alias": "GB/T37330",
+      "canonical": "GB/T 37330-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A95C130685FB1AA2B44B40A8007344F"
+    },
+    {
+      "alias": "GB 37330",
+      "canonical": "GB/T 37330-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=9A95C130685FB1AA2B44B40A8007344F"
+    },
+    {
+      "alias": "GB/T 37439",
+      "canonical": "GB/T 37439-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59CF688AA391CF1B1041C4F67C74369F"
+    },
+    {
+      "alias": "GB/T37439",
+      "canonical": "GB/T 37439-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59CF688AA391CF1B1041C4F67C74369F"
+    },
+    {
+      "alias": "GB 37439",
+      "canonical": "GB/T 37439-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=59CF688AA391CF1B1041C4F67C74369F"
+    },
+    {
+      "alias": "GB/T 5599",
+      "canonical": "GB/T 5599-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDCDB3ECBAFBCC8B39CD35A739AB67F2"
+    },
+    {
+      "alias": "GB/T5599",
+      "canonical": "GB/T 5599-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDCDB3ECBAFBCC8B39CD35A739AB67F2"
+    },
+    {
+      "alias": "GB 5599",
+      "canonical": "GB/T 5599-2019",
+      "source": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=FDCDB3ECBAFBCC8B39CD35A739AB67F2"
+    },
+    {
+      "alias": "TB 10001",
+      "canonical": "TB 10001-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10001",
+      "canonical": "TB 10001-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10001",
+      "canonical": "TB 10001-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10002",
+      "canonical": "TB 10002-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10002",
+      "canonical": "TB 10002-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10002",
+      "canonical": "TB 10002-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10003",
+      "canonical": "TB 10003-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10003",
+      "canonical": "TB 10003-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10003",
+      "canonical": "TB 10003-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10006",
+      "canonical": "TB 10006-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10006",
+      "canonical": "TB 10006-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10006",
+      "canonical": "TB 10006-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10007",
+      "canonical": "TB 10007-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10007",
+      "canonical": "TB 10007-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10007",
+      "canonical": "TB 10007-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10008",
+      "canonical": "TB 10008-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10008",
+      "canonical": "TB 10008-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10008",
+      "canonical": "TB 10008-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10009",
+      "canonical": "TB 10009-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10009",
+      "canonical": "TB 10009-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10009",
+      "canonical": "TB 10009-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10012",
+      "canonical": "TB 10012-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10012",
+      "canonical": "TB 10012-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10012",
+      "canonical": "TB 10012-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10020",
+      "canonical": "TB 10020-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10020",
+      "canonical": "TB 10020-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10020",
+      "canonical": "TB 10020-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10025",
+      "canonical": "TB 10025-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10025",
+      "canonical": "TB 10025-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10025",
+      "canonical": "TB 10025-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10035",
+      "canonical": "TB 10035-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10035",
+      "canonical": "TB 10035-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10035",
+      "canonical": "TB 10035-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10038",
+      "canonical": "TB 10038-2022",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10038",
+      "canonical": "TB 10038-2022",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10038",
+      "canonical": "TB 10038-2022",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10063",
+      "canonical": "TB 10063-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10063",
+      "canonical": "TB 10063-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10063",
+      "canonical": "TB 10063-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10064",
+      "canonical": "TB 10064-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10064",
+      "canonical": "TB 10064-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10064",
+      "canonical": "TB 10064-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10074",
+      "canonical": "TB 10074-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10074",
+      "canonical": "TB 10074-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10074",
+      "canonical": "TB 10074-2016",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10077",
+      "canonical": "TB 10077-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10077",
+      "canonical": "TB 10077-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10077",
+      "canonical": "TB 10077-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10089",
+      "canonical": "TB 10089-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10089",
+      "canonical": "TB 10089-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10089",
+      "canonical": "TB 10089-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10091",
+      "canonical": "TB 10091-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10091",
+      "canonical": "TB 10091-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10091",
+      "canonical": "TB 10091-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10092",
+      "canonical": "TB 10092-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10092",
+      "canonical": "TB 10092-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10092",
+      "canonical": "TB 10092-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10093",
+      "canonical": "TB 10093-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10093",
+      "canonical": "TB 10093-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10093",
+      "canonical": "TB 10093-2017",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10100",
+      "canonical": "TB 10100-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10100",
+      "canonical": "TB 10100-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10100",
+      "canonical": "TB 10100-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10120",
+      "canonical": "TB 10120-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10120",
+      "canonical": "TB 10120-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10120",
+      "canonical": "TB 10120-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10301",
+      "canonical": "TB 10301-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10301",
+      "canonical": "TB 10301-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10301",
+      "canonical": "TB 10301-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10303",
+      "canonical": "TB 10303-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10303",
+      "canonical": "TB 10303-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10303",
+      "canonical": "TB 10303-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10304",
+      "canonical": "TB 10304-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10304",
+      "canonical": "TB 10304-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10304",
+      "canonical": "TB 10304-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10305",
+      "canonical": "TB 10305-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10305",
+      "canonical": "TB 10305-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10305",
+      "canonical": "TB 10305-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10424",
+      "canonical": "TB 10424-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10424",
+      "canonical": "TB 10424-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10424",
+      "canonical": "TB 10424-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10450",
+      "canonical": "TB 10450-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10450",
+      "canonical": "TB 10450-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10450",
+      "canonical": "TB 10450-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10505",
+      "canonical": "TB 10505-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10505",
+      "canonical": "TB 10505-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10505",
+      "canonical": "TB 10505-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10621",
+      "canonical": "TB 10621-2014",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10621",
+      "canonical": "TB 10621-2014",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10621",
+      "canonical": "TB 10621-2014",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10623",
+      "canonical": "TB 10623-2014",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB10623",
+      "canonical": "TB 10623-2014",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 10623",
+      "canonical": "TB 10623-2014",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 50012",
+      "canonical": "GB 50012-2012",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB50012",
+      "canonical": "GB 50012-2012",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 50012",
+      "canonical": "GB 50012-2012",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 50111",
+      "canonical": "GB 50111-2006",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB50111",
+      "canonical": "GB 50111-2006",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 50111",
+      "canonical": "GB 50111-2006",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 50216",
+      "canonical": "GB 50216-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB50216",
+      "canonical": "GB 50216-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 50216",
+      "canonical": "GB 50216-2019",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 21562",
+      "canonical": "GB/T 21562-2008",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T21562",
+      "canonical": "GB/T 21562-2008",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 21562",
+      "canonical": "GB/T 21562-2008",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 32592",
+      "canonical": "GB/T 32592-2023",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T32592",
+      "canonical": "GB/T 32592-2023",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 32592",
+      "canonical": "GB/T 32592-2023",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 43790",
+      "canonical": "GB/T 43790-2024",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T43790",
+      "canonical": "GB/T 43790-2024",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 43790",
+      "canonical": "GB/T 43790-2024",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T 50262",
+      "canonical": "GB/T 50262-2024",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB/T50262",
+      "canonical": "GB/T 50262-2024",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "GB 50262",
+      "canonical": "GB/T 50262-2024",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 10625",
+      "canonical": "TB 10625-2017",
+      "source": "https://biaozhun.tdpress.com/front/viewArticleFn?id=ff8080816440e32b0164410ec417004a"
+    },
+    {
+      "alias": "TB10625",
+      "canonical": "TB 10625-2017",
+      "source": "https://biaozhun.tdpress.com/front/viewArticleFn?id=ff8080816440e32b0164410ec417004a"
+    },
+    {
+      "alias": "TB/T 10625",
+      "canonical": "TB 10625-2017",
+      "source": "https://biaozhun.tdpress.com/front/viewArticleFn?id=ff8080816440e32b0164410ec417004a"
+    },
+    {
+      "alias": "GB/T 12817",
+      "canonical": "GB/T 12817-2021",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8471F7EA9CA8DD14CC9BB8A3E76E0477"
+    },
+    {
+      "alias": "GB/T12817",
+      "canonical": "GB/T 12817-2021",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8471F7EA9CA8DD14CC9BB8A3E76E0477"
+    },
+    {
+      "alias": "GB 12817",
+      "canonical": "GB/T 12817-2021",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8471F7EA9CA8DD14CC9BB8A3E76E0477"
+    },
+    {
+      "alias": "GB/T 32357",
+      "canonical": "GB/T 32357-2015",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A0539419213BB10DA859B35A89EEDB5A"
+    },
+    {
+      "alias": "GB/T32357",
+      "canonical": "GB/T 32357-2015",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A0539419213BB10DA859B35A89EEDB5A"
+    },
+    {
+      "alias": "GB 32357",
+      "canonical": "GB/T 32357-2015",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=A0539419213BB10DA859B35A89EEDB5A"
+    },
+    {
+      "alias": "GB/T 32593",
+      "canonical": "GB/T 32593-2016",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FCDC28482A1EBD36290782E4F2EE9A47"
+    },
+    {
+      "alias": "GB/T32593",
+      "canonical": "GB/T 32593-2016",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FCDC28482A1EBD36290782E4F2EE9A47"
+    },
+    {
+      "alias": "GB 32593",
+      "canonical": "GB/T 32593-2016",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FCDC28482A1EBD36290782E4F2EE9A47"
+    },
+    {
+      "alias": "GB/T 3317",
+      "canonical": "GB/T 3317-2006",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=45F19F3772354DF09751347C58ACCDA4"
+    },
+    {
+      "alias": "GB/T3317",
+      "canonical": "GB/T 3317-2006",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=45F19F3772354DF09751347C58ACCDA4"
+    },
+    {
+      "alias": "GB 3317",
+      "canonical": "GB/T 3317-2006",
+      "source": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=45F19F3772354DF09751347C58ACCDA4"
+    },
+    {
+      "alias": "TB/T 2344.1",
+      "canonical": "TB/T 2344.1-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T2344.1",
+      "canonical": "TB/T 2344.1-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 2344.1",
+      "canonical": "TB/T 2344.1-2020",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 2710.1",
+      "canonical": "TB/T 2710.1-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T2710.1",
+      "canonical": "TB/T 2710.1-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 2710.1",
+      "canonical": "TB/T 2710.1-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 2710.2",
+      "canonical": "TB/T 2710.2-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T2710.2",
+      "canonical": "TB/T 2710.2-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 2710.2",
+      "canonical": "TB/T 2710.2-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 3027",
+      "canonical": "TB/T 3027-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T3027",
+      "canonical": "TB/T 3027-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 3027",
+      "canonical": "TB/T 3027-2015",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 3275",
+      "canonical": "TB/T 3275-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T3275",
+      "canonical": "TB/T 3275-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 3275",
+      "canonical": "TB/T 3275-2018",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T 3355",
+      "canonical": "TB/T 3355-2023",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB/T3355",
+      "canonical": "TB/T 3355-2023",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    },
+    {
+      "alias": "TB 3355",
+      "canonical": "TB/T 3355-2023",
+      "source": "https://www.nra.gov.cn/xxgk/gkml/ztjg/bzgf/bzgg/202609/t20260902_351887.shtml"
+    }
+  ],
+  "param_synonyms": [
+    {
+      "canonical": "轨平面坐标系",
+      "variants": [
+        "轨平面坐标系",
+        "rail plane coordinate system"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 16904.2-2025 3.1（第7页）",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.1",
+      "page": 7
+    },
+    {
+      "canonical": "横向尺寸",
+      "variants": [
+        "横向尺寸",
+        "horizontal size"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 16904.2-2025 3.2（第7页）",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.2",
+      "page": 7
+    },
+    {
+      "canonical": "垂向尺寸",
+      "variants": [
+        "垂向尺寸",
+        "vertical size"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 16904.2-2025 3.3（第7页）",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.3",
+      "page": 7
+    },
+    {
+      "canonical": "测量坐标系",
+      "variants": [
+        "测量坐标系",
+        "measuring coordinate system"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 16904.2-2025 3.4（第7页）",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "3.4",
+      "page": 7
+    },
+    {
+      "canonical": "炉号",
+      "variants": [
+        "炉号",
+        "heat"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 2585-2021 3.1（第5页）",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "3.1",
+      "page": 5
+    },
+    {
+      "canonical": "连浇",
+      "variants": [
+        "连浇",
+        "sequence"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 2585-2021 3.2（第5页）",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "3.2",
+      "page": 5
+    },
+    {
+      "canonical": "在线热处理",
+      "variants": [
+        "在线热处理",
+        "on line heat-treatment"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 2585-2021 3.3（第5页）",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "3.3",
+      "page": 5
+    },
+    {
+      "canonical": "油肩",
+      "variants": [
+        "油肩",
+        "shoulder with oil penetrating"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 37330-2019 3.1（第4页）",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.1",
+      "page": 4
+    },
+    {
+      "canonical": "粉肩",
+      "variants": [
+        "粉肩",
+        "pulverulent shoulder"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 37330-2019 3.2（第4页）",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.2",
+      "page": 4
+    },
+    {
+      "canonical": "磕肩",
+      "variants": [
+        "磕肩",
+        "bumped shoulder"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 37330-2019 3.3（第4页）",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.3",
+      "page": 4
+    },
+    {
+      "canonical": "露筋",
+      "variants": [
+        "露筋",
+        "exposed reinforced steel"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 37330-2019 3.4（第4页）",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.4",
+      "page": 4
+    },
+    {
+      "canonical": "电容枕",
+      "variants": [
+        "电容枕",
+        "sleeper that have capacitor' s mounting groove"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 37330-2019 3.5（第4页）",
+      "standard_no": "GB/T 37330-2019",
+      "clause": "3.5",
+      "page": 4
+    },
+    {
+      "canonical": "最高运营速度",
+      "variants": [
+        "最高运营速度",
+        "maximum operating speed"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 5599-2019 3.1（第4页）",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.1",
+      "page": 4
+    },
+    {
+      "canonical": "运营速度",
+      "variants": [
+        "运营速度",
+        "operating speed"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 5599-2019 3.2（第4页）",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.2",
+      "page": 4
+    },
+    {
+      "canonical": "允许欠超高",
+      "variants": [
+        "允许欠超高",
+        "permissible cant deficiency"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 5599-2019 3.3（第4页）",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.3",
+      "page": 4
+    },
+    {
+      "canonical": "轮轨力",
+      "variants": [
+        "轮轨力",
+        "wheel-rail interaction force"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 5599-2019 3.4（第4页）",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.4",
+      "page": 4
+    },
+    {
+      "canonical": "轮轴横向力",
+      "variants": [
+        "轮轴横向力",
+        "wheelset lateral force"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 5599-2019 3.5（第4页）",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.5",
+      "page": 4
+    },
+    {
+      "canonical": "振动加速度",
+      "variants": [
+        "振动加速度",
+        "vibration acceleration"
+      ],
+      "source": "glossary",
+      "basis": "GB/T 5599-2019 3.6（第5页）",
+      "standard_no": "GB/T 5599-2019",
+      "clause": "3.6",
+      "page": 5
+    },
+    {
+      "canonical": "机车车辆限界",
+      "variants": [
+        "机车车辆限界",
+        "rolling stock gauge"
+      ],
+      "source": "glossary",
+      "basis": "GB 146.1-2020 3.1（第3页）",
+      "standard_no": "GB 146.1-2020",
+      "clause": "3.1",
+      "page": 3
+    },
+    {
+      "canonical": "计算车辆",
+      "variants": [
+        "计算车辆",
+        "basic car"
+      ],
+      "source": "glossary",
+      "basis": "GB 146.1-2020 3.2（第3页）",
+      "standard_no": "GB 146.1-2020",
+      "clause": "3.2",
+      "page": 3
+    },
+    {
+      "canonical": "建筑限界",
+      "variants": [
+        "建筑限界",
+        "structure gauge"
+      ],
+      "source": "glossary",
+      "basis": "GB 146.2-2020 2.1（第3页）",
+      "standard_no": "GB 146.2-2020",
+      "clause": "2.1",
+      "page": 3
+    },
+    {
+      "canonical": "线路设计速度",
+      "variants": [
+        "线路设计速度",
+        "design speed"
+      ],
+      "source": "glossary",
+      "basis": "GB 146.2-2020 2.2（第3页）",
+      "standard_no": "GB 146.2-2020",
+      "clause": "2.2",
+      "page": 3
+    },
+    {
+      "canonical": "最小曲线半径",
+      "variants": [
+        "最小曲线半径",
+        "曲线半径"
+      ],
+      "source": "manual",
+      "basis": "Phase 1 人工维护；依据 GB/T 5599-2019 7.2.3、表2、表3（第7页）"
+    },
+    {
+      "canonical": "脱轨系数",
+      "variants": [
+        "脱轨系数",
+        "Q/P"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 5599-2019 9.1.2.2（第10页）"
+    },
+    {
+      "canonical": "轮重减载率",
+      "variants": [
+        "轮重减载率",
+        "轮重减载率限值",
+        "△P/P"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 5599-2019 9.1.3.2（第10页）"
+    },
+    {
+      "canonical": "轨头宽度",
+      "variants": [
+        "轨头宽度",
+        "WH"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 2585-2021 表1（第6页）"
+    },
+    {
+      "canonical": "钢轨高度",
+      "variants": [
+        "钢轨高度",
+        "H"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 2585-2021 表1（第6页）"
+    },
+    {
+      "canonical": "抗冻等级",
+      "variants": [
+        "抗冻等级",
+        "F300",
+        "F 300"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 37330-2019 4.3.3（第8页）"
+    },
+    {
+      "canonical": "标准轨距",
+      "variants": [
+        "标准轨距",
+        "1 435 mm 标准轨距"
+      ],
+      "source": "manual",
+      "basis": "依据 GB 146.1-2020 第1章（第3页）"
+    },
+    {
+      "canonical": "标准轨距",
+      "variants": [
+        "两条钢轨内侧",
+        "钢轨内侧的标准间距",
+        "标准间距",
+        "轨距"
+      ],
+      "source": "manual",
+      "basis": "依据 GB 146.1-2020 第1章（第3页）；E-V2-070：两条钢轨内侧的标准间距为 1 435 mm",
+      "standard_no": "GB 146.1-2020",
+      "clause": "1",
+      "page": 3
+    },
+    {
+      "canonical": "导向角",
+      "variants": [
+        "护轨两头",
+        "过渡斜面",
+        "护轨两端"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 16904.2-2025 5.5.3（第9页）；护轨两端导向角应在20°～25°",
+      "standard_no": "GB/T 16904.2-2025",
+      "clause": "5.5.3",
+      "page": 9
+    },
+    {
+      "canonical": "定尺长度",
+      "variants": [
+        "每米三十八或四十三公斤",
+        "三十八或四十三公斤",
+        "哪两档长度",
+        "截成哪两档长度"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 2585-2021 6.3.1（第8页）；标准钢轨的定尺长度为 12.5 m、25 m",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "6.3.1",
+      "page": 8
+    },
+    {
+      "canonical": "轧制压缩比",
+      "variants": [
+        "钢坯轧成铁轨",
+        "变形程度",
+        "轧成铁轨"
+      ],
+      "source": "manual",
+      "basis": "依据 GB/T 2585-2021 7.1.3（第9页）；钢轨的轧制压缩比应不小于 9：1",
+      "standard_no": "GB/T 2585-2021",
+      "clause": "7.1.3",
+      "page": 9
+    }
+  ],
+  "part_aliases": [
+    {
+      "canonical": "CR400AF",
+      "variants": [
+        "CR400AF",
+        "CR400AF型",
+        "复兴号CR400AF"
+      ],
+      "source": "manual"
+    },
+    {
+      "canonical": "CRTS III",
+      "variants": [
+        "CRTS III",
+        "CRTS Ⅲ",
+        "CRTSIII",
+        "CRTS Ⅲ型板式无砟轨道"
+      ],
+      "source": "manual"
+    },
+    {
+      "canonical": "车限-1A",
+      "variants": [
+        "车限-1A",
+        "车限1A",
+        "机车车辆上部限界"
+      ],
+      "source": "GB 146.1-2020 4.2、图1（第3页）"
+    },
+    {
+      "canonical": "车限-1B",
+      "variants": [
+        "车限-1B",
+        "车限1B"
+      ],
+      "source": "GB 146.1-2020 7.2.1（第6页）"
+    },
+    {
+      "canonical": "车限-1C",
+      "variants": [
+        "车限-1C",
+        "车限1C"
+      ],
+      "source": "GB 146.1-2020 7.2.2（第6页）"
+    },
+    {
+      "canonical": "建限-1",
+      "variants": [
+        "建限-1",
+        "建限1"
+      ],
+      "source": "GB 146.2-2020 4.1.1.1（第3页）"
+    },
+    {
+      "canonical": "建限-3",
+      "variants": [
+        "建限-3",
+        "建限3"
+      ],
+      "source": "GB 146.2-2020 5.1.1（第9页）"
+    },
+    {
+      "canonical": "建限-4",
+      "variants": [
+        "建限-4",
+        "建限4"
+      ],
+      "source": "GB 146.2-2020 6.1（第10页）"
+    },
+    {
+      "canonical": "隧限-1",
+      "variants": [
+        "隧限-1",
+        "隧限1"
+      ],
+      "source": "GB 146.2-2020 4.2.1（第5页）"
+    },
+    {
+      "canonical": "桥限-1",
+      "variants": [
+        "桥限-1",
+        "桥限1"
+      ],
+      "source": "GB 146.2-2020 4.3.1（第7页）"
+    },
+    {
+      "canonical": "60 kg/m 钢轨",
+      "variants": [
+        "60 kg/m 钢轨",
+        "60kg/m钢轨",
+        "60kg/m",
+        "60轨"
+      ],
+      "source": "GB/T 2585-2021 6.1.1（第6页）"
+    },
+    {
+      "canonical": "60N 钢轨",
+      "variants": [
+        "60N",
+        "60N 钢轨",
+        "60N钢轨"
+      ],
+      "source": "GB/T 2585-2021 6.1.1（第6页）"
+    }
+  ]
+}

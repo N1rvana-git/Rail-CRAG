@@ -1,0 +1,1565 @@
+{
+  "standard_no": "GB 146.1-2020",
+  "source_file": "markdown/GB146.1-2020.md",
+  "body_start_offset": 1218,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1218,
+        1275
+      ],
+      "own_text_span": [
+        1218,
+        1275
+      ],
+      "first_sentence": "范围GB146 的本部分规定了1 435 mm 标准轨距铁路机车车辆限界本部分适用于标准轨距机车车辆。",
+      "line_start": 73,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1275,
+        1357
+      ],
+      "own_text_span": [
+        1275,
+        1357
+      ],
+      "first_sentence": "规范性引用文件件。",
+      "line_start": 78,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1357,
+        1500
+      ],
+      "own_text_span": [
+        1357,
+        1381
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 83,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "机车车辆限界rolling stock gauge与线路中心线垂直的，限制机车车辆外形尺寸的极限横断面轮廓",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1381,
+        1440
+      ],
+      "own_text_span": [
+        1381,
+        1440
+      ],
+      "first_sentence": "机车车辆限界rolling stock gauge与线路中心线垂直的，限制机车车辆外形尺寸的极限横断面轮廓",
+      "line_start": 86,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "计算车辆basic car在确定机车车辆最大宽度缩减量时所采用的具有给定车体长度和转向架中心距的名义车辆",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1440,
+        1500
+      ],
+      "own_text_span": [
+        1440,
+        1500
+      ],
+      "first_sentence": "计算车辆basic car在确定机车车辆最大宽度缩减量时所采用的具有给定车体长度和转向架中心距的名义车辆。",
+      "line_start": 89,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "总则",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1500,
+        1880
+      ],
+      "own_text_span": [
+        1500,
+        1506
+      ],
+      "first_sentence": "总则",
+      "line_start": 93,
+      "fixed_title": "总则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "机车车辆限界中心线为通过平直线路中心的垂直线",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1506,
+        1570
+      ],
+      "own_text_span": [
+        1506,
+        1570
+      ],
+      "first_sentence": "机车车辆限界中心线为通过平直线路中心的垂直线。",
+      "line_start": 95,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "机车车辆限界分为上部限界和下部限界",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1570,
+        1711
+      ],
+      "own_text_span": [
+        1570,
+        1711
+      ],
+      "first_sentence": "机车车辆限界分为上部限界和下部限界。",
+      "line_start": 97,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "机车车辆无论是空车或是重车,无论是具有最大标准公差的新车，或是具有最大标准公差和磨耗限度的旧车，停放在水平直线上，无侧向倾斜与偏移，仅在停车时需要探出的部分应处",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1711,
+        1831
+      ],
+      "own_text_span": [
+        1711,
+        1831
+      ],
+      "first_sentence": "机车车辆无论是空车或是重车,无论是具有最大标准公差的新车，或是具有最大标准公差和磨耗限度的旧车，停放在水平直线上，无侧向倾斜与偏移，仅在停车时需要探出的部分应处收回状态，除升起的受电弓以外，其他任何部分应容纳在机车车辆限界之内。",
+      "line_start": 100,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "4.4",
+      "node_type": "clause",
+      "title": "机车车辆设计制造时，无论是基本尺寸或是公差尺寸都不应超过限界所规定的极限横断面轮廓线",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1831,
+        1880
+      ],
+      "own_text_span": [
+        1831,
+        1880
+      ],
+      "first_sentence": "机车车辆设计制造时，无论是基本尺寸或是公差尺寸都不应超过限界所规定的极限横断面轮廓线。",
+      "line_start": 103,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "机车车辆垂直轮廓尺寸",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1880,
+        2306
+      ],
+      "own_text_span": [
+        1880,
+        1894
+      ],
+      "first_sentence": "机车车辆垂直轮廓尺寸",
+      "line_start": 106,
+      "fixed_title": "机车车辆垂直轮廓尺寸",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "新造（生产后未经运用)机车车辆上部在空载状态下其垂直面内最大尺寸，可按车限-1A的最大尺寸设计制造",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1894,
+        1991
+      ],
+      "own_text_span": [
+        1894,
+        1991
+      ],
+      "first_sentence": "新造（生产后未经运用)机车车辆上部在空载状态下其垂直面内最大尺寸，可按车限-1A的最大尺寸设计制造。",
+      "line_start": 108,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "新造机车车辆下部设计制造垂直尺寸在计入静载下（或整备状态下）的弹簧静挠度以及最大磨耗后，不应小于车限-1B或车限-1C所规定的垂直尺寸",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1991,
+        2065
+      ],
+      "own_text_span": [
+        1991,
+        2065
+      ],
+      "first_sentence": "新造机车车辆下部设计制造垂直尺寸在计入静载下（或整备状态下）的弹簧静挠度以及最大磨耗后，不应小于车限-1B或车限-1C所规定的垂直尺寸。",
+      "line_start": 116,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "通过自动化、机械化驼峰车辆减速器的货车，其下部设计制造垂直尺寸在计人静载下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在制动或工作位置时的货车下部限界车限-2",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2065,
+        2161
+      ],
+      "own_text_span": [
+        2065,
+        2161
+      ],
+      "first_sentence": "通过自动化、机械化驼峰车辆减速器的货车，其下部设计制造垂直尺寸在计人静载下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在制动或工作位置时的货车下部限界车限-2所规定的垂直尺寸。",
+      "line_start": 118,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "通过自动化、机械化驼峰车辆减速器的调车机车，其下部设计制造垂直尺寸在计人整备状态下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在缓解位置时的调车机车下部限界车",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2161,
+        2259
+      ],
+      "own_text_span": [
+        2161,
+        2259
+      ],
+      "first_sentence": "通过自动化、机械化驼峰车辆减速器的调车机车，其下部设计制造垂直尺寸在计人整备状态下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在缓解位置时的调车机车下部限界车限-3所规定的垂直尺寸。",
+      "line_start": 121,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "在按5.2～5.4确定新造车下部设计制造垂直尺寸时，不需另计入其动载下的弹簧动度",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2259,
+        2306
+      ],
+      "own_text_span": [
+        2259,
+        2306
+      ],
+      "first_sentence": "在按5.2～5.4确定新造车下部设计制造垂直尺寸时，不需另计入其动载下的弹簧动度。",
+      "line_start": 124,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "机车车辆最大容许宽度",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2306,
+        3628
+      ],
+      "own_text_span": [
+        2306,
+        2320
+      ],
+      "first_sentence": "机车车辆最大容许宽度",
+      "line_start": 126,
+      "fixed_title": "机车车辆最大容许宽度",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "在确定机车车辆最大容许宽度时，不考虑其进人曲线时由于走行部分具有最大磨耗产生的横向偏移量（限制值）",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2320,
+        2376
+      ],
+      "own_text_span": [
+        2320,
+        2376
+      ],
+      "first_sentence": "在确定机车车辆最大容许宽度时，不考虑其进人曲线时由于走行部分具有最大磨耗产生的横向偏移量（限制值）。",
+      "line_start": 128,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "对于进人符合GB 146.2一2020 的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为 26m,转向架中心距为 18 m,最大容许宽度为 3 400 m",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2376,
+        3297
+      ],
+      "own_text_span": [
+        2376,
+        3297
+      ],
+      "first_sentence": "对于进人符合GB 146.2一2020 的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为 26m,转向架中心距为 18 m,最大容许宽度为 3 400 mm;",
+      "line_start": 130,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "对于进人不符合GB146.2一2020的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为13.22 m,转向架中心距为9.35 m,最大容许宽度为 3 40",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3297,
+        3542
+      ],
+      "own_text_span": [
+        3297,
+        3542
+      ],
+      "first_sentence": "对于进人不符合GB146.2一2020的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为13.22 m,转向架中心距为9.35 m,最大容许宽度为 3 400 mm,其在曲线半径为 300 m 的计算曲线上,中部和端部最大偏移量均为36",
+      "line_start": 174,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "机车车辆设计时,应考虑机车车辆的构造和线路运用条件，保证机车车辆与站台等建（构)筑物之间的安全距离，机车车辆正常运行时任何部分不应与线路两侧的设备设施发生干涉",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3542,
+        3628
+      ],
+      "own_text_span": [
+        3542,
+        3628
+      ],
+      "first_sentence": "机车车辆设计时,应考虑机车车辆的构造和线路运用条件，保证机车车辆与站台等建（构)筑物之间的安全距离，机车车辆正常运行时任何部分不应与线路两侧的设备设施发生干涉。",
+      "line_start": 179,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "铁路机车车辆限界图",
+      "page_start": 5,
+      "page_end": 7,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3628,
+        4919
+      ],
+      "own_text_span": [
+        3628,
+        3641
+      ],
+      "first_sentence": "钅铁路机车车辆限界图",
+      "line_start": 182,
+      "fixed_title": "铁路机车车辆限界图",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "机车车辆上部限界图机车车辆上部限界为车限-1A，见图1",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3641,
+        3932
+      ],
+      "own_text_span": [
+        3641,
+        3932
+      ],
+      "first_sentence": "机车车辆上部限界图机车车辆上部限界为车限-1A，见图1。",
+      "line_start": 184,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "机车车辆下部限界图",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7",
+      "children": [
+        "7.2.1",
+        "7.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3932,
+        4558
+      ],
+      "own_text_span": [
+        3932,
+        3947
+      ],
+      "first_sentence": "机车车辆下部限界图",
+      "line_start": 221,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    {
+      "clause_no": "7.2.1",
+      "node_type": "clause",
+      "title": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "7.2",
+      "children": [
+        "图2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3947,
+        4214
+      ],
+      "own_text_span": [
+        3947,
+        4204
+      ],
+      "first_sentence": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2。",
+      "line_start": 223,
+      "parent_title": "机车车辆下部限界图",
+      "parent_first_sentence": "机车车辆下部限界图"
+    },
+    {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "车限-1B",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "7.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4204,
+        4214
+      ],
+      "own_text_span": [
+        4204,
+        4214
+      ],
+      "first_sentence": "车限-1B",
+      "line_start": 244,
+      "parent_title": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2",
+      "parent_first_sentence": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2。"
+    },
+    {
+      "clause_no": "7.2.2",
+      "node_type": "clause",
+      "title": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7.2",
+      "children": [
+        "图3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4214,
+        4558
+      ],
+      "own_text_span": [
+        4214,
+        4506
+      ],
+      "first_sentence": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3。",
+      "line_start": 246,
+      "parent_title": "机车车辆下部限界图",
+      "parent_first_sentence": "机车车辆下部限界图"
+    },
+    {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "车限-1C4<!-- page",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4506,
+        4558
+      ],
+      "own_text_span": [
+        4506,
+        4558
+      ],
+      "first_sentence": "车限-1C4<!-- page:",
+      "line_start": 268,
+      "parent_title": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3",
+      "parent_first_sentence": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3。"
+    },
+    {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7",
+      "children": [
+        "图4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4558,
+        4731
+      ],
+      "own_text_span": [
+        4558,
+        4722
+      ],
+      "first_sentence": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4。",
+      "line_start": 277,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    {
+      "clause_no": "图4",
+      "node_type": "figure",
+      "title": "车限-2",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4722,
+        4731
+      ],
+      "own_text_span": [
+        4722,
+        4731
+      ],
+      "first_sentence": "车限-2",
+      "line_start": 295,
+      "parent_title": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4",
+      "parent_first_sentence": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4。"
+    },
+    {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7",
+      "children": [
+        "图5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4731,
+        4919
+      ],
+      "own_text_span": [
+        4731,
+        4910
+      ],
+      "first_sentence": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5。",
+      "line_start": 297,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    {
+      "clause_no": "图5",
+      "node_type": "figure",
+      "title": "车限-3",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4910,
+        4919
+      ],
+      "own_text_span": [
+        4910,
+        4919
+      ],
+      "first_sentence": "车限-3",
+      "line_start": 317,
+      "parent_title": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5",
+      "parent_first_sentence": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5。"
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1218,
+        1275
+      ],
+      "own_text_span": [
+        1218,
+        1275
+      ],
+      "first_sentence": "范围GB146 的本部分规定了1 435 mm 标准轨距铁路机车车辆限界本部分适用于标准轨距机车车辆。",
+      "line_start": 73,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1275,
+        1357
+      ],
+      "own_text_span": [
+        1275,
+        1357
+      ],
+      "first_sentence": "规范性引用文件件。",
+      "line_start": 78,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1357,
+        1500
+      ],
+      "own_text_span": [
+        1357,
+        1381
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 83,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "机车车辆限界rolling stock gauge与线路中心线垂直的，限制机车车辆外形尺寸的极限横断面轮廓",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1381,
+        1440
+      ],
+      "own_text_span": [
+        1381,
+        1440
+      ],
+      "first_sentence": "机车车辆限界rolling stock gauge与线路中心线垂直的，限制机车车辆外形尺寸的极限横断面轮廓",
+      "line_start": 86,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "计算车辆basic car在确定机车车辆最大宽度缩减量时所采用的具有给定车体长度和转向架中心距的名义车辆",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1440,
+        1500
+      ],
+      "own_text_span": [
+        1440,
+        1500
+      ],
+      "first_sentence": "计算车辆basic car在确定机车车辆最大宽度缩减量时所采用的具有给定车体长度和转向架中心距的名义车辆。",
+      "line_start": 89,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "总则",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": null,
+      "children": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1500,
+        1880
+      ],
+      "own_text_span": [
+        1500,
+        1506
+      ],
+      "first_sentence": "总则",
+      "line_start": 93,
+      "fixed_title": "总则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "4.1": {
+      "clause_no": "4.1",
+      "node_type": "clause",
+      "title": "机车车辆限界中心线为通过平直线路中心的垂直线",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1506,
+        1570
+      ],
+      "own_text_span": [
+        1506,
+        1570
+      ],
+      "first_sentence": "机车车辆限界中心线为通过平直线路中心的垂直线。",
+      "line_start": 95,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "4.2": {
+      "clause_no": "4.2",
+      "node_type": "clause",
+      "title": "机车车辆限界分为上部限界和下部限界",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1570,
+        1711
+      ],
+      "own_text_span": [
+        1570,
+        1711
+      ],
+      "first_sentence": "机车车辆限界分为上部限界和下部限界。",
+      "line_start": 97,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "4.3": {
+      "clause_no": "4.3",
+      "node_type": "clause",
+      "title": "机车车辆无论是空车或是重车,无论是具有最大标准公差的新车，或是具有最大标准公差和磨耗限度的旧车，停放在水平直线上，无侧向倾斜与偏移，仅在停车时需要探出的部分应处",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1711,
+        1831
+      ],
+      "own_text_span": [
+        1711,
+        1831
+      ],
+      "first_sentence": "机车车辆无论是空车或是重车,无论是具有最大标准公差的新车，或是具有最大标准公差和磨耗限度的旧车，停放在水平直线上，无侧向倾斜与偏移，仅在停车时需要探出的部分应处收回状态，除升起的受电弓以外，其他任何部分应容纳在机车车辆限界之内。",
+      "line_start": 100,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "4.4": {
+      "clause_no": "4.4",
+      "node_type": "clause",
+      "title": "机车车辆设计制造时，无论是基本尺寸或是公差尺寸都不应超过限界所规定的极限横断面轮廓线",
+      "page_start": 3,
+      "page_end": 3,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1831,
+        1880
+      ],
+      "own_text_span": [
+        1831,
+        1880
+      ],
+      "first_sentence": "机车车辆设计制造时，无论是基本尺寸或是公差尺寸都不应超过限界所规定的极限横断面轮廓线。",
+      "line_start": 103,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "机车车辆垂直轮廓尺寸",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1880,
+        2306
+      ],
+      "own_text_span": [
+        1880,
+        1894
+      ],
+      "first_sentence": "机车车辆垂直轮廓尺寸",
+      "line_start": 106,
+      "fixed_title": "机车车辆垂直轮廓尺寸",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "新造（生产后未经运用)机车车辆上部在空载状态下其垂直面内最大尺寸，可按车限-1A的最大尺寸设计制造",
+      "page_start": 3,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1894,
+        1991
+      ],
+      "own_text_span": [
+        1894,
+        1991
+      ],
+      "first_sentence": "新造（生产后未经运用)机车车辆上部在空载状态下其垂直面内最大尺寸，可按车限-1A的最大尺寸设计制造。",
+      "line_start": 108,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "新造机车车辆下部设计制造垂直尺寸在计入静载下（或整备状态下）的弹簧静挠度以及最大磨耗后，不应小于车限-1B或车限-1C所规定的垂直尺寸",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        1991,
+        2065
+      ],
+      "own_text_span": [
+        1991,
+        2065
+      ],
+      "first_sentence": "新造机车车辆下部设计制造垂直尺寸在计入静载下（或整备状态下）的弹簧静挠度以及最大磨耗后，不应小于车限-1B或车限-1C所规定的垂直尺寸。",
+      "line_start": 116,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    "5.3": {
+      "clause_no": "5.3",
+      "node_type": "clause",
+      "title": "通过自动化、机械化驼峰车辆减速器的货车，其下部设计制造垂直尺寸在计人静载下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在制动或工作位置时的货车下部限界车限-2",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2065,
+        2161
+      ],
+      "own_text_span": [
+        2065,
+        2161
+      ],
+      "first_sentence": "通过自动化、机械化驼峰车辆减速器的货车，其下部设计制造垂直尺寸在计人静载下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在制动或工作位置时的货车下部限界车限-2所规定的垂直尺寸。",
+      "line_start": 118,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    "5.4": {
+      "clause_no": "5.4",
+      "node_type": "clause",
+      "title": "通过自动化、机械化驼峰车辆减速器的调车机车，其下部设计制造垂直尺寸在计人整备状态下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在缓解位置时的调车机车下部限界车",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2161,
+        2259
+      ],
+      "own_text_span": [
+        2161,
+        2259
+      ],
+      "first_sentence": "通过自动化、机械化驼峰车辆减速器的调车机车，其下部设计制造垂直尺寸在计人整备状态下的弹簧静挠度以及最大磨耗后，不应小于车辆减速器在缓解位置时的调车机车下部限界车限-3所规定的垂直尺寸。",
+      "line_start": 121,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    "5.5": {
+      "clause_no": "5.5",
+      "node_type": "clause",
+      "title": "在按5.2～5.4确定新造车下部设计制造垂直尺寸时，不需另计入其动载下的弹簧动度",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2259,
+        2306
+      ],
+      "own_text_span": [
+        2259,
+        2306
+      ],
+      "first_sentence": "在按5.2～5.4确定新造车下部设计制造垂直尺寸时，不需另计入其动载下的弹簧动度。",
+      "line_start": 124,
+      "parent_title": "机车车辆垂直轮廓尺寸",
+      "parent_first_sentence": "机车车辆垂直轮廓尺寸"
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "机车车辆最大容许宽度",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2306,
+        3628
+      ],
+      "own_text_span": [
+        2306,
+        2320
+      ],
+      "first_sentence": "机车车辆最大容许宽度",
+      "line_start": 126,
+      "fixed_title": "机车车辆最大容许宽度",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "在确定机车车辆最大容许宽度时，不考虑其进人曲线时由于走行部分具有最大磨耗产生的横向偏移量（限制值）",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2320,
+        2376
+      ],
+      "own_text_span": [
+        2320,
+        2376
+      ],
+      "first_sentence": "在确定机车车辆最大容许宽度时，不考虑其进人曲线时由于走行部分具有最大磨耗产生的横向偏移量（限制值）。",
+      "line_start": 128,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "对于进人符合GB 146.2一2020 的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为 26m,转向架中心距为 18 m,最大容许宽度为 3 400 m",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2376,
+        3297
+      ],
+      "own_text_span": [
+        2376,
+        3297
+      ],
+      "first_sentence": "对于进人符合GB 146.2一2020 的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为 26m,转向架中心距为 18 m,最大容许宽度为 3 400 mm;",
+      "line_start": 130,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    "6.3": {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "对于进人不符合GB146.2一2020的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为13.22 m,转向架中心距为9.35 m,最大容许宽度为 3 40",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3297,
+        3542
+      ],
+      "own_text_span": [
+        3297,
+        3542
+      ],
+      "first_sentence": "对于进人不符合GB146.2一2020的标准轨距铁路线路运行的机车车辆,计算车辆的车体长度为13.22 m,转向架中心距为9.35 m,最大容许宽度为 3 400 mm,其在曲线半径为 300 m 的计算曲线上,中部和端部最大偏移量均为36",
+      "line_start": 174,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    "6.4": {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "机车车辆设计时,应考虑机车车辆的构造和线路运用条件，保证机车车辆与站台等建（构)筑物之间的安全距离，机车车辆正常运行时任何部分不应与线路两侧的设备设施发生干涉",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3542,
+        3628
+      ],
+      "own_text_span": [
+        3542,
+        3628
+      ],
+      "first_sentence": "机车车辆设计时,应考虑机车车辆的构造和线路运用条件，保证机车车辆与站台等建（构)筑物之间的安全距离，机车车辆正常运行时任何部分不应与线路两侧的设备设施发生干涉。",
+      "line_start": 179,
+      "parent_title": "机车车辆最大容许宽度",
+      "parent_first_sentence": "机车车辆最大容许宽度"
+    },
+    "7": {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "铁路机车车辆限界图",
+      "page_start": 5,
+      "page_end": 7,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3628,
+        4919
+      ],
+      "own_text_span": [
+        3628,
+        3641
+      ],
+      "first_sentence": "钅铁路机车车辆限界图",
+      "line_start": 182,
+      "fixed_title": "铁路机车车辆限界图",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "7.1": {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "机车车辆上部限界图机车车辆上部限界为车限-1A，见图1",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3641,
+        3932
+      ],
+      "own_text_span": [
+        3641,
+        3932
+      ],
+      "first_sentence": "机车车辆上部限界图机车车辆上部限界为车限-1A，见图1。",
+      "line_start": 184,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    "7.2": {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "机车车辆下部限界图",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7",
+      "children": [
+        "7.2.1",
+        "7.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3932,
+        4558
+      ],
+      "own_text_span": [
+        3932,
+        3947
+      ],
+      "first_sentence": "机车车辆下部限界图",
+      "line_start": 221,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    "7.2.1": {
+      "clause_no": "7.2.1",
+      "node_type": "clause",
+      "title": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "7.2",
+      "children": [
+        "图2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3947,
+        4214
+      ],
+      "own_text_span": [
+        3947,
+        4204
+      ],
+      "first_sentence": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2。",
+      "line_start": 223,
+      "parent_title": "机车车辆下部限界图",
+      "parent_first_sentence": "机车车辆下部限界图"
+    },
+    "图2": {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "车限-1B",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "7.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4204,
+        4214
+      ],
+      "own_text_span": [
+        4204,
+        4214
+      ],
+      "first_sentence": "车限-1B",
+      "line_start": 244,
+      "parent_title": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2",
+      "parent_first_sentence": "进人GB 146.2一2020 中建限-1和建限-3 的机车车辆下部限界为车限-1B，见图 2。"
+    },
+    "7.2.2": {
+      "clause_no": "7.2.2",
+      "node_type": "clause",
+      "title": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7.2",
+      "children": [
+        "图3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4214,
+        4558
+      ],
+      "own_text_span": [
+        4214,
+        4506
+      ],
+      "first_sentence": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3。",
+      "line_start": 246,
+      "parent_title": "机车车辆下部限界图",
+      "parent_first_sentence": "机车车辆下部限界图"
+    },
+    "图3": {
+      "clause_no": "图3",
+      "node_type": "figure",
+      "title": "车限-1C4<!-- page",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4506,
+        4558
+      ],
+      "own_text_span": [
+        4506,
+        4558
+      ],
+      "first_sentence": "车限-1C4<!-- page:",
+      "line_start": 268,
+      "parent_title": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3",
+      "parent_first_sentence": "进入GB146.2一2020中建限-4的机车车辆下部限界为车限-1C，见图3。"
+    },
+    "7.3": {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7",
+      "children": [
+        "图4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4558,
+        4731
+      ],
+      "own_text_span": [
+        4558,
+        4722
+      ],
+      "first_sentence": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4。",
+      "line_start": 277,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    "图4": {
+      "clause_no": "图4",
+      "node_type": "figure",
+      "title": "车限-2",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4722,
+        4731
+      ],
+      "own_text_span": [
+        4722,
+        4731
+      ],
+      "first_sentence": "车限-2",
+      "line_start": 295,
+      "parent_title": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4",
+      "parent_first_sentence": "通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界图通过驼峰车辆减速器（顶）（制动或工作位置）的货车下部限界为车限-2，见图4。"
+    },
+    "7.4": {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7",
+      "children": [
+        "图5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4731,
+        4919
+      ],
+      "own_text_span": [
+        4731,
+        4910
+      ],
+      "first_sentence": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5。",
+      "line_start": 297,
+      "parent_title": "铁路机车车辆限界图",
+      "parent_first_sentence": "钅铁路机车车辆限界图"
+    },
+    "图5": {
+      "clause_no": "图5",
+      "node_type": "figure",
+      "title": "车限-3",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4910,
+        4919
+      ],
+      "own_text_span": [
+        4910,
+        4919
+      ],
+      "first_sentence": "车限-3",
+      "line_start": 317,
+      "parent_title": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5",
+      "parent_first_sentence": "通过驼峰车辆减速器（顶）（缓解位置）的调车机车下部限界图通过驼峰车辆减速器（顶）（缓解位置)的调车机车下部限界为车限-3，见图5。"
+    }
+  }
+}

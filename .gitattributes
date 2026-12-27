@@ -1,0 +1,4 @@
+# Revision 11: keep text inputs LF so Linux scripts, Docker context hashes and
+# `git archive` release builds are stable across Windows checkouts with
+# core.autocrlf=true. Binary files are left unchanged by text=auto.
+* text=auto eol=lf

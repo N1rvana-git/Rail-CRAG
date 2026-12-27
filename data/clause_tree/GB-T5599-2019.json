@@ -1,0 +1,6125 @@
+{
+  "standard_no": "GB/T 5599-2019",
+  "source_file": "markdown/GB-T5599-2019.md",
+  "body_start_offset": 1927,
+  "nodes": [
+    {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1927,
+        2131
+      ],
+      "own_text_span": [
+        1927,
+        2131
+      ],
+      "first_sentence": "范围本标准规定了标准轨距机车车辆在线路上进行动力学性能试验鉴定的方法和评定指标。",
+      "line_start": 109,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2131,
+        2384
+      ],
+      "own_text_span": [
+        2131,
+        2384
+      ],
+      "first_sentence": "规范性引用文件下列文件对于本文件的应用是必不可少的。",
+      "line_start": 117,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2384,
+        2913
+      ],
+      "own_text_span": [
+        2384,
+        2407
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 126,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "最高运营速度maximum operating speed机车车辆能够适应长期持续运行的最高速度注",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2407,
+        2484
+      ],
+      "own_text_span": [
+        2407,
+        2484
+      ],
+      "first_sentence": "最高运营速度maximum operating speed机车车辆能够适应长期持续运行的最高速度注：",
+      "line_start": 129,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "运营速度operating speed运输组织、线路、信号和机车车辆综合决定的运用速度",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2484,
+        2556
+      ],
+      "own_text_span": [
+        2484,
+        2556
+      ],
+      "first_sentence": "运营速度operating speed运输组织、线路、信号和机车车辆综合决定的运用速度。",
+      "line_start": 133,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "允许欠超高permissible cant deficiency机车车辆通过曲线时允许最大未被平衡的超高",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2556,
+        2633
+      ],
+      "own_text_span": [
+        2556,
+        2633
+      ],
+      "first_sentence": "允许欠超高permissible cant deficiency机车车辆通过曲线时允许最大未被平衡的超高。",
+      "line_start": 137,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "轮轨力wheel-rail interaction force车轮和钢轨之间的相互作用力",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2633,
+        2728
+      ],
+      "own_text_span": [
+        2633,
+        2728
+      ],
+      "first_sentence": "轮轨力wheel-rail interaction force车轮和钢轨之间的相互作用力。",
+      "line_start": 141,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.5",
+      "node_type": "clause",
+      "title": "轮轴横向力wheelset lateral force左右轮轨横向力的向量和",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2728,
+        2834
+      ],
+      "own_text_span": [
+        2728,
+        2834
+      ],
+      "first_sentence": "轮轴横向力wheelset lateral force左右轮轨横向力的向量和。",
+      "line_start": 145,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "3.6",
+      "node_type": "clause",
+      "title": "振动加速度vibration acceleration在轴箱、转向架和车体等部件上测得的线性加速度注",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2834,
+        2913
+      ],
+      "own_text_span": [
+        2834,
+        2913
+      ],
+      "first_sentence": "振动加速度vibration acceleration在轴箱、转向架和车体等部件上测得的线性加速度注：",
+      "line_start": 155,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "符号",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": null,
+      "children": [
+        "表１"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2913,
+        3817
+      ],
+      "own_text_span": [
+        2913,
+        2928
+      ],
+      "first_sentence": "符号符号及单位见表1。",
+      "line_start": 160,
+      "fixed_title": "符号",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "表１",
+      "node_type": "table",
+      "title": "符号| 序号 |  |  | 名称 | 符号 | 单位 ||---|---|---|---|---|---|| 1 |  | 车体纵向振动加速度 |  | X+",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2928,
+        3817
+      ],
+      "own_text_span": [
+        2928,
+        3817
+      ],
+      "first_sentence": "符号| 序号 |  |  | 名称 | 符号 | 单位 ||---|---|---|---|---|---|| 1 |  | 车体纵向振动加速度 |  | X+ D | m/s2 || 2 |  | 车体横向振动加速度 |  | aty |",
+      "line_start": 163,
+      "parent_title": "符号",
+      "parent_first_sentence": "符号符号及单位见表1。"
+    },
+    {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "机车车辆坐标系",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3817,
+        4085
+      ],
+      "own_text_span": [
+        3817,
+        3828
+      ],
+      "first_sentence": "机车车辆坐标系",
+      "line_start": 205,
+      "fixed_title": "机车车辆坐标系",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "5",
+      "children": [
+        "图1"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3828,
+        3985
+      ],
+      "own_text_span": [
+        3828,
+        3968
+      ],
+      "first_sentence": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向。",
+      "line_start": 207,
+      "parent_title": "机车车辆坐标系",
+      "parent_first_sentence": "机车车辆坐标系"
+    },
+    {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "机车车辆动力学试验的坐标系",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "5.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3968,
+        3985
+      ],
+      "own_text_span": [
+        3968,
+        3985
+      ],
+      "first_sentence": "机车车辆动力学试验的坐标系",
+      "line_start": 218,
+      "parent_title": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向",
+      "parent_first_sentence": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向。"
+    },
+    {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "测点命名规则首先沿运行方向依次进行顺位命名，如图 1中的i",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3985,
+        4085
+      ],
+      "own_text_span": [
+        3985,
+        4085
+      ],
+      "first_sentence": "测点命名规则首先沿运行方向依次进行顺位命名，如图 1中的i。",
+      "line_start": 220,
+      "parent_title": "机车车辆坐标系",
+      "parent_first_sentence": "机车车辆坐标系"
+    },
+    {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "总则",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4085,
+        4376
+      ],
+      "own_text_span": [
+        4085,
+        4091
+      ],
+      "first_sentence": "总则",
+      "line_start": 226,
+      "fixed_title": "总则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "机车车辆动力学性能的鉴定应通过线路试验的方法进行",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4091,
+        4121
+      ],
+      "own_text_span": [
+        4091,
+        4121
+      ],
+      "first_sentence": "机车车辆动力学性能的鉴定应通过线路试验的方法进行。",
+      "line_start": 228,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "机车车辆出厂应经不少于 5X103km的磨合运行后，经检查走行部技术状态正常，方可进行动力学性能试验鉴定，供需双方另有规定的除外",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4121,
+        4192
+      ],
+      "own_text_span": [
+        4121,
+        4192
+      ],
+      "first_sentence": "机车车辆出厂应经不少于 5X103km的磨合运行后，经检查走行部技术状态正常，方可进行动力学性能试验鉴定，供需双方另有规定的除外。",
+      "line_start": 229,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "试验前应确认下列参数",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4192,
+        4332
+      ],
+      "own_text_span": [
+        4192,
+        4332
+      ],
+      "first_sentence": "试验前应确认下列参数：",
+      "line_start": 231,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "钢轨表面宜处于干燥状态",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4332,
+        4376
+      ],
+      "own_text_span": [
+        4332,
+        4376
+      ],
+      "first_sentence": "钢轨表面宜处于干燥状态。",
+      "line_start": 237,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "试验条件",
+      "page_start": 6,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4376,
+        6384
+      ],
+      "own_text_span": [
+        4376,
+        4384
+      ],
+      "first_sentence": "i试验条件",
+      "line_start": 239,
+      "fixed_title": "试验条件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "一般规则试验运行条件应考虑线路等级、试验速度、欠超高、曲线半径、编组和运行方向等因素",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4384,
+        4477
+      ],
+      "own_text_span": [
+        4384,
+        4477
+      ],
+      "first_sentence": "一般规则试验运行条件应考虑线路等级、试验速度、欠超高、曲线半径、编组和运行方向等因素。",
+      "line_start": 241,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "试验区段和采样要求",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "7",
+      "children": [
+        "7.2.1",
+        "7.2.2",
+        "7.2.3",
+        "7.2.4",
+        "7.2.5",
+        "7.2.6"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4477,
+        5653
+      ],
+      "own_text_span": [
+        4477,
+        4492
+      ],
+      "first_sentence": "试验区段和采样要求",
+      "line_start": 250,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    {
+      "clause_no": "7.2.1",
+      "node_type": "clause",
+      "title": "试验区段分类试验区段分为直线、大半径曲线、小半径曲线、直向通过道岔和侧向通过道岔",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4492,
+        4542
+      ],
+      "own_text_span": [
+        4492,
+        4542
+      ],
+      "first_sentence": "试验区段分类试验区段分为直线、大半径曲线、小半径曲线、直向通过道岔和侧向通过道岔",
+      "line_start": 252,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    {
+      "clause_no": "7.2.2",
+      "node_type": "clause",
+      "title": "直线区段",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2",
+      "children": [
+        "7.2.2.1",
+        "7.2.2.2",
+        "7.2.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4542,
+        4660
+      ],
+      "own_text_span": [
+        4542,
+        4554
+      ],
+      "first_sentence": "直线区段",
+      "line_start": 256,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    {
+      "clause_no": "7.2.2.1",
+      "node_type": "clause",
+      "title": "最高试验速度Vmax为 1.1 倍的mopr或 mopr十10 km/h,取两者大值",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4554,
+        4617
+      ],
+      "own_text_span": [
+        4554,
+        4617
+      ],
+      "first_sentence": "最高试验速度Vmax为 1.1 倍的mopr或 mopr十10 km/h,取两者大值。",
+      "line_start": 258,
+      "parent_title": "直线区段",
+      "parent_first_sentence": "直线区段"
+    },
+    {
+      "clause_no": "7.2.2.2",
+      "node_type": "clause",
+      "title": "每个速度级采样段数N≥25",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4617,
+        4640
+      ],
+      "own_text_span": [
+        4617,
+        4640
+      ],
+      "first_sentence": "每个速度级采样段数N≥25。",
+      "line_start": 260,
+      "parent_title": "直线区段",
+      "parent_first_sentence": "直线区段"
+    },
+    {
+      "clause_no": "7.2.2.3",
+      "node_type": "clause",
+      "title": "样长度容差为10%",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4640,
+        4660
+      ],
+      "own_text_span": [
+        4640,
+        4660
+      ],
+      "first_sentence": "样长度容差为10%。",
+      "line_start": 261,
+      "parent_title": "直线区段",
+      "parent_first_sentence": "直线区段"
+    },
+    {
+      "clause_no": "7.2.3",
+      "node_type": "clause",
+      "title": "大半径曲线区段",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.3.1",
+        "7.2.3.2",
+        "7.2.3.3",
+        "7.2.3.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4660,
+        5141
+      ],
+      "own_text_span": [
+        4660,
+        4675
+      ],
+      "first_sentence": "大半径曲线区段",
+      "line_start": 264,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    {
+      "clause_no": "7.2.3.1",
+      "node_type": "clause",
+      "title": "表 3选取",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3",
+      "children": [
+        "表2",
+        "表3"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4675,
+        4889
+      ],
+      "own_text_span": [
+        4675,
+        4691
+      ],
+      "first_sentence": "表 3选取。",
+      "line_start": 266,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    {
+      "clause_no": "表2",
+      "node_type": "table",
+      "title": "普速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 3 500160 2 000120 1 200600",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3.1",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        4691,
+        4765
+      ],
+      "own_text_span": [
+        4691,
+        4765
+      ],
+      "first_sentence": "普速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 3 500160 2 000120 1 200600",
+      "line_start": 269,
+      "parent_title": "表 3选取",
+      "parent_first_sentence": "表 3选取。"
+    },
+    {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "高速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 客运专线2 200有轨道3 500250无碓轨道3 200有碓轨道5 000300无诈轨",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3.1",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        4765,
+        4889
+      ],
+      "own_text_span": [
+        4765,
+        4889
+      ],
+      "first_sentence": "高速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 客运专线2 200有轨道3 500250无碓轨道3 200有碓轨道5 000300无诈轨道5 000有碓轨道7 000350无碓轨道7 000",
+      "line_start": 278,
+      "parent_title": "表 3选取",
+      "parent_first_sentence": "表 3选取。"
+    },
+    {
+      "clause_no": "7.2.3.2",
+      "node_type": "clause",
+      "title": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于~opr",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4889,
+        4965
+      ],
+      "own_text_span": [
+        4889,
+        4965
+      ],
+      "first_sentence": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于~opr。",
+      "line_start": 293,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.3.3",
+      "node_type": "clause",
+      "title": "采样段数 N≥25",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4965,
+        4984
+      ],
+      "own_text_span": [
+        4965,
+        4984
+      ],
+      "first_sentence": "采样段数 N≥25。",
+      "line_start": 295,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.3.4",
+      "node_type": "clause",
+      "title": "每段采样长度",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "7.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4984,
+        5141
+      ],
+      "own_text_span": [
+        4984,
+        5141
+      ],
+      "first_sentence": "每段采样长度:",
+      "line_start": 296,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.4",
+      "node_type": "clause",
+      "title": "小半径曲线区段",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.4.1",
+        "7.2.4.2",
+        "7.2.4.3",
+        "7.2.4.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5141,
+        5351
+      ],
+      "own_text_span": [
+        5141,
+        5155
+      ],
+      "first_sentence": "小半径曲线区段",
+      "line_start": 305,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    {
+      "clause_no": "7.2.4.1",
+      "node_type": "clause",
+      "title": "小半径曲线半径R 范围",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5155,
+        5191
+      ],
+      "own_text_span": [
+        5155,
+        5191
+      ],
+      "first_sentence": "小半径曲线半径R 范围:",
+      "line_start": 306,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.4.2",
+      "node_type": "clause",
+      "title": "最高试验速度 max为 1.1 倍的 opr，困难条件下不应低于opr",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5191,
+        5268
+      ],
+      "own_text_span": [
+        5191,
+        5268
+      ],
+      "first_sentence": "最高试验速度 max为 1.1 倍的 opr，困难条件下不应低于opr。",
+      "line_start": 307,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.4.3",
+      "node_type": "clause",
+      "title": "采样段数N≥25",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5268,
+        5286
+      ],
+      "own_text_span": [
+        5268,
+        5286
+      ],
+      "first_sentence": "采样段数N≥25。",
+      "line_start": 309,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.4.4",
+      "node_type": "clause",
+      "title": "每段采样长度",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5286,
+        5351
+      ],
+      "own_text_span": [
+        5286,
+        5351
+      ],
+      "first_sentence": "每段采样长度：",
+      "line_start": 310,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    {
+      "clause_no": "7.2.5",
+      "node_type": "clause",
+      "title": "直向通过道岔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.5.1",
+        "7.2.5.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5351,
+        5511
+      ],
+      "own_text_span": [
+        5351,
+        5364
+      ],
+      "first_sentence": "直向通过道岔",
+      "line_start": 312,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    {
+      "clause_no": "7.2.5.1",
+      "node_type": "clause",
+      "title": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于 opr",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5364,
+        5469
+      ],
+      "own_text_span": [
+        5364,
+        5469
+      ],
+      "first_sentence": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于 opr。",
+      "line_start": 313,
+      "parent_title": "直向通过道岔",
+      "parent_first_sentence": "直向通过道岔"
+    },
+    {
+      "clause_no": "7.2.5.2",
+      "node_type": "clause",
+      "title": "直向通过的每一个道岔区作为一个采样段",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5469,
+        5511
+      ],
+      "own_text_span": [
+        5469,
+        5511
+      ],
+      "first_sentence": "直向通过的每一个道岔区作为一个采样段。",
+      "line_start": 315,
+      "parent_title": "直向通过道岔",
+      "parent_first_sentence": "直向通过道岔"
+    },
+    {
+      "clause_no": "7.2.6",
+      "node_type": "clause",
+      "title": "侧向通过道岔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.6.1",
+        "7.2.6.2",
+        "7.2.6.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5511,
+        5653
+      ],
+      "own_text_span": [
+        5511,
+        5525
+      ],
+      "first_sentence": "侧向通过道岔",
+      "line_start": 316,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    {
+      "clause_no": "7.2.6.1",
+      "node_type": "clause",
+      "title": "最高试验速度~max为 1.1 倍的 opr，困难条件下不应低于~opr",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.6",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5525,
+        5588
+      ],
+      "own_text_span": [
+        5525,
+        5588
+      ],
+      "first_sentence": "最高试验速度~max为 1.1 倍的 opr，困难条件下不应低于~opr。",
+      "line_start": 318,
+      "parent_title": "侧向通过道岔",
+      "parent_first_sentence": "侧向通过道岔"
+    },
+    {
+      "clause_no": "7.2.6.2",
+      "node_type": "clause",
+      "title": "侧向通过的道岔为12号道岔或9号道岔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.6",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5588,
+        5616
+      ],
+      "own_text_span": [
+        5588,
+        5616
+      ],
+      "first_sentence": "侧向通过的道岔为12号道岔或9号道岔。",
+      "line_start": 319,
+      "parent_title": "侧向通过道岔",
+      "parent_first_sentence": "侧向通过道岔"
+    },
+    {
+      "clause_no": "7.2.6.3",
+      "node_type": "clause",
+      "title": "侧向通过的每一个道岔区作为一个采样段",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.6",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5616,
+        5653
+      ],
+      "own_text_span": [
+        5616,
+        5653
+      ],
+      "first_sentence": "侧向通过的每一个道岔区作为一个采样段。",
+      "line_start": 320,
+      "parent_title": "侧向通过道岔",
+      "parent_first_sentence": "侧向通过道岔"
+    },
+    {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "被试机车车辆",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7",
+      "children": [
+        "7.3.1",
+        "7.3.2",
+        "7.3.3",
+        "7.3.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5653,
+        6039
+      ],
+      "own_text_span": [
+        5653,
+        5665
+      ],
+      "first_sentence": "被试机车车辆",
+      "line_start": 321,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    {
+      "clause_no": "7.3.1",
+      "node_type": "clause",
+      "title": "机械特性",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [
+        "7.3.1.1",
+        "7.3.1.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5665,
+        5781
+      ],
+      "own_text_span": [
+        5665,
+        5677
+      ],
+      "first_sentence": "机械特性",
+      "line_start": 323,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    {
+      "clause_no": "7.3.1.1",
+      "node_type": "clause",
+      "title": "鉴定试验时制造厂应提供被试机车车辆相关特性参数，并确认其状态正常、符合规定要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5677,
+        5726
+      ],
+      "own_text_span": [
+        5677,
+        5726
+      ],
+      "first_sentence": "鉴定试验时制造厂应提供被试机车车辆相关特性参数，并确认其状态正常、符合规定要求。",
+      "line_start": 325,
+      "parent_title": "机械特性",
+      "parent_first_sentence": "机械特性"
+    },
+    {
+      "clause_no": "7.3.1.2",
+      "node_type": "clause",
+      "title": "对于带有摩擦减振装置的货车转向架应测量相对摩擦系数，方法见附录A，测得的结果记入试验报告",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5726,
+        5781
+      ],
+      "own_text_span": [
+        5726,
+        5781
+      ],
+      "first_sentence": "对于带有摩擦减振装置的货车转向架应测量相对摩擦系数，方法见附录A，测得的结果记入试验报告。",
+      "line_start": 326,
+      "parent_title": "机械特性",
+      "parent_first_sentence": "机械特性"
+    },
+    {
+      "clause_no": "7.3.2",
+      "node_type": "clause",
+      "title": "载荷状态",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [
+        "7.3.2.1",
+        "7.3.2.2",
+        "7.3.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5781,
+        5871
+      ],
+      "own_text_span": [
+        5781,
+        5793
+      ],
+      "first_sentence": "载荷状态",
+      "line_start": 328,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    {
+      "clause_no": "7.3.2.1",
+      "node_type": "clause",
+      "title": "机车试验应在整备状态下进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5793,
+        5816
+      ],
+      "own_text_span": [
+        5793,
+        5816
+      ],
+      "first_sentence": "机车试验应在整备状态下进行。",
+      "line_start": 330,
+      "parent_title": "载荷状态",
+      "parent_first_sentence": "载荷状态"
+    },
+    {
+      "clause_no": "7.3.2.2",
+      "node_type": "clause",
+      "title": "客车和动车组试验应在整备状态下进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5816,
+        5842
+      ],
+      "own_text_span": [
+        5816,
+        5842
+      ],
+      "first_sentence": "客车和动车组试验应在整备状态下进行",
+      "line_start": 331,
+      "parent_title": "载荷状态",
+      "parent_first_sentence": "载荷状态"
+    },
+    {
+      "clause_no": "7.3.2.3",
+      "node_type": "clause",
+      "title": "货车试验应在空车和标记载重状态下分别进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5842,
+        5871
+      ],
+      "own_text_span": [
+        5842,
+        5871
+      ],
+      "first_sentence": "货车试验应在空车和标记载重状态下分别进行",
+      "line_start": 332,
+      "parent_title": "载荷状态",
+      "parent_first_sentence": "载荷状态"
+    },
+    {
+      "clause_no": "7.3.3",
+      "node_type": "clause",
+      "title": "车轮轮缘踏面外形",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [
+        "7.3.3.1",
+        "7.3.3.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5871,
+        5984
+      ],
+      "own_text_span": [
+        5871,
+        5887
+      ],
+      "first_sentence": "车轮轮缘踏面外形",
+      "line_start": 333,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    {
+      "clause_no": "7.3.3.1",
+      "node_type": "clause",
+      "title": "车轮轮缘踏面应无擦伤、剥离等异常情况",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5887,
+        5914
+      ],
+      "own_text_span": [
+        5887,
+        5914
+      ],
+      "first_sentence": "车轮轮缘踏面应无擦伤、剥离等异常情况",
+      "line_start": 335,
+      "parent_title": "车轮轮缘踏面外形",
+      "parent_first_sentence": "车轮轮缘踏面外形"
+    },
+    {
+      "clause_no": "7.3.3.2",
+      "node_type": "clause",
+      "title": "应记录被试机车车辆的轮缘踏面外形，确认其状态正常并将结果记入试验报告",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5914,
+        5984
+      ],
+      "own_text_span": [
+        5914,
+        5984
+      ],
+      "first_sentence": "应记录被试机车车辆的轮缘踏面外形，确认其状态正常并将结果记入试验报告。",
+      "line_start": 336,
+      "parent_title": "车轮轮缘踏面外形",
+      "parent_first_sentence": "车轮轮缘踏面外形"
+    },
+    {
+      "clause_no": "7.3.4",
+      "node_type": "clause",
+      "title": "空气弹簧失气后的运行试验",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5984,
+        6039
+      ],
+      "own_text_span": [
+        5984,
+        6039
+      ],
+      "first_sentence": "空气弹簧失气后的运行试验。",
+      "line_start": 338,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "编组和运行方向",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "7",
+      "children": [
+        "7.4.1",
+        "7.4.2",
+        "7.4.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6039,
+        6361
+      ],
+      "own_text_span": [
+        6039,
+        6052
+      ],
+      "first_sentence": "编组和运行方向",
+      "line_start": 342,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    {
+      "clause_no": "7.4.1",
+      "node_type": "clause",
+      "title": "一般规则试验列车编组和运行方向应考虑被试车运营当中可能遇到的运用工况，为简化试验可以只进行经<!-- page",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6052,
+        6179
+      ],
+      "own_text_span": [
+        6052,
+        6179
+      ],
+      "first_sentence": "一般规则试验列车编组和运行方向应考虑被试车运营当中可能遇到的运用工况，为简化试验可以只进行经<!-- page:",
+      "line_start": 344,
+      "parent_title": "编组和运行方向",
+      "parent_first_sentence": "编组和运行方向"
+    },
+    {
+      "clause_no": "7.4.2",
+      "node_type": "clause",
+      "title": "在列车中的位置",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4",
+      "children": [
+        "7.4.2.1",
+        "7.4.2.2",
+        "7.4.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6179,
+        6325
+      ],
+      "own_text_span": [
+        6179,
+        6194
+      ],
+      "first_sentence": "在列车中的位置",
+      "line_start": 356,
+      "parent_title": "编组和运行方向",
+      "parent_first_sentence": "编组和运行方向"
+    },
+    {
+      "clause_no": "7.4.2.1",
+      "node_type": "clause",
+      "title": "对于客车和货车，一般挂在试验列车的尾部",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6194,
+        6249
+      ],
+      "own_text_span": [
+        6194,
+        6249
+      ],
+      "first_sentence": "对于客车和货车，一般挂在试验列车的尾部。",
+      "line_start": 358,
+      "parent_title": "在列车中的位置",
+      "parent_first_sentence": "在列车中的位置"
+    },
+    {
+      "clause_no": "7.4.2.2",
+      "node_type": "clause",
+      "title": "对于机车，试验在牵引状态下进行",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6249,
+        6274
+      ],
+      "own_text_span": [
+        6249,
+        6274
+      ],
+      "first_sentence": "对于机车，试验在牵引状态下进行。",
+      "line_start": 360,
+      "parent_title": "在列车中的位置",
+      "parent_first_sentence": "在列车中的位置"
+    },
+    {
+      "clause_no": "7.4.2.3",
+      "node_type": "clause",
+      "title": "对于动车组或无法改变编组的列车组，则应在报告中说明被试车辆种类及其在列车中的位置",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6274,
+        6325
+      ],
+      "own_text_span": [
+        6274,
+        6325
+      ],
+      "first_sentence": "对于动车组或无法改变编组的列车组，则应在报告中说明被试车辆种类及其在列车中的位置。",
+      "line_start": 361,
+      "parent_title": "在列车中的位置",
+      "parent_first_sentence": "在列车中的位置"
+    },
+    {
+      "clause_no": "7.4.3",
+      "node_type": "clause",
+      "title": "运行方向客车和动车组试验应在正反两个运行方向上进行",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6325,
+        6361
+      ],
+      "own_text_span": [
+        6325,
+        6361
+      ],
+      "first_sentence": "运行方向客车和动车组试验应在正反两个运行方向上进行。",
+      "line_start": 363,
+      "parent_title": "编组和运行方向",
+      "parent_first_sentence": "编组和运行方向"
+    },
+    {
+      "clause_no": "7.5",
+      "node_type": "clause",
+      "title": "测试系统测试系统要求见附录B",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6361,
+        6384
+      ],
+      "own_text_span": [
+        6361,
+        6384
+      ],
+      "first_sentence": "测试系统测试系统要求见附录B。",
+      "line_start": 367,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    {
+      "clause_no": "8",
+      "node_type": "chapter",
+      "title": "测量参数",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "8.1",
+        "8.2",
+        "8.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        6384,
+        7033
+      ],
+      "own_text_span": [
+        6384,
+        6392
+      ],
+      "first_sentence": "测量参数",
+      "line_start": 371,
+      "fixed_title": "测量参数",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "8.1",
+      "node_type": "clause",
+      "title": "轮轨力轮轨横向力Q和轮轨垂向力P采用测力轮对方法测量",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6392,
+        6528
+      ],
+      "own_text_span": [
+        6392,
+        6528
+      ],
+      "first_sentence": "轮轨力轮轨横向力Q和轮轨垂向力P采用测力轮对方法测量。",
+      "line_start": 373,
+      "parent_title": "测量参数",
+      "parent_first_sentence": "测量参数"
+    },
+    {
+      "clause_no": "8.2",
+      "node_type": "clause",
+      "title": "振动加速度",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "8",
+      "children": [
+        "8.2.1",
+        "8.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6528,
+        6934
+      ],
+      "own_text_span": [
+        6528,
+        6539
+      ],
+      "first_sentence": "振动加速度",
+      "line_start": 379,
+      "parent_title": "测量参数",
+      "parent_first_sentence": "测量参数"
+    },
+    {
+      "clause_no": "8.2.1",
+      "node_type": "clause",
+      "title": "车体振动加速度",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "8.2",
+      "children": [
+        "8.2.1.1",
+        "8.2.1.2",
+        "8.2.1.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6539,
+        6878
+      ],
+      "own_text_span": [
+        6539,
+        6554
+      ],
+      "first_sentence": "车体振动加速度",
+      "line_start": 381,
+      "parent_title": "振动加速度",
+      "parent_first_sentence": "振动加速度"
+    },
+    {
+      "clause_no": "8.2.1.1",
+      "node_type": "clause",
+      "title": "机车车体垂向和横向振动加速度测点布置在底架纵向中心线的前牵引梁上和司机座椅基础上",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6554,
+        6605
+      ],
+      "own_text_span": [
+        6554,
+        6605
+      ],
+      "first_sentence": "机车车体垂向和横向振动加速度测点布置在底架纵向中心线的前牵引梁上和司机座椅基础上。",
+      "line_start": 383,
+      "parent_title": "车体振动加速度",
+      "parent_first_sentence": "车体振动加速度"
+    },
+    {
+      "clause_no": "8.2.1.2",
+      "node_type": "clause",
+      "title": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8.2.1",
+      "children": [
+        "图2"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6605,
+        6754
+      ],
+      "own_text_span": [
+        6605,
+        6729
+      ],
+      "first_sentence": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2。",
+      "line_start": 385,
+      "parent_title": "车体振动加速度",
+      "parent_first_sentence": "车体振动加速度"
+    },
+    {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "客车和动车组车体振动加速度测点布置示意图",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8.2.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        6729,
+        6754
+      ],
+      "own_text_span": [
+        6729,
+        6754
+      ],
+      "first_sentence": "客车和动车组车体振动加速度测点布置示意图",
+      "line_start": 393,
+      "parent_title": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2",
+      "parent_first_sentence": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2。"
+    },
+    {
+      "clause_no": "8.2.1.3",
+      "node_type": "clause",
+      "title": "货车车体垂向和横向振动加速度测点布置在 1 位或 2 位心盘内侧,距心盘中心线小于 1 000 mm的车底架中梁下盖板上或对应位置上",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "8.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6754,
+        6878
+      ],
+      "own_text_span": [
+        6754,
+        6878
+      ],
+      "first_sentence": "货车车体垂向和横向振动加速度测点布置在 1 位或 2 位心盘内侧,距心盘中心线小于 1 000 mm的车底架中梁下盖板上或对应位置上。",
+      "line_start": 395,
+      "parent_title": "车体振动加速度",
+      "parent_first_sentence": "车体振动加速度"
+    },
+    {
+      "clause_no": "8.2.2",
+      "node_type": "clause",
+      "title": "转向架构架横向振动加速度加速度传感器安装在测量轮轨力转向架构架上，位置在对应的一个轴箱上方",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "8.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6878,
+        6934
+      ],
+      "own_text_span": [
+        6878,
+        6934
+      ],
+      "first_sentence": "转向架构架横向振动加速度加速度传感器安装在测量轮轨力转向架构架上，位置在对应的一个轴箱上方。",
+      "line_start": 404,
+      "parent_title": "振动加速度",
+      "parent_first_sentence": "振动加速度"
+    },
+    {
+      "clause_no": "8.3",
+      "node_type": "clause",
+      "title": "位移根据测试转向架的特点，在一系悬挂和二系悬挂的相关部位选择安装垂向、横向或纵向位移传感器测量弹簧位移（一系弹簧垂向位移Siz、二系弹簧横向位移Stv、二系弹簧",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6934,
+        7033
+      ],
+      "own_text_span": [
+        6934,
+        7033
+      ],
+      "first_sentence": "位移根据测试转向架的特点，在一系悬挂和二系悬挂的相关部位选择安装垂向、横向或纵向位移传感器测量弹簧位移（一系弹簧垂向位移Siz、二系弹簧横向位移Stv、二系弹簧垂向位移Stz等）。",
+      "line_start": 408,
+      "parent_title": "测量参数",
+      "parent_first_sentence": "测量参数"
+    },
+    {
+      "clause_no": "9",
+      "node_type": "chapter",
+      "title": "评定指标",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "9.1",
+        "9.2",
+        "9.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        7033,
+        7519
+      ],
+      "own_text_span": [
+        7033,
+        7041
+      ],
+      "first_sentence": "评定指标",
+      "line_start": 413,
+      "fixed_title": "评定指标",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "9.1",
+      "node_type": "clause",
+      "title": "运行稳定性",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9",
+      "children": [
+        "9.1.1",
+        "9.1.2",
+        "9.1.3",
+        "9.1.4",
+        "9.1.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7041,
+        7443
+      ],
+      "own_text_span": [
+        7041,
+        7051
+      ],
+      "first_sentence": "运行稳定性",
+      "line_start": 415,
+      "parent_title": "评定指标",
+      "parent_first_sentence": "评定指标"
+    },
+    {
+      "clause_no": "9.1.1",
+      "node_type": "clause",
+      "title": "概述运行稳定性采用脱轨系数、轮重减载率、轮轴横向力、横向稳定性等指标进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7051,
+        7100
+      ],
+      "own_text_span": [
+        7051,
+        7100
+      ],
+      "first_sentence": "概述运行稳定性采用脱轨系数、轮重减载率、轮轴横向力、横向稳定性等指标进行评价。",
+      "line_start": 416,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    {
+      "clause_no": "9.1.2",
+      "node_type": "clause",
+      "title": "脱轨系数",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [
+        "9.1.2.1",
+        "9.1.2.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7100,
+        7212
+      ],
+      "own_text_span": [
+        7100,
+        7111
+      ],
+      "first_sentence": "脱轨系数",
+      "line_start": 420,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    {
+      "clause_no": "9.1.2.1",
+      "node_type": "clause",
+      "title": "脱轨系数用于评定车辆的车轮轮缘在横向力作用下是否会爬上轨头而脱轨",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7111,
+        7153
+      ],
+      "own_text_span": [
+        7111,
+        7153
+      ],
+      "first_sentence": "脱轨系数用于评定车辆的车轮轮缘在横向力作用下是否会爬上轨头而脱轨。",
+      "line_start": 421,
+      "parent_title": "脱轨系数",
+      "parent_first_sentence": "脱轨系数"
+    },
+    {
+      "clause_no": "9.1.2.2",
+      "node_type": "clause",
+      "title": "脱轨系数为爬轨侧车轮作用于钢轨上的横向力Q与其作用于钢轨上的垂向力P的比值，即脱轨系数为Q/P",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7153,
+        7212
+      ],
+      "own_text_span": [
+        7153,
+        7212
+      ],
+      "first_sentence": "脱轨系数为爬轨侧车轮作用于钢轨上的横向力Q与其作用于钢轨上的垂向力P的比值，即脱轨系数为Q/P。",
+      "line_start": 422,
+      "parent_title": "脱轨系数",
+      "parent_first_sentence": "脱轨系数"
+    },
+    {
+      "clause_no": "9.1.3",
+      "node_type": "clause",
+      "title": "轮重减载率",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [
+        "9.1.3.1",
+        "9.1.3.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7212,
+        7316
+      ],
+      "own_text_span": [
+        7212,
+        7225
+      ],
+      "first_sentence": "轮重减载率",
+      "line_start": 425,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    {
+      "clause_no": "9.1.3.1",
+      "node_type": "clause",
+      "title": "轮重减载率是评定因轮重减载过大而弓引起脱轨的另一种脱轨安全指标",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7225,
+        7266
+      ],
+      "own_text_span": [
+        7225,
+        7266
+      ],
+      "first_sentence": "轮重减载率是评定因轮重减载过大而弓引起脱轨的另一种脱轨安全指标。",
+      "line_start": 427,
+      "parent_title": "轮重减载率",
+      "parent_first_sentence": "轮重减载率"
+    },
+    {
+      "clause_no": "9.1.3.2",
+      "node_type": "clause",
+      "title": "轮重减载率为轮重减载量 △P 与该轴平均静轮重P 的比值,即轮重减载率为 △P/P",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7266,
+        7316
+      ],
+      "own_text_span": [
+        7266,
+        7316
+      ],
+      "first_sentence": "轮重减载率为轮重减载量 △P 与该轴平均静轮重P 的比值,即轮重减载率为 △P/P",
+      "line_start": 428,
+      "parent_title": "轮重减载率",
+      "parent_first_sentence": "轮重减载率"
+    },
+    {
+      "clause_no": "9.1.4",
+      "node_type": "clause",
+      "title": "轮轴横向力轮轴横向力H用于评定车辆在运行过程中是否会因为过大的横向力而导致轨距扩宽或线路产生严重变形",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7316,
+        7376
+      ],
+      "own_text_span": [
+        7316,
+        7376
+      ],
+      "first_sentence": "轮轴横向力轮轴横向力H用于评定车辆在运行过程中是否会因为过大的横向力而导致轨距扩宽或线路产生严重变形。",
+      "line_start": 429,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    {
+      "clause_no": "9.1.5",
+      "node_type": "clause",
+      "title": "横向稳定性横向稳定性用于评定转向架是否发生了不能迅速衰减的连续横向振荡，采用转向架构架横向振动加速度αiy进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7376,
+        7443
+      ],
+      "own_text_span": [
+        7376,
+        7443
+      ],
+      "first_sentence": "横向稳定性横向稳定性用于评定转向架是否发生了不能迅速衰减的连续横向振荡，采用转向架构架横向振动加速度αiy进行评价。",
+      "line_start": 432,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    {
+      "clause_no": "9.2",
+      "node_type": "clause",
+      "title": "运行品质运行品质采用车体振动加速度αty、αtz进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7443,
+        7479
+      ],
+      "own_text_span": [
+        7443,
+        7479
+      ],
+      "first_sentence": "运行品质运行品质采用车体振动加速度αty、αtz进行评价。",
+      "line_start": 435,
+      "parent_title": "评定指标",
+      "parent_first_sentence": "评定指标"
+    },
+    {
+      "clause_no": "9.3",
+      "node_type": "clause",
+      "title": "运行平稳性运行平稳性采用平稳性指标W或乘坐舒适度NMV进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7479,
+        7519
+      ],
+      "own_text_span": [
+        7479,
+        7519
+      ],
+      "first_sentence": "运行平稳性运行平稳性采用平稳性指标W或乘坐舒适度NMV进行评价。",
+      "line_start": 438,
+      "parent_title": "评定指标",
+      "parent_first_sentence": "评定指标"
+    },
+    {
+      "clause_no": "10",
+      "node_type": "chapter",
+      "title": "评定和数据处理方法",
+      "page_start": 10,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "10.1",
+        "10.2",
+        "10.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        7519,
+        9386
+      ],
+      "own_text_span": [
+        7519,
+        7533
+      ],
+      "first_sentence": "评定和数据处理方法",
+      "line_start": 442,
+      "fixed_title": "评定和数据处理方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "10.1",
+      "node_type": "clause",
+      "title": "运行稳定性评定",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "10",
+      "children": [
+        "10.1.1",
+        "10.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7533,
+        8124
+      ],
+      "own_text_span": [
+        7533,
+        7546
+      ],
+      "first_sentence": "运行稳定性评定",
+      "line_start": 444,
+      "parent_title": "评定和数据处理方法",
+      "parent_first_sentence": "评定和数据处理方法"
+    },
+    {
+      "clause_no": "10.1.1",
+      "node_type": "clause",
+      "title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "10.1",
+      "children": [
+        "10.1.1.1",
+        "10.1.1.2",
+        "10.1.1.3",
+        "10.1.1.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7546,
+        7953
+      ],
+      "own_text_span": [
+        7546,
+        7575
+      ],
+      "first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "line_start": 445,
+      "parent_title": "运行稳定性评定",
+      "parent_first_sentence": "运行稳定性评定"
+    },
+    {
+      "clause_no": "10.1.1.1",
+      "node_type": "clause",
+      "title": "脱轨系数、轮重减载率、轮轴横向力在最高试验速度 ~max范围内评定,测量和数据处理方法见<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7575,
+        7679
+      ],
+      "own_text_span": [
+        7575,
+        7679
+      ],
+      "first_sentence": "脱轨系数、轮重减载率、轮轴横向力在最高试验速度 ~max范围内评定,测量和数据处理方法见<!-- page:",
+      "line_start": 447,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    {
+      "clause_no": "10.1.1.2",
+      "node_type": "clause",
+      "title": "脱轨系数评定限值见表 4",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [
+        "表4"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7679,
+        7814
+      ],
+      "own_text_span": [
+        7679,
+        7702
+      ],
+      "first_sentence": "脱轨系数评定限值见表 4。",
+      "line_start": 455,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    {
+      "clause_no": "表4",
+      "node_type": "table",
+      "title": "月脱轨系数评定限值表脱轨系数Q/P车种曲线半径 250 m<R<400 m",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        7702,
+        7814
+      ],
+      "own_text_span": [
+        7702,
+        7814
+      ],
+      "first_sentence": "月脱轨系数评定限值表脱轨系数Q/P车种曲线半径 250 m<R<400 m;",
+      "line_start": 456,
+      "parent_title": "脱轨系数评定限值见表 4",
+      "parent_first_sentence": "脱轨系数评定限值见表 4。"
+    },
+    {
+      "clause_no": "10.1.1.3",
+      "node_type": "clause",
+      "title": "轮重减载率评定按速度分类如下",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7814,
+        7897
+      ],
+      "own_text_span": [
+        7814,
+        7897
+      ],
+      "first_sentence": "轮重减载率评定按速度分类如下：",
+      "line_start": 466,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    {
+      "clause_no": "10.1.1.4",
+      "node_type": "clause",
+      "title": "轮轴横向力评定按式（1)计算",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7897,
+        7953
+      ],
+      "own_text_span": [
+        7897,
+        7953
+      ],
+      "first_sentence": "轮轴横向力评定按式（1)计算：",
+      "line_start": 472,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    {
+      "clause_no": "10.1.2",
+      "node_type": "clause",
+      "title": "横向稳定性评定",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1",
+      "children": [
+        "10.1.2.1",
+        "10.1.2.2",
+        "10.1.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7953,
+        8124
+      ],
+      "own_text_span": [
+        7953,
+        7969
+      ],
+      "first_sentence": "横向稳定性评定",
+      "line_start": 476,
+      "parent_title": "运行稳定性评定",
+      "parent_first_sentence": "运行稳定性评定"
+    },
+    {
+      "clause_no": "10.1.2.1",
+      "node_type": "clause",
+      "title": "采样方法对轴箱上方构架振动加速度进行实时连续采样，",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7969,
+        8007
+      ],
+      "own_text_span": [
+        7969,
+        8007
+      ],
+      "first_sentence": "采样方法对轴箱上方构架振动加速度进行实时连续采样，",
+      "line_start": 478,
+      "parent_title": "横向稳定性评定",
+      "parent_first_sentence": "横向稳定性评定"
+    },
+    {
+      "clause_no": "10.1.2.2",
+      "node_type": "clause",
+      "title": "数据处理方法横向稳定性在最高试验速度 max范围内评定,用 0.5 Hz～10 Hz进行带通滤波",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8007,
+        8068
+      ],
+      "own_text_span": [
+        8007,
+        8068
+      ],
+      "first_sentence": "数据处理方法横向稳定性在最高试验速度 max范围内评定,用 0.5 Hz～10 Hz进行带通滤波。",
+      "line_start": 482,
+      "parent_title": "横向稳定性评定",
+      "parent_first_sentence": "横向稳定性评定"
+    },
+    {
+      "clause_no": "10.1.2.3",
+      "node_type": "clause",
+      "title": "横向稳定性评定加速度峰值有连续 6 次以上达到或超过 8 m/s²时,判定转向架横向失稳",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8068,
+        8124
+      ],
+      "own_text_span": [
+        8068,
+        8124
+      ],
+      "first_sentence": "横向稳定性评定加速度峰值有连续 6 次以上达到或超过 8 m/s²时,判定转向架横向失稳",
+      "line_start": 485,
+      "parent_title": "横向稳定性评定",
+      "parent_first_sentence": "横向稳定性评定"
+    },
+    {
+      "clause_no": "10.2",
+      "node_type": "clause",
+      "title": "运行品质评定",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "10",
+      "children": [
+        "10.2.1",
+        "10.2.2",
+        "10.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8124,
+        8420
+      ],
+      "own_text_span": [
+        8124,
+        8136
+      ],
+      "first_sentence": "运行品质评定",
+      "line_start": 488,
+      "parent_title": "评定和数据处理方法",
+      "parent_first_sentence": "评定和数据处理方法"
+    },
+    {
+      "clause_no": "10.2.1",
+      "node_type": "clause",
+      "title": "测量和数据处理方法运行品质在最高试验速度 ~max范围内评定，测量和数据处理方法见附录D",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8136,
+        8192
+      ],
+      "own_text_span": [
+        8136,
+        8192
+      ],
+      "first_sentence": "测量和数据处理方法运行品质在最高试验速度 ~max范围内评定，测量和数据处理方法见附录D。",
+      "line_start": 489,
+      "parent_title": "运行品质评定",
+      "parent_first_sentence": "运行品质评定"
+    },
+    {
+      "clause_no": "10.2.2",
+      "node_type": "clause",
+      "title": "评定方法计算统计评定值应小于10.2.3规定的评定极限值",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8192,
+        8231
+      ],
+      "own_text_span": [
+        8192,
+        8231
+      ],
+      "first_sentence": "评定方法计算统计评定值应小于10.2.3规定的评定极限值。",
+      "line_start": 493,
+      "parent_title": "运行品质评定",
+      "parent_first_sentence": "运行品质评定"
+    },
+    {
+      "clause_no": "10.2.3",
+      "node_type": "clause",
+      "title": "运行品质评定运行品质的评定限值按客车和动车组、货车、机车规定如下",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "10.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8231,
+        8420
+      ],
+      "own_text_span": [
+        8231,
+        8420
+      ],
+      "first_sentence": "运行品质评定运行品质的评定限值按客车和动车组、货车、机车规定如下：",
+      "line_start": 496,
+      "parent_title": "运行品质评定",
+      "parent_first_sentence": "运行品质评定"
+    },
+    {
+      "clause_no": "10.3",
+      "node_type": "clause",
+      "title": "运行平稳性评定",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10",
+      "children": [
+        "10.3.1",
+        "10.3.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8420,
+        9386
+      ],
+      "own_text_span": [
+        8420,
+        8433
+      ],
+      "first_sentence": "运行平稳性评定",
+      "line_start": 509,
+      "parent_title": "评定和数据处理方法",
+      "parent_first_sentence": "评定和数据处理方法"
+    },
+    {
+      "clause_no": "10.3.1",
+      "node_type": "clause",
+      "title": "平稳性指标",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3",
+      "children": [
+        "10.3.1.1",
+        "10.3.1.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8433,
+        9011
+      ],
+      "own_text_span": [
+        8433,
+        8446
+      ],
+      "first_sentence": "平稳性指标",
+      "line_start": 510,
+      "parent_title": "运行平稳性评定",
+      "parent_first_sentence": "运行平稳性评定"
+    },
+    {
+      "clause_no": "10.3.1.1",
+      "node_type": "clause",
+      "title": "平稳性指标W在最高运营速度Vmopr范围内评定,测量和数据处理方法见附录E",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8446,
+        8494
+      ],
+      "own_text_span": [
+        8446,
+        8494
+      ],
+      "first_sentence": "平稳性指标W在最高运营速度Vmopr范围内评定,测量和数据处理方法见附录E。",
+      "line_start": 511,
+      "parent_title": "平稳性指标",
+      "parent_first_sentence": "平稳性指标"
+    },
+    {
+      "clause_no": "10.3.1.2",
+      "node_type": "clause",
+      "title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1",
+      "children": [
+        "表5",
+        "表6",
+        "表７"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8494,
+        9011
+      ],
+      "own_text_span": [
+        8494,
+        8534
+      ],
+      "first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。",
+      "line_start": 512,
+      "parent_title": "平稳性指标",
+      "parent_first_sentence": "平稳性指标"
+    },
+    {
+      "clause_no": "表5",
+      "node_type": "table",
+      "title": "客客车和动车组平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        8534,
+        8695
+      ],
+      "own_text_span": [
+        8534,
+        8695
+      ],
+      "first_sentence": "客客车和动车组平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<2.50 |  ||  |  | 2.50<W<2.75 |  | 良好 ||",
+      "line_start": 513,
+      "parent_title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "parent_first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。"
+    },
+    {
+      "clause_no": "表6",
+      "node_type": "table",
+      "title": "货车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<3.50",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        8695,
+        8853
+      ],
+      "own_text_span": [
+        8695,
+        8853
+      ],
+      "first_sentence": "货车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<3.50 |  ||  | 2级 | 3.50<W<4.00 |  | 良好 ||  |",
+      "line_start": 522,
+      "parent_title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "parent_first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。"
+    },
+    {
+      "clause_no": "表７",
+      "node_type": "table",
+      "title": "机车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<2.75",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        8853,
+        9011
+      ],
+      "own_text_span": [
+        8853,
+        9011
+      ],
+      "first_sentence": "机车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<2.75 |  ||  | 2级 | 2.75<W<3.10 |  | 良好 ||  |",
+      "line_start": 531,
+      "parent_title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "parent_first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。"
+    },
+    {
+      "clause_no": "10.3.2",
+      "node_type": "clause",
+      "title": "舒适度指标",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10.3",
+      "children": [
+        "10.3.2.1",
+        "10.3.2.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9011,
+        9386
+      ],
+      "own_text_span": [
+        9011,
+        9024
+      ],
+      "first_sentence": "舒适度指标",
+      "line_start": 540,
+      "parent_title": "运行平稳性评定",
+      "parent_first_sentence": "运行平稳性评定"
+    },
+    {
+      "clause_no": "10.3.2.1",
+      "node_type": "clause",
+      "title": "舒适度指标 NMv在最高运营速度 ~mopr范围内评定,测量和数据处理方法见附录 F",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9024,
+        9077
+      ],
+      "own_text_span": [
+        9024,
+        9077
+      ],
+      "first_sentence": "舒适度指标 NMv在最高运营速度 ~mopr范围内评定,测量和数据处理方法见附录 F。",
+      "line_start": 541,
+      "parent_title": "舒适度指标",
+      "parent_first_sentence": "舒适度指标"
+    },
+    {
+      "clause_no": "10.3.2.2",
+      "node_type": "clause",
+      "title": "舒适度指标等级见表8",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10.3.2",
+      "children": [
+        "表８"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9077,
+        9386
+      ],
+      "own_text_span": [
+        9077,
+        9098
+      ],
+      "first_sentence": "舒适度指标等级见表8。",
+      "line_start": 542,
+      "parent_title": "舒适度指标",
+      "parent_first_sentence": "舒适度指标"
+    },
+    {
+      "clause_no": "表８",
+      "node_type": "table",
+      "title": "客车和动车组舒适度等级表| 舒适度等级 |  | 舒适度指标 |  | 评定 ||---|---|---|---|---||  | 1级 |  | NMv<1.",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10.3.2.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        9098,
+        9386
+      ],
+      "own_text_span": [
+        9098,
+        9386
+      ],
+      "first_sentence": "客车和动车组舒适度等级表| 舒适度等级 |  | 舒适度指标 |  | 评定 ||---|---|---|---|---||  | 1级 |  | NMv<1.5 | 非常舒适 ||  | 2级 | 1.5<Nmv<2.5 |  | 舒适 ",
+      "line_start": 543,
+      "parent_title": "舒适度指标等级见表8",
+      "parent_first_sentence": "舒适度指标等级见表8。"
+    },
+    {
+      "clause_no": "11",
+      "node_type": "chapter",
+      "title": "试验报告",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        9386,
+        9646
+      ],
+      "own_text_span": [
+        9386,
+        9646
+      ],
+      "first_sentence": "试验报告机车车辆动力学试验报告应包括对试验条件、试验方法和试验结果的描述，含以下内容：",
+      "line_start": 560,
+      "fixed_title": "试验报告",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性附录）相对摩擦系数测量方法A.1总则对带有摩擦式减振器转向架的车辆，试验前应测定转向架弹簧装置的相对摩擦系数YA.2试验方法可以在实车上进行测定，也可以",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        9646,
+        10079
+      ],
+      "own_text_span": [
+        9646,
+        10079
+      ],
+      "first_sentence": "（规范性附录）相对摩擦系数测量方法A.1总则对带有摩擦式减振器转向架的车辆，试验前应测定转向架弹簧装置的相对摩擦系数YA.2试验方法可以在实车上进行测定，也可以在转向架试验台上进行测定试验时对转向架心盘平稳地逐级施加垂向载荷，加至最大试验载",
+      "line_start": 581,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "（规范性附录）测试系统B.1概述测试系统性能是影响测试结果精度的重要因素，为保证测试结果的合理精度，本附录给出了测试系统的基本特性要求",
+      "page_start": 15,
+      "page_end": 17,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10079,
+        10865
+      ],
+      "own_text_span": [
+        10079,
+        10865
+      ],
+      "first_sentence": "（规范性附录）测试系统B.1概述测试系统性能是影响测试结果精度的重要因素，为保证测试结果的合理精度，本附录给出了测试系统的基本特性要求。",
+      "line_start": 619,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "（资料性附录）轮轨力测量C.1概述轮轨作用力用测力轮对进行测量",
+      "page_start": 17,
+      "page_end": 20,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10865,
+        12082
+      ],
+      "own_text_span": [
+        10865,
+        12082
+      ],
+      "first_sentence": "（资料性附录）轮轨力测量C.1概述轮轨作用力用测力轮对进行测量。",
+      "line_start": 682,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录D",
+      "node_type": "appendix",
+      "title": "(规范性附录)运行稳定性和运行品质数据统计处理方法D.1试验区段完整的机车车辆动力学试验一般应分别在不同线路区段进行，它们包括",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        12082,
+        12790
+      ],
+      "own_text_span": [
+        12082,
+        12790
+      ],
+      "first_sentence": "(规范性附录)运行稳定性和运行品质数据统计处理方法D.1试验区段完整的机车车辆动力学试验一般应分别在不同线路区段进行，它们包括：",
+      "line_start": 793,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "附录E",
+      "node_type": "appendix",
+      "title": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法",
+      "page_start": 21,
+      "page_end": 24,
+      "parent": null,
+      "children": [
+        "表E.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        12790,
+        14099
+      ],
+      "own_text_span": [
+        12790,
+        13137
+      ],
+      "first_sentence": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法。",
+      "line_start": 844,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "表E.1",
+      "node_type": "table",
+      "title": "频率修正系数表|  | 垂直振动 |  |  |  | 横向振动 |  ||---|---|---|---|---|---|---|| f/Hz |  | F(",
+      "page_start": 21,
+      "page_end": 24,
+      "parent": "附录E",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13137,
+        14099
+      ],
+      "own_text_span": [
+        13137,
+        14099
+      ],
+      "first_sentence": "频率修正系数表|  | 垂直振动 |  |  |  | 横向振动 |  ||---|---|---|---|---|---|---|| f/Hz |  | F(f) |  | f/Hz |  | F(f) || 0.5<f<5.9 |  |",
+      "line_start": 875,
+      "parent_title": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法",
+      "parent_first_sentence": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法。"
+    },
+    {
+      "clause_no": "附录F",
+      "node_type": "appendix",
+      "title": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法",
+      "page_start": 24,
+      "page_end": 27,
+      "parent": null,
+      "children": [
+        "图6"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        14099,
+        15321
+      ],
+      "own_text_span": [
+        14099,
+        14971
+      ],
+      "first_sentence": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法。",
+      "line_start": 954,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    {
+      "clause_no": "图6",
+      "node_type": "figure",
+      "title": "的规定",
+      "page_start": 25,
+      "page_end": 27,
+      "parent": "附录F",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14971,
+        15321
+      ],
+      "own_text_span": [
+        14971,
+        15321
+      ],
+      "first_sentence": "的规定。",
+      "line_start": 1022,
+      "parent_title": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法",
+      "parent_first_sentence": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法。"
+    }
+  ],
+  "by_clause": {
+    "1": {
+      "clause_no": "1",
+      "node_type": "chapter",
+      "title": "范围",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        1927,
+        2131
+      ],
+      "own_text_span": [
+        1927,
+        2131
+      ],
+      "first_sentence": "范围本标准规定了标准轨距机车车辆在线路上进行动力学性能试验鉴定的方法和评定指标。",
+      "line_start": 109,
+      "fixed_title": "范围",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "2": {
+      "clause_no": "2",
+      "node_type": "chapter",
+      "title": "规范性引用文件",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2131,
+        2384
+      ],
+      "own_text_span": [
+        2131,
+        2384
+      ],
+      "first_sentence": "规范性引用文件下列文件对于本文件的应用是必不可少的。",
+      "line_start": 117,
+      "fixed_title": "规范性引用文件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3": {
+      "clause_no": "3",
+      "node_type": "chapter",
+      "title": "术语和定义",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": null,
+      "children": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2384,
+        2913
+      ],
+      "own_text_span": [
+        2384,
+        2407
+      ],
+      "first_sentence": "术语和定义下列术语和定义适用于本文件。",
+      "line_start": 126,
+      "fixed_title": "术语和定义",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "3.1": {
+      "clause_no": "3.1",
+      "node_type": "clause",
+      "title": "最高运营速度maximum operating speed机车车辆能够适应长期持续运行的最高速度注",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2407,
+        2484
+      ],
+      "own_text_span": [
+        2407,
+        2484
+      ],
+      "first_sentence": "最高运营速度maximum operating speed机车车辆能够适应长期持续运行的最高速度注：",
+      "line_start": 129,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.2": {
+      "clause_no": "3.2",
+      "node_type": "clause",
+      "title": "运营速度operating speed运输组织、线路、信号和机车车辆综合决定的运用速度",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2484,
+        2556
+      ],
+      "own_text_span": [
+        2484,
+        2556
+      ],
+      "first_sentence": "运营速度operating speed运输组织、线路、信号和机车车辆综合决定的运用速度。",
+      "line_start": 133,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.3": {
+      "clause_no": "3.3",
+      "node_type": "clause",
+      "title": "允许欠超高permissible cant deficiency机车车辆通过曲线时允许最大未被平衡的超高",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2556,
+        2633
+      ],
+      "own_text_span": [
+        2556,
+        2633
+      ],
+      "first_sentence": "允许欠超高permissible cant deficiency机车车辆通过曲线时允许最大未被平衡的超高。",
+      "line_start": 137,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.4": {
+      "clause_no": "3.4",
+      "node_type": "clause",
+      "title": "轮轨力wheel-rail interaction force车轮和钢轨之间的相互作用力",
+      "page_start": 4,
+      "page_end": 4,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2633,
+        2728
+      ],
+      "own_text_span": [
+        2633,
+        2728
+      ],
+      "first_sentence": "轮轨力wheel-rail interaction force车轮和钢轨之间的相互作用力。",
+      "line_start": 141,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.5": {
+      "clause_no": "3.5",
+      "node_type": "clause",
+      "title": "轮轴横向力wheelset lateral force左右轮轨横向力的向量和",
+      "page_start": 4,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2728,
+        2834
+      ],
+      "own_text_span": [
+        2728,
+        2834
+      ],
+      "first_sentence": "轮轴横向力wheelset lateral force左右轮轨横向力的向量和。",
+      "line_start": 145,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "3.6": {
+      "clause_no": "3.6",
+      "node_type": "clause",
+      "title": "振动加速度vibration acceleration在轴箱、转向架和车体等部件上测得的线性加速度注",
+      "page_start": 5,
+      "page_end": 5,
+      "parent": "3",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2834,
+        2913
+      ],
+      "own_text_span": [
+        2834,
+        2913
+      ],
+      "first_sentence": "振动加速度vibration acceleration在轴箱、转向架和车体等部件上测得的线性加速度注：",
+      "line_start": 155,
+      "parent_title": "术语和定义",
+      "parent_first_sentence": "术语和定义下列术语和定义适用于本文件。"
+    },
+    "4": {
+      "clause_no": "4",
+      "node_type": "chapter",
+      "title": "符号",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": null,
+      "children": [
+        "表１"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        2913,
+        3817
+      ],
+      "own_text_span": [
+        2913,
+        2928
+      ],
+      "first_sentence": "符号符号及单位见表1。",
+      "line_start": 160,
+      "fixed_title": "符号",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "表１": {
+      "clause_no": "表１",
+      "node_type": "table",
+      "title": "符号| 序号 |  |  | 名称 | 符号 | 单位 ||---|---|---|---|---|---|| 1 |  | 车体纵向振动加速度 |  | X+",
+      "page_start": 5,
+      "page_end": 6,
+      "parent": "4",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        2928,
+        3817
+      ],
+      "own_text_span": [
+        2928,
+        3817
+      ],
+      "first_sentence": "符号| 序号 |  |  | 名称 | 符号 | 单位 ||---|---|---|---|---|---|| 1 |  | 车体纵向振动加速度 |  | X+ D | m/s2 || 2 |  | 车体横向振动加速度 |  | aty |",
+      "line_start": 163,
+      "parent_title": "符号",
+      "parent_first_sentence": "符号符号及单位见表1。"
+    },
+    "5": {
+      "clause_no": "5",
+      "node_type": "chapter",
+      "title": "机车车辆坐标系",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": null,
+      "children": [
+        "5.1",
+        "5.2"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        3817,
+        4085
+      ],
+      "own_text_span": [
+        3817,
+        3828
+      ],
+      "first_sentence": "机车车辆坐标系",
+      "line_start": 205,
+      "fixed_title": "机车车辆坐标系",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "5.1": {
+      "clause_no": "5.1",
+      "node_type": "clause",
+      "title": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "5",
+      "children": [
+        "图1"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3828,
+        3985
+      ],
+      "own_text_span": [
+        3828,
+        3968
+      ],
+      "first_sentence": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向。",
+      "line_start": 207,
+      "parent_title": "机车车辆坐标系",
+      "parent_first_sentence": "机车车辆坐标系"
+    },
+    "图1": {
+      "clause_no": "图1",
+      "node_type": "figure",
+      "title": "机车车辆动力学试验的坐标系",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "5.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        3968,
+        3985
+      ],
+      "own_text_span": [
+        3968,
+        3985
+      ],
+      "first_sentence": "机车车辆动力学试验的坐标系",
+      "line_start": 218,
+      "parent_title": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向",
+      "parent_first_sentence": "机车车辆动力学试验的坐标系机车车辆动力学试验的坐标系为右手坐标系，列车前进方向为℃轴正方向，车辆向上为之轴正方向。"
+    },
+    "5.2": {
+      "clause_no": "5.2",
+      "node_type": "clause",
+      "title": "测点命名规则首先沿运行方向依次进行顺位命名，如图 1中的i",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "5",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        3985,
+        4085
+      ],
+      "own_text_span": [
+        3985,
+        4085
+      ],
+      "first_sentence": "测点命名规则首先沿运行方向依次进行顺位命名，如图 1中的i。",
+      "line_start": 220,
+      "parent_title": "机车车辆坐标系",
+      "parent_first_sentence": "机车车辆坐标系"
+    },
+    "6": {
+      "clause_no": "6",
+      "node_type": "chapter",
+      "title": "总则",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": null,
+      "children": [
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4085,
+        4376
+      ],
+      "own_text_span": [
+        4085,
+        4091
+      ],
+      "first_sentence": "总则",
+      "line_start": 226,
+      "fixed_title": "总则",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "6.1": {
+      "clause_no": "6.1",
+      "node_type": "clause",
+      "title": "机车车辆动力学性能的鉴定应通过线路试验的方法进行",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4091,
+        4121
+      ],
+      "own_text_span": [
+        4091,
+        4121
+      ],
+      "first_sentence": "机车车辆动力学性能的鉴定应通过线路试验的方法进行。",
+      "line_start": 228,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "6.2": {
+      "clause_no": "6.2",
+      "node_type": "clause",
+      "title": "机车车辆出厂应经不少于 5X103km的磨合运行后，经检查走行部技术状态正常，方可进行动力学性能试验鉴定，供需双方另有规定的除外",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4121,
+        4192
+      ],
+      "own_text_span": [
+        4121,
+        4192
+      ],
+      "first_sentence": "机车车辆出厂应经不少于 5X103km的磨合运行后，经检查走行部技术状态正常，方可进行动力学性能试验鉴定，供需双方另有规定的除外。",
+      "line_start": 229,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "6.3": {
+      "clause_no": "6.3",
+      "node_type": "clause",
+      "title": "试验前应确认下列参数",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4192,
+        4332
+      ],
+      "own_text_span": [
+        4192,
+        4332
+      ],
+      "first_sentence": "试验前应确认下列参数：",
+      "line_start": 231,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "6.4": {
+      "clause_no": "6.4",
+      "node_type": "clause",
+      "title": "钢轨表面宜处于干燥状态",
+      "page_start": 6,
+      "page_end": 6,
+      "parent": "6",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4332,
+        4376
+      ],
+      "own_text_span": [
+        4332,
+        4376
+      ],
+      "first_sentence": "钢轨表面宜处于干燥状态。",
+      "line_start": 237,
+      "parent_title": "总则",
+      "parent_first_sentence": "总则"
+    },
+    "7": {
+      "clause_no": "7",
+      "node_type": "chapter",
+      "title": "试验条件",
+      "page_start": 6,
+      "page_end": 9,
+      "parent": null,
+      "children": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.4",
+        "7.5"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        4376,
+        6384
+      ],
+      "own_text_span": [
+        4376,
+        4384
+      ],
+      "first_sentence": "i试验条件",
+      "line_start": 239,
+      "fixed_title": "试验条件",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "7.1": {
+      "clause_no": "7.1",
+      "node_type": "clause",
+      "title": "一般规则试验运行条件应考虑线路等级、试验速度、欠超高、曲线半径、编组和运行方向等因素",
+      "page_start": 6,
+      "page_end": 7,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4384,
+        4477
+      ],
+      "own_text_span": [
+        4384,
+        4477
+      ],
+      "first_sentence": "一般规则试验运行条件应考虑线路等级、试验速度、欠超高、曲线半径、编组和运行方向等因素。",
+      "line_start": 241,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    "7.2": {
+      "clause_no": "7.2",
+      "node_type": "clause",
+      "title": "试验区段和采样要求",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "7",
+      "children": [
+        "7.2.1",
+        "7.2.2",
+        "7.2.3",
+        "7.2.4",
+        "7.2.5",
+        "7.2.6"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        4477,
+        5653
+      ],
+      "own_text_span": [
+        4477,
+        4492
+      ],
+      "first_sentence": "试验区段和采样要求",
+      "line_start": 250,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    "7.2.1": {
+      "clause_no": "7.2.1",
+      "node_type": "clause",
+      "title": "试验区段分类试验区段分为直线、大半径曲线、小半径曲线、直向通过道岔和侧向通过道岔",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4492,
+        4542
+      ],
+      "own_text_span": [
+        4492,
+        4542
+      ],
+      "first_sentence": "试验区段分类试验区段分为直线、大半径曲线、小半径曲线、直向通过道岔和侧向通过道岔",
+      "line_start": 252,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    "7.2.2": {
+      "clause_no": "7.2.2",
+      "node_type": "clause",
+      "title": "直线区段",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2",
+      "children": [
+        "7.2.2.1",
+        "7.2.2.2",
+        "7.2.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4542,
+        4660
+      ],
+      "own_text_span": [
+        4542,
+        4554
+      ],
+      "first_sentence": "直线区段",
+      "line_start": 256,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    "7.2.2.1": {
+      "clause_no": "7.2.2.1",
+      "node_type": "clause",
+      "title": "最高试验速度Vmax为 1.1 倍的mopr或 mopr十10 km/h,取两者大值",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4554,
+        4617
+      ],
+      "own_text_span": [
+        4554,
+        4617
+      ],
+      "first_sentence": "最高试验速度Vmax为 1.1 倍的mopr或 mopr十10 km/h,取两者大值。",
+      "line_start": 258,
+      "parent_title": "直线区段",
+      "parent_first_sentence": "直线区段"
+    },
+    "7.2.2.2": {
+      "clause_no": "7.2.2.2",
+      "node_type": "clause",
+      "title": "每个速度级采样段数N≥25",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4617,
+        4640
+      ],
+      "own_text_span": [
+        4617,
+        4640
+      ],
+      "first_sentence": "每个速度级采样段数N≥25。",
+      "line_start": 260,
+      "parent_title": "直线区段",
+      "parent_first_sentence": "直线区段"
+    },
+    "7.2.2.3": {
+      "clause_no": "7.2.2.3",
+      "node_type": "clause",
+      "title": "样长度容差为10%",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4640,
+        4660
+      ],
+      "own_text_span": [
+        4640,
+        4660
+      ],
+      "first_sentence": "样长度容差为10%。",
+      "line_start": 261,
+      "parent_title": "直线区段",
+      "parent_first_sentence": "直线区段"
+    },
+    "7.2.3": {
+      "clause_no": "7.2.3",
+      "node_type": "clause",
+      "title": "大半径曲线区段",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.3.1",
+        "7.2.3.2",
+        "7.2.3.3",
+        "7.2.3.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        4660,
+        5141
+      ],
+      "own_text_span": [
+        4660,
+        4675
+      ],
+      "first_sentence": "大半径曲线区段",
+      "line_start": 264,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    "7.2.3.1": {
+      "clause_no": "7.2.3.1",
+      "node_type": "clause",
+      "title": "表 3选取",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3",
+      "children": [
+        "表2",
+        "表3"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4675,
+        4889
+      ],
+      "own_text_span": [
+        4675,
+        4691
+      ],
+      "first_sentence": "表 3选取。",
+      "line_start": 266,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    "表2": {
+      "clause_no": "表2",
+      "node_type": "table",
+      "title": "普速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 3 500160 2 000120 1 200600",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3.1",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        4691,
+        4765
+      ],
+      "own_text_span": [
+        4691,
+        4765
+      ],
+      "first_sentence": "普速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 3 500160 2 000120 1 200600",
+      "line_start": 269,
+      "parent_title": "表 3选取",
+      "parent_first_sentence": "表 3选取。"
+    },
+    "表3": {
+      "clause_no": "表3",
+      "node_type": "table",
+      "title": "高速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 客运专线2 200有轨道3 500250无碓轨道3 200有碓轨道5 000300无诈轨",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3.1",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        4765,
+        4889
+      ],
+      "own_text_span": [
+        4765,
+        4889
+      ],
+      "first_sentence": "高速铁路区间线路最小曲线半径路段设计行车速度最小曲线半径km/h200 客运专线2 200有轨道3 500250无碓轨道3 200有碓轨道5 000300无诈轨道5 000有碓轨道7 000350无碓轨道7 000",
+      "line_start": 278,
+      "parent_title": "表 3选取",
+      "parent_first_sentence": "表 3选取。"
+    },
+    "7.2.3.2": {
+      "clause_no": "7.2.3.2",
+      "node_type": "clause",
+      "title": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于~opr",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4889,
+        4965
+      ],
+      "own_text_span": [
+        4889,
+        4965
+      ],
+      "first_sentence": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于~opr。",
+      "line_start": 293,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    "7.2.3.3": {
+      "clause_no": "7.2.3.3",
+      "node_type": "clause",
+      "title": "采样段数 N≥25",
+      "page_start": 7,
+      "page_end": 7,
+      "parent": "7.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4965,
+        4984
+      ],
+      "own_text_span": [
+        4965,
+        4984
+      ],
+      "first_sentence": "采样段数 N≥25。",
+      "line_start": 295,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    "7.2.3.4": {
+      "clause_no": "7.2.3.4",
+      "node_type": "clause",
+      "title": "每段采样长度",
+      "page_start": 7,
+      "page_end": 8,
+      "parent": "7.2.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        4984,
+        5141
+      ],
+      "own_text_span": [
+        4984,
+        5141
+      ],
+      "first_sentence": "每段采样长度:",
+      "line_start": 296,
+      "parent_title": "大半径曲线区段",
+      "parent_first_sentence": "大半径曲线区段"
+    },
+    "7.2.4": {
+      "clause_no": "7.2.4",
+      "node_type": "clause",
+      "title": "小半径曲线区段",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.4.1",
+        "7.2.4.2",
+        "7.2.4.3",
+        "7.2.4.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5141,
+        5351
+      ],
+      "own_text_span": [
+        5141,
+        5155
+      ],
+      "first_sentence": "小半径曲线区段",
+      "line_start": 305,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    "7.2.4.1": {
+      "clause_no": "7.2.4.1",
+      "node_type": "clause",
+      "title": "小半径曲线半径R 范围",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5155,
+        5191
+      ],
+      "own_text_span": [
+        5155,
+        5191
+      ],
+      "first_sentence": "小半径曲线半径R 范围:",
+      "line_start": 306,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    "7.2.4.2": {
+      "clause_no": "7.2.4.2",
+      "node_type": "clause",
+      "title": "最高试验速度 max为 1.1 倍的 opr，困难条件下不应低于opr",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5191,
+        5268
+      ],
+      "own_text_span": [
+        5191,
+        5268
+      ],
+      "first_sentence": "最高试验速度 max为 1.1 倍的 opr，困难条件下不应低于opr。",
+      "line_start": 307,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    "7.2.4.3": {
+      "clause_no": "7.2.4.3",
+      "node_type": "clause",
+      "title": "采样段数N≥25",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5268,
+        5286
+      ],
+      "own_text_span": [
+        5268,
+        5286
+      ],
+      "first_sentence": "采样段数N≥25。",
+      "line_start": 309,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    "7.2.4.4": {
+      "clause_no": "7.2.4.4",
+      "node_type": "clause",
+      "title": "每段采样长度",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.4",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5286,
+        5351
+      ],
+      "own_text_span": [
+        5286,
+        5351
+      ],
+      "first_sentence": "每段采样长度：",
+      "line_start": 310,
+      "parent_title": "小半径曲线区段",
+      "parent_first_sentence": "小半径曲线区段"
+    },
+    "7.2.5": {
+      "clause_no": "7.2.5",
+      "node_type": "clause",
+      "title": "直向通过道岔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.5.1",
+        "7.2.5.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5351,
+        5511
+      ],
+      "own_text_span": [
+        5351,
+        5364
+      ],
+      "first_sentence": "直向通过道岔",
+      "line_start": 312,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    "7.2.5.1": {
+      "clause_no": "7.2.5.1",
+      "node_type": "clause",
+      "title": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于 opr",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5364,
+        5469
+      ],
+      "own_text_span": [
+        5364,
+        5469
+      ],
+      "first_sentence": "最高试验速度max为 1.1倍的 opr，困难条件下不应低于 opr。",
+      "line_start": 313,
+      "parent_title": "直向通过道岔",
+      "parent_first_sentence": "直向通过道岔"
+    },
+    "7.2.5.2": {
+      "clause_no": "7.2.5.2",
+      "node_type": "clause",
+      "title": "直向通过的每一个道岔区作为一个采样段",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.5",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5469,
+        5511
+      ],
+      "own_text_span": [
+        5469,
+        5511
+      ],
+      "first_sentence": "直向通过的每一个道岔区作为一个采样段。",
+      "line_start": 315,
+      "parent_title": "直向通过道岔",
+      "parent_first_sentence": "直向通过道岔"
+    },
+    "7.2.6": {
+      "clause_no": "7.2.6",
+      "node_type": "clause",
+      "title": "侧向通过道岔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2",
+      "children": [
+        "7.2.6.1",
+        "7.2.6.2",
+        "7.2.6.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5511,
+        5653
+      ],
+      "own_text_span": [
+        5511,
+        5525
+      ],
+      "first_sentence": "侧向通过道岔",
+      "line_start": 316,
+      "parent_title": "试验区段和采样要求",
+      "parent_first_sentence": "试验区段和采样要求"
+    },
+    "7.2.6.1": {
+      "clause_no": "7.2.6.1",
+      "node_type": "clause",
+      "title": "最高试验速度~max为 1.1 倍的 opr，困难条件下不应低于~opr",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.6",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5525,
+        5588
+      ],
+      "own_text_span": [
+        5525,
+        5588
+      ],
+      "first_sentence": "最高试验速度~max为 1.1 倍的 opr，困难条件下不应低于~opr。",
+      "line_start": 318,
+      "parent_title": "侧向通过道岔",
+      "parent_first_sentence": "侧向通过道岔"
+    },
+    "7.2.6.2": {
+      "clause_no": "7.2.6.2",
+      "node_type": "clause",
+      "title": "侧向通过的道岔为12号道岔或9号道岔",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.6",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5588,
+        5616
+      ],
+      "own_text_span": [
+        5588,
+        5616
+      ],
+      "first_sentence": "侧向通过的道岔为12号道岔或9号道岔。",
+      "line_start": 319,
+      "parent_title": "侧向通过道岔",
+      "parent_first_sentence": "侧向通过道岔"
+    },
+    "7.2.6.3": {
+      "clause_no": "7.2.6.3",
+      "node_type": "clause",
+      "title": "侧向通过的每一个道岔区作为一个采样段",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.2.6",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5616,
+        5653
+      ],
+      "own_text_span": [
+        5616,
+        5653
+      ],
+      "first_sentence": "侧向通过的每一个道岔区作为一个采样段。",
+      "line_start": 320,
+      "parent_title": "侧向通过道岔",
+      "parent_first_sentence": "侧向通过道岔"
+    },
+    "7.3": {
+      "clause_no": "7.3",
+      "node_type": "clause",
+      "title": "被试机车车辆",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7",
+      "children": [
+        "7.3.1",
+        "7.3.2",
+        "7.3.3",
+        "7.3.4"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        5653,
+        6039
+      ],
+      "own_text_span": [
+        5653,
+        5665
+      ],
+      "first_sentence": "被试机车车辆",
+      "line_start": 321,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    "7.3.1": {
+      "clause_no": "7.3.1",
+      "node_type": "clause",
+      "title": "机械特性",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [
+        "7.3.1.1",
+        "7.3.1.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5665,
+        5781
+      ],
+      "own_text_span": [
+        5665,
+        5677
+      ],
+      "first_sentence": "机械特性",
+      "line_start": 323,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    "7.3.1.1": {
+      "clause_no": "7.3.1.1",
+      "node_type": "clause",
+      "title": "鉴定试验时制造厂应提供被试机车车辆相关特性参数，并确认其状态正常、符合规定要求",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5677,
+        5726
+      ],
+      "own_text_span": [
+        5677,
+        5726
+      ],
+      "first_sentence": "鉴定试验时制造厂应提供被试机车车辆相关特性参数，并确认其状态正常、符合规定要求。",
+      "line_start": 325,
+      "parent_title": "机械特性",
+      "parent_first_sentence": "机械特性"
+    },
+    "7.3.1.2": {
+      "clause_no": "7.3.1.2",
+      "node_type": "clause",
+      "title": "对于带有摩擦减振装置的货车转向架应测量相对摩擦系数，方法见附录A，测得的结果记入试验报告",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5726,
+        5781
+      ],
+      "own_text_span": [
+        5726,
+        5781
+      ],
+      "first_sentence": "对于带有摩擦减振装置的货车转向架应测量相对摩擦系数，方法见附录A，测得的结果记入试验报告。",
+      "line_start": 326,
+      "parent_title": "机械特性",
+      "parent_first_sentence": "机械特性"
+    },
+    "7.3.2": {
+      "clause_no": "7.3.2",
+      "node_type": "clause",
+      "title": "载荷状态",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [
+        "7.3.2.1",
+        "7.3.2.2",
+        "7.3.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5781,
+        5871
+      ],
+      "own_text_span": [
+        5781,
+        5793
+      ],
+      "first_sentence": "载荷状态",
+      "line_start": 328,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    "7.3.2.1": {
+      "clause_no": "7.3.2.1",
+      "node_type": "clause",
+      "title": "机车试验应在整备状态下进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5793,
+        5816
+      ],
+      "own_text_span": [
+        5793,
+        5816
+      ],
+      "first_sentence": "机车试验应在整备状态下进行。",
+      "line_start": 330,
+      "parent_title": "载荷状态",
+      "parent_first_sentence": "载荷状态"
+    },
+    "7.3.2.2": {
+      "clause_no": "7.3.2.2",
+      "node_type": "clause",
+      "title": "客车和动车组试验应在整备状态下进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5816,
+        5842
+      ],
+      "own_text_span": [
+        5816,
+        5842
+      ],
+      "first_sentence": "客车和动车组试验应在整备状态下进行",
+      "line_start": 331,
+      "parent_title": "载荷状态",
+      "parent_first_sentence": "载荷状态"
+    },
+    "7.3.2.3": {
+      "clause_no": "7.3.2.3",
+      "node_type": "clause",
+      "title": "货车试验应在空车和标记载重状态下分别进行",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5842,
+        5871
+      ],
+      "own_text_span": [
+        5842,
+        5871
+      ],
+      "first_sentence": "货车试验应在空车和标记载重状态下分别进行",
+      "line_start": 332,
+      "parent_title": "载荷状态",
+      "parent_first_sentence": "载荷状态"
+    },
+    "7.3.3": {
+      "clause_no": "7.3.3",
+      "node_type": "clause",
+      "title": "车轮轮缘踏面外形",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [
+        "7.3.3.1",
+        "7.3.3.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5871,
+        5984
+      ],
+      "own_text_span": [
+        5871,
+        5887
+      ],
+      "first_sentence": "车轮轮缘踏面外形",
+      "line_start": 333,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    "7.3.3.1": {
+      "clause_no": "7.3.3.1",
+      "node_type": "clause",
+      "title": "车轮轮缘踏面应无擦伤、剥离等异常情况",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5887,
+        5914
+      ],
+      "own_text_span": [
+        5887,
+        5914
+      ],
+      "first_sentence": "车轮轮缘踏面应无擦伤、剥离等异常情况",
+      "line_start": 335,
+      "parent_title": "车轮轮缘踏面外形",
+      "parent_first_sentence": "车轮轮缘踏面外形"
+    },
+    "7.3.3.2": {
+      "clause_no": "7.3.3.2",
+      "node_type": "clause",
+      "title": "应记录被试机车车辆的轮缘踏面外形，确认其状态正常并将结果记入试验报告",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        5914,
+        5984
+      ],
+      "own_text_span": [
+        5914,
+        5984
+      ],
+      "first_sentence": "应记录被试机车车辆的轮缘踏面外形，确认其状态正常并将结果记入试验报告。",
+      "line_start": 336,
+      "parent_title": "车轮轮缘踏面外形",
+      "parent_first_sentence": "车轮轮缘踏面外形"
+    },
+    "7.3.4": {
+      "clause_no": "7.3.4",
+      "node_type": "clause",
+      "title": "空气弹簧失气后的运行试验",
+      "page_start": 8,
+      "page_end": 8,
+      "parent": "7.3",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        5984,
+        6039
+      ],
+      "own_text_span": [
+        5984,
+        6039
+      ],
+      "first_sentence": "空气弹簧失气后的运行试验。",
+      "line_start": 338,
+      "parent_title": "被试机车车辆",
+      "parent_first_sentence": "被试机车车辆"
+    },
+    "7.4": {
+      "clause_no": "7.4",
+      "node_type": "clause",
+      "title": "编组和运行方向",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "7",
+      "children": [
+        "7.4.1",
+        "7.4.2",
+        "7.4.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6039,
+        6361
+      ],
+      "own_text_span": [
+        6039,
+        6052
+      ],
+      "first_sentence": "编组和运行方向",
+      "line_start": 342,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    "7.4.1": {
+      "clause_no": "7.4.1",
+      "node_type": "clause",
+      "title": "一般规则试验列车编组和运行方向应考虑被试车运营当中可能遇到的运用工况，为简化试验可以只进行经<!-- page",
+      "page_start": 8,
+      "page_end": 9,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6052,
+        6179
+      ],
+      "own_text_span": [
+        6052,
+        6179
+      ],
+      "first_sentence": "一般规则试验列车编组和运行方向应考虑被试车运营当中可能遇到的运用工况，为简化试验可以只进行经<!-- page:",
+      "line_start": 344,
+      "parent_title": "编组和运行方向",
+      "parent_first_sentence": "编组和运行方向"
+    },
+    "7.4.2": {
+      "clause_no": "7.4.2",
+      "node_type": "clause",
+      "title": "在列车中的位置",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4",
+      "children": [
+        "7.4.2.1",
+        "7.4.2.2",
+        "7.4.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6179,
+        6325
+      ],
+      "own_text_span": [
+        6179,
+        6194
+      ],
+      "first_sentence": "在列车中的位置",
+      "line_start": 356,
+      "parent_title": "编组和运行方向",
+      "parent_first_sentence": "编组和运行方向"
+    },
+    "7.4.2.1": {
+      "clause_no": "7.4.2.1",
+      "node_type": "clause",
+      "title": "对于客车和货车，一般挂在试验列车的尾部",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6194,
+        6249
+      ],
+      "own_text_span": [
+        6194,
+        6249
+      ],
+      "first_sentence": "对于客车和货车，一般挂在试验列车的尾部。",
+      "line_start": 358,
+      "parent_title": "在列车中的位置",
+      "parent_first_sentence": "在列车中的位置"
+    },
+    "7.4.2.2": {
+      "clause_no": "7.4.2.2",
+      "node_type": "clause",
+      "title": "对于机车，试验在牵引状态下进行",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6249,
+        6274
+      ],
+      "own_text_span": [
+        6249,
+        6274
+      ],
+      "first_sentence": "对于机车，试验在牵引状态下进行。",
+      "line_start": 360,
+      "parent_title": "在列车中的位置",
+      "parent_first_sentence": "在列车中的位置"
+    },
+    "7.4.2.3": {
+      "clause_no": "7.4.2.3",
+      "node_type": "clause",
+      "title": "对于动车组或无法改变编组的列车组，则应在报告中说明被试车辆种类及其在列车中的位置",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6274,
+        6325
+      ],
+      "own_text_span": [
+        6274,
+        6325
+      ],
+      "first_sentence": "对于动车组或无法改变编组的列车组，则应在报告中说明被试车辆种类及其在列车中的位置。",
+      "line_start": 361,
+      "parent_title": "在列车中的位置",
+      "parent_first_sentence": "在列车中的位置"
+    },
+    "7.4.3": {
+      "clause_no": "7.4.3",
+      "node_type": "clause",
+      "title": "运行方向客车和动车组试验应在正反两个运行方向上进行",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7.4",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6325,
+        6361
+      ],
+      "own_text_span": [
+        6325,
+        6361
+      ],
+      "first_sentence": "运行方向客车和动车组试验应在正反两个运行方向上进行。",
+      "line_start": 363,
+      "parent_title": "编组和运行方向",
+      "parent_first_sentence": "编组和运行方向"
+    },
+    "7.5": {
+      "clause_no": "7.5",
+      "node_type": "clause",
+      "title": "测试系统测试系统要求见附录B",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "7",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6361,
+        6384
+      ],
+      "own_text_span": [
+        6361,
+        6384
+      ],
+      "first_sentence": "测试系统测试系统要求见附录B。",
+      "line_start": 367,
+      "parent_title": "试验条件",
+      "parent_first_sentence": "i试验条件"
+    },
+    "8": {
+      "clause_no": "8",
+      "node_type": "chapter",
+      "title": "测量参数",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "8.1",
+        "8.2",
+        "8.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        6384,
+        7033
+      ],
+      "own_text_span": [
+        6384,
+        6392
+      ],
+      "first_sentence": "测量参数",
+      "line_start": 371,
+      "fixed_title": "测量参数",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "8.1": {
+      "clause_no": "8.1",
+      "node_type": "clause",
+      "title": "轮轨力轮轨横向力Q和轮轨垂向力P采用测力轮对方法测量",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6392,
+        6528
+      ],
+      "own_text_span": [
+        6392,
+        6528
+      ],
+      "first_sentence": "轮轨力轮轨横向力Q和轮轨垂向力P采用测力轮对方法测量。",
+      "line_start": 373,
+      "parent_title": "测量参数",
+      "parent_first_sentence": "测量参数"
+    },
+    "8.2": {
+      "clause_no": "8.2",
+      "node_type": "clause",
+      "title": "振动加速度",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "8",
+      "children": [
+        "8.2.1",
+        "8.2.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6528,
+        6934
+      ],
+      "own_text_span": [
+        6528,
+        6539
+      ],
+      "first_sentence": "振动加速度",
+      "line_start": 379,
+      "parent_title": "测量参数",
+      "parent_first_sentence": "测量参数"
+    },
+    "8.2.1": {
+      "clause_no": "8.2.1",
+      "node_type": "clause",
+      "title": "车体振动加速度",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "8.2",
+      "children": [
+        "8.2.1.1",
+        "8.2.1.2",
+        "8.2.1.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6539,
+        6878
+      ],
+      "own_text_span": [
+        6539,
+        6554
+      ],
+      "first_sentence": "车体振动加速度",
+      "line_start": 381,
+      "parent_title": "振动加速度",
+      "parent_first_sentence": "振动加速度"
+    },
+    "8.2.1.1": {
+      "clause_no": "8.2.1.1",
+      "node_type": "clause",
+      "title": "机车车体垂向和横向振动加速度测点布置在底架纵向中心线的前牵引梁上和司机座椅基础上",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6554,
+        6605
+      ],
+      "own_text_span": [
+        6554,
+        6605
+      ],
+      "first_sentence": "机车车体垂向和横向振动加速度测点布置在底架纵向中心线的前牵引梁上和司机座椅基础上。",
+      "line_start": 383,
+      "parent_title": "车体振动加速度",
+      "parent_first_sentence": "车体振动加速度"
+    },
+    "8.2.1.2": {
+      "clause_no": "8.2.1.2",
+      "node_type": "clause",
+      "title": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8.2.1",
+      "children": [
+        "图2"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6605,
+        6754
+      ],
+      "own_text_span": [
+        6605,
+        6729
+      ],
+      "first_sentence": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2。",
+      "line_start": 385,
+      "parent_title": "车体振动加速度",
+      "parent_first_sentence": "车体振动加速度"
+    },
+    "图2": {
+      "clause_no": "图2",
+      "node_type": "figure",
+      "title": "客车和动车组车体振动加速度测点布置示意图",
+      "page_start": 9,
+      "page_end": 9,
+      "parent": "8.2.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        6729,
+        6754
+      ],
+      "own_text_span": [
+        6729,
+        6754
+      ],
+      "first_sentence": "客车和动车组车体振动加速度测点布置示意图",
+      "line_start": 393,
+      "parent_title": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2",
+      "parent_first_sentence": "客车和动车组车体垂向、横向振动加速度测点对角布置在1、2位转向架中心偏向车体一侧1 000 mm的车内地板上，见图2。"
+    },
+    "8.2.1.3": {
+      "clause_no": "8.2.1.3",
+      "node_type": "clause",
+      "title": "货车车体垂向和横向振动加速度测点布置在 1 位或 2 位心盘内侧,距心盘中心线小于 1 000 mm的车底架中梁下盖板上或对应位置上",
+      "page_start": 9,
+      "page_end": 10,
+      "parent": "8.2.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        6754,
+        6878
+      ],
+      "own_text_span": [
+        6754,
+        6878
+      ],
+      "first_sentence": "货车车体垂向和横向振动加速度测点布置在 1 位或 2 位心盘内侧,距心盘中心线小于 1 000 mm的车底架中梁下盖板上或对应位置上。",
+      "line_start": 395,
+      "parent_title": "车体振动加速度",
+      "parent_first_sentence": "车体振动加速度"
+    },
+    "8.2.2": {
+      "clause_no": "8.2.2",
+      "node_type": "clause",
+      "title": "转向架构架横向振动加速度加速度传感器安装在测量轮轨力转向架构架上，位置在对应的一个轴箱上方",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "8.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        6878,
+        6934
+      ],
+      "own_text_span": [
+        6878,
+        6934
+      ],
+      "first_sentence": "转向架构架横向振动加速度加速度传感器安装在测量轮轨力转向架构架上，位置在对应的一个轴箱上方。",
+      "line_start": 404,
+      "parent_title": "振动加速度",
+      "parent_first_sentence": "振动加速度"
+    },
+    "8.3": {
+      "clause_no": "8.3",
+      "node_type": "clause",
+      "title": "位移根据测试转向架的特点，在一系悬挂和二系悬挂的相关部位选择安装垂向、横向或纵向位移传感器测量弹簧位移（一系弹簧垂向位移Siz、二系弹簧横向位移Stv、二系弹簧",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "8",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        6934,
+        7033
+      ],
+      "own_text_span": [
+        6934,
+        7033
+      ],
+      "first_sentence": "位移根据测试转向架的特点，在一系悬挂和二系悬挂的相关部位选择安装垂向、横向或纵向位移传感器测量弹簧位移（一系弹簧垂向位移Siz、二系弹簧横向位移Stv、二系弹簧垂向位移Stz等）。",
+      "line_start": 408,
+      "parent_title": "测量参数",
+      "parent_first_sentence": "测量参数"
+    },
+    "9": {
+      "clause_no": "9",
+      "node_type": "chapter",
+      "title": "评定指标",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": null,
+      "children": [
+        "9.1",
+        "9.2",
+        "9.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        7033,
+        7519
+      ],
+      "own_text_span": [
+        7033,
+        7041
+      ],
+      "first_sentence": "评定指标",
+      "line_start": 413,
+      "fixed_title": "评定指标",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "9.1": {
+      "clause_no": "9.1",
+      "node_type": "clause",
+      "title": "运行稳定性",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9",
+      "children": [
+        "9.1.1",
+        "9.1.2",
+        "9.1.3",
+        "9.1.4",
+        "9.1.5"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7041,
+        7443
+      ],
+      "own_text_span": [
+        7041,
+        7051
+      ],
+      "first_sentence": "运行稳定性",
+      "line_start": 415,
+      "parent_title": "评定指标",
+      "parent_first_sentence": "评定指标"
+    },
+    "9.1.1": {
+      "clause_no": "9.1.1",
+      "node_type": "clause",
+      "title": "概述运行稳定性采用脱轨系数、轮重减载率、轮轴横向力、横向稳定性等指标进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7051,
+        7100
+      ],
+      "own_text_span": [
+        7051,
+        7100
+      ],
+      "first_sentence": "概述运行稳定性采用脱轨系数、轮重减载率、轮轴横向力、横向稳定性等指标进行评价。",
+      "line_start": 416,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    "9.1.2": {
+      "clause_no": "9.1.2",
+      "node_type": "clause",
+      "title": "脱轨系数",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [
+        "9.1.2.1",
+        "9.1.2.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7100,
+        7212
+      ],
+      "own_text_span": [
+        7100,
+        7111
+      ],
+      "first_sentence": "脱轨系数",
+      "line_start": 420,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    "9.1.2.1": {
+      "clause_no": "9.1.2.1",
+      "node_type": "clause",
+      "title": "脱轨系数用于评定车辆的车轮轮缘在横向力作用下是否会爬上轨头而脱轨",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7111,
+        7153
+      ],
+      "own_text_span": [
+        7111,
+        7153
+      ],
+      "first_sentence": "脱轨系数用于评定车辆的车轮轮缘在横向力作用下是否会爬上轨头而脱轨。",
+      "line_start": 421,
+      "parent_title": "脱轨系数",
+      "parent_first_sentence": "脱轨系数"
+    },
+    "9.1.2.2": {
+      "clause_no": "9.1.2.2",
+      "node_type": "clause",
+      "title": "脱轨系数为爬轨侧车轮作用于钢轨上的横向力Q与其作用于钢轨上的垂向力P的比值，即脱轨系数为Q/P",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7153,
+        7212
+      ],
+      "own_text_span": [
+        7153,
+        7212
+      ],
+      "first_sentence": "脱轨系数为爬轨侧车轮作用于钢轨上的横向力Q与其作用于钢轨上的垂向力P的比值，即脱轨系数为Q/P。",
+      "line_start": 422,
+      "parent_title": "脱轨系数",
+      "parent_first_sentence": "脱轨系数"
+    },
+    "9.1.3": {
+      "clause_no": "9.1.3",
+      "node_type": "clause",
+      "title": "轮重减载率",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [
+        "9.1.3.1",
+        "9.1.3.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7212,
+        7316
+      ],
+      "own_text_span": [
+        7212,
+        7225
+      ],
+      "first_sentence": "轮重减载率",
+      "line_start": 425,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    "9.1.3.1": {
+      "clause_no": "9.1.3.1",
+      "node_type": "clause",
+      "title": "轮重减载率是评定因轮重减载过大而弓引起脱轨的另一种脱轨安全指标",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7225,
+        7266
+      ],
+      "own_text_span": [
+        7225,
+        7266
+      ],
+      "first_sentence": "轮重减载率是评定因轮重减载过大而弓引起脱轨的另一种脱轨安全指标。",
+      "line_start": 427,
+      "parent_title": "轮重减载率",
+      "parent_first_sentence": "轮重减载率"
+    },
+    "9.1.3.2": {
+      "clause_no": "9.1.3.2",
+      "node_type": "clause",
+      "title": "轮重减载率为轮重减载量 △P 与该轴平均静轮重P 的比值,即轮重减载率为 △P/P",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1.3",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7266,
+        7316
+      ],
+      "own_text_span": [
+        7266,
+        7316
+      ],
+      "first_sentence": "轮重减载率为轮重减载量 △P 与该轴平均静轮重P 的比值,即轮重减载率为 △P/P",
+      "line_start": 428,
+      "parent_title": "轮重减载率",
+      "parent_first_sentence": "轮重减载率"
+    },
+    "9.1.4": {
+      "clause_no": "9.1.4",
+      "node_type": "clause",
+      "title": "轮轴横向力轮轴横向力H用于评定车辆在运行过程中是否会因为过大的横向力而导致轨距扩宽或线路产生严重变形",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7316,
+        7376
+      ],
+      "own_text_span": [
+        7316,
+        7376
+      ],
+      "first_sentence": "轮轴横向力轮轴横向力H用于评定车辆在运行过程中是否会因为过大的横向力而导致轨距扩宽或线路产生严重变形。",
+      "line_start": 429,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    "9.1.5": {
+      "clause_no": "9.1.5",
+      "node_type": "clause",
+      "title": "横向稳定性横向稳定性用于评定转向架是否发生了不能迅速衰减的连续横向振荡，采用转向架构架横向振动加速度αiy进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9.1",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7376,
+        7443
+      ],
+      "own_text_span": [
+        7376,
+        7443
+      ],
+      "first_sentence": "横向稳定性横向稳定性用于评定转向架是否发生了不能迅速衰减的连续横向振荡，采用转向架构架横向振动加速度αiy进行评价。",
+      "line_start": 432,
+      "parent_title": "运行稳定性",
+      "parent_first_sentence": "运行稳定性"
+    },
+    "9.2": {
+      "clause_no": "9.2",
+      "node_type": "clause",
+      "title": "运行品质运行品质采用车体振动加速度αty、αtz进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7443,
+        7479
+      ],
+      "own_text_span": [
+        7443,
+        7479
+      ],
+      "first_sentence": "运行品质运行品质采用车体振动加速度αty、αtz进行评价。",
+      "line_start": 435,
+      "parent_title": "评定指标",
+      "parent_first_sentence": "评定指标"
+    },
+    "9.3": {
+      "clause_no": "9.3",
+      "node_type": "clause",
+      "title": "运行平稳性运行平稳性采用平稳性指标W或乘坐舒适度NMV进行评价",
+      "page_start": 10,
+      "page_end": 10,
+      "parent": "9",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7479,
+        7519
+      ],
+      "own_text_span": [
+        7479,
+        7519
+      ],
+      "first_sentence": "运行平稳性运行平稳性采用平稳性指标W或乘坐舒适度NMV进行评价。",
+      "line_start": 438,
+      "parent_title": "评定指标",
+      "parent_first_sentence": "评定指标"
+    },
+    "10": {
+      "clause_no": "10",
+      "node_type": "chapter",
+      "title": "评定和数据处理方法",
+      "page_start": 10,
+      "page_end": 13,
+      "parent": null,
+      "children": [
+        "10.1",
+        "10.2",
+        "10.3"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        7519,
+        9386
+      ],
+      "own_text_span": [
+        7519,
+        7533
+      ],
+      "first_sentence": "评定和数据处理方法",
+      "line_start": 442,
+      "fixed_title": "评定和数据处理方法",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "10.1": {
+      "clause_no": "10.1",
+      "node_type": "clause",
+      "title": "运行稳定性评定",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "10",
+      "children": [
+        "10.1.1",
+        "10.1.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        7533,
+        8124
+      ],
+      "own_text_span": [
+        7533,
+        7546
+      ],
+      "first_sentence": "运行稳定性评定",
+      "line_start": 444,
+      "parent_title": "评定和数据处理方法",
+      "parent_first_sentence": "评定和数据处理方法"
+    },
+    "10.1.1": {
+      "clause_no": "10.1.1",
+      "node_type": "clause",
+      "title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "10.1",
+      "children": [
+        "10.1.1.1",
+        "10.1.1.2",
+        "10.1.1.3",
+        "10.1.1.4"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7546,
+        7953
+      ],
+      "own_text_span": [
+        7546,
+        7575
+      ],
+      "first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "line_start": 445,
+      "parent_title": "运行稳定性评定",
+      "parent_first_sentence": "运行稳定性评定"
+    },
+    "10.1.1.1": {
+      "clause_no": "10.1.1.1",
+      "node_type": "clause",
+      "title": "脱轨系数、轮重减载率、轮轴横向力在最高试验速度 ~max范围内评定,测量和数据处理方法见<!-- page",
+      "page_start": 10,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7575,
+        7679
+      ],
+      "own_text_span": [
+        7575,
+        7679
+      ],
+      "first_sentence": "脱轨系数、轮重减载率、轮轴横向力在最高试验速度 ~max范围内评定,测量和数据处理方法见<!-- page:",
+      "line_start": 447,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    "10.1.1.2": {
+      "clause_no": "10.1.1.2",
+      "node_type": "clause",
+      "title": "脱轨系数评定限值见表 4",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [
+        "表4"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7679,
+        7814
+      ],
+      "own_text_span": [
+        7679,
+        7702
+      ],
+      "first_sentence": "脱轨系数评定限值见表 4。",
+      "line_start": 455,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    "表4": {
+      "clause_no": "表4",
+      "node_type": "table",
+      "title": "月脱轨系数评定限值表脱轨系数Q/P车种曲线半径 250 m<R<400 m",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        7702,
+        7814
+      ],
+      "own_text_span": [
+        7702,
+        7814
+      ],
+      "first_sentence": "月脱轨系数评定限值表脱轨系数Q/P车种曲线半径 250 m<R<400 m;",
+      "line_start": 456,
+      "parent_title": "脱轨系数评定限值见表 4",
+      "parent_first_sentence": "脱轨系数评定限值见表 4。"
+    },
+    "10.1.1.3": {
+      "clause_no": "10.1.1.3",
+      "node_type": "clause",
+      "title": "轮重减载率评定按速度分类如下",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7814,
+        7897
+      ],
+      "own_text_span": [
+        7814,
+        7897
+      ],
+      "first_sentence": "轮重减载率评定按速度分类如下：",
+      "line_start": 466,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    "10.1.1.4": {
+      "clause_no": "10.1.1.4",
+      "node_type": "clause",
+      "title": "轮轴横向力评定按式（1)计算",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7897,
+        7953
+      ],
+      "own_text_span": [
+        7897,
+        7953
+      ],
+      "first_sentence": "轮轴横向力评定按式（1)计算：",
+      "line_start": 472,
+      "parent_title": "脱轨系数、轮重减载率、轮轴横向力评定方法",
+      "parent_first_sentence": "脱轨系数、轮重减载率、轮轴横向力评定方法"
+    },
+    "10.1.2": {
+      "clause_no": "10.1.2",
+      "node_type": "clause",
+      "title": "横向稳定性评定",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1",
+      "children": [
+        "10.1.2.1",
+        "10.1.2.2",
+        "10.1.2.3"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        7953,
+        8124
+      ],
+      "own_text_span": [
+        7953,
+        7969
+      ],
+      "first_sentence": "横向稳定性评定",
+      "line_start": 476,
+      "parent_title": "运行稳定性评定",
+      "parent_first_sentence": "运行稳定性评定"
+    },
+    "10.1.2.1": {
+      "clause_no": "10.1.2.1",
+      "node_type": "clause",
+      "title": "采样方法对轴箱上方构架振动加速度进行实时连续采样，",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        7969,
+        8007
+      ],
+      "own_text_span": [
+        7969,
+        8007
+      ],
+      "first_sentence": "采样方法对轴箱上方构架振动加速度进行实时连续采样，",
+      "line_start": 478,
+      "parent_title": "横向稳定性评定",
+      "parent_first_sentence": "横向稳定性评定"
+    },
+    "10.1.2.2": {
+      "clause_no": "10.1.2.2",
+      "node_type": "clause",
+      "title": "数据处理方法横向稳定性在最高试验速度 max范围内评定,用 0.5 Hz～10 Hz进行带通滤波",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8007,
+        8068
+      ],
+      "own_text_span": [
+        8007,
+        8068
+      ],
+      "first_sentence": "数据处理方法横向稳定性在最高试验速度 max范围内评定,用 0.5 Hz～10 Hz进行带通滤波。",
+      "line_start": 482,
+      "parent_title": "横向稳定性评定",
+      "parent_first_sentence": "横向稳定性评定"
+    },
+    "10.1.2.3": {
+      "clause_no": "10.1.2.3",
+      "node_type": "clause",
+      "title": "横向稳定性评定加速度峰值有连续 6 次以上达到或超过 8 m/s²时,判定转向架横向失稳",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.1.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8068,
+        8124
+      ],
+      "own_text_span": [
+        8068,
+        8124
+      ],
+      "first_sentence": "横向稳定性评定加速度峰值有连续 6 次以上达到或超过 8 m/s²时,判定转向架横向失稳",
+      "line_start": 485,
+      "parent_title": "横向稳定性评定",
+      "parent_first_sentence": "横向稳定性评定"
+    },
+    "10.2": {
+      "clause_no": "10.2",
+      "node_type": "clause",
+      "title": "运行品质评定",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "10",
+      "children": [
+        "10.2.1",
+        "10.2.2",
+        "10.2.3"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8124,
+        8420
+      ],
+      "own_text_span": [
+        8124,
+        8136
+      ],
+      "first_sentence": "运行品质评定",
+      "line_start": 488,
+      "parent_title": "评定和数据处理方法",
+      "parent_first_sentence": "评定和数据处理方法"
+    },
+    "10.2.1": {
+      "clause_no": "10.2.1",
+      "node_type": "clause",
+      "title": "测量和数据处理方法运行品质在最高试验速度 ~max范围内评定，测量和数据处理方法见附录D",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8136,
+        8192
+      ],
+      "own_text_span": [
+        8136,
+        8192
+      ],
+      "first_sentence": "测量和数据处理方法运行品质在最高试验速度 ~max范围内评定，测量和数据处理方法见附录D。",
+      "line_start": 489,
+      "parent_title": "运行品质评定",
+      "parent_first_sentence": "运行品质评定"
+    },
+    "10.2.2": {
+      "clause_no": "10.2.2",
+      "node_type": "clause",
+      "title": "评定方法计算统计评定值应小于10.2.3规定的评定极限值",
+      "page_start": 11,
+      "page_end": 11,
+      "parent": "10.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8192,
+        8231
+      ],
+      "own_text_span": [
+        8192,
+        8231
+      ],
+      "first_sentence": "评定方法计算统计评定值应小于10.2.3规定的评定极限值。",
+      "line_start": 493,
+      "parent_title": "运行品质评定",
+      "parent_first_sentence": "运行品质评定"
+    },
+    "10.2.3": {
+      "clause_no": "10.2.3",
+      "node_type": "clause",
+      "title": "运行品质评定运行品质的评定限值按客车和动车组、货车、机车规定如下",
+      "page_start": 11,
+      "page_end": 12,
+      "parent": "10.2",
+      "children": [],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8231,
+        8420
+      ],
+      "own_text_span": [
+        8231,
+        8420
+      ],
+      "first_sentence": "运行品质评定运行品质的评定限值按客车和动车组、货车、机车规定如下：",
+      "line_start": 496,
+      "parent_title": "运行品质评定",
+      "parent_first_sentence": "运行品质评定"
+    },
+    "10.3": {
+      "clause_no": "10.3",
+      "node_type": "clause",
+      "title": "运行平稳性评定",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10",
+      "children": [
+        "10.3.1",
+        "10.3.2"
+      ],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        8420,
+        9386
+      ],
+      "own_text_span": [
+        8420,
+        8433
+      ],
+      "first_sentence": "运行平稳性评定",
+      "line_start": 509,
+      "parent_title": "评定和数据处理方法",
+      "parent_first_sentence": "评定和数据处理方法"
+    },
+    "10.3.1": {
+      "clause_no": "10.3.1",
+      "node_type": "clause",
+      "title": "平稳性指标",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3",
+      "children": [
+        "10.3.1.1",
+        "10.3.1.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        8433,
+        9011
+      ],
+      "own_text_span": [
+        8433,
+        8446
+      ],
+      "first_sentence": "平稳性指标",
+      "line_start": 510,
+      "parent_title": "运行平稳性评定",
+      "parent_first_sentence": "运行平稳性评定"
+    },
+    "10.3.1.1": {
+      "clause_no": "10.3.1.1",
+      "node_type": "clause",
+      "title": "平稳性指标W在最高运营速度Vmopr范围内评定,测量和数据处理方法见附录E",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8446,
+        8494
+      ],
+      "own_text_span": [
+        8446,
+        8494
+      ],
+      "first_sentence": "平稳性指标W在最高运营速度Vmopr范围内评定,测量和数据处理方法见附录E。",
+      "line_start": 511,
+      "parent_title": "平稳性指标",
+      "parent_first_sentence": "平稳性指标"
+    },
+    "10.3.1.2": {
+      "clause_no": "10.3.1.2",
+      "node_type": "clause",
+      "title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1",
+      "children": [
+        "表5",
+        "表6",
+        "表７"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        8494,
+        9011
+      ],
+      "own_text_span": [
+        8494,
+        8534
+      ],
+      "first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。",
+      "line_start": 512,
+      "parent_title": "平稳性指标",
+      "parent_first_sentence": "平稳性指标"
+    },
+    "表5": {
+      "clause_no": "表5",
+      "node_type": "table",
+      "title": "客客车和动车组平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        8534,
+        8695
+      ],
+      "own_text_span": [
+        8534,
+        8695
+      ],
+      "first_sentence": "客客车和动车组平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<2.50 |  ||  |  | 2.50<W<2.75 |  | 良好 ||",
+      "line_start": 513,
+      "parent_title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "parent_first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。"
+    },
+    "表6": {
+      "clause_no": "表6",
+      "node_type": "table",
+      "title": "货车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<3.50",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        8695,
+        8853
+      ],
+      "own_text_span": [
+        8695,
+        8853
+      ],
+      "first_sentence": "货车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<3.50 |  ||  | 2级 | 3.50<W<4.00 |  | 良好 ||  |",
+      "line_start": 522,
+      "parent_title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "parent_first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。"
+    },
+    "表７": {
+      "clause_no": "表７",
+      "node_type": "table",
+      "title": "机车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<2.75",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.1.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        8853,
+        9011
+      ],
+      "own_text_span": [
+        8853,
+        9011
+      ],
+      "first_sentence": "机车平稳性指标等级表| 平稳性等级 |  | 平稳性指标 W |  | 评定 ||---|---|---|---|---||  | 1级 |  | W<2.75 |  ||  | 2级 | 2.75<W<3.10 |  | 良好 ||  |",
+      "line_start": 531,
+      "parent_title": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7",
+      "parent_first_sentence": "平稳性指标等级按客车、货车和机车分别进行评价，见表5～表7。"
+    },
+    "10.3.2": {
+      "clause_no": "10.3.2",
+      "node_type": "clause",
+      "title": "舒适度指标",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10.3",
+      "children": [
+        "10.3.2.1",
+        "10.3.2.2"
+      ],
+      "depth": 3,
+      "depth_uncertain": false,
+      "text_span": [
+        9011,
+        9386
+      ],
+      "own_text_span": [
+        9011,
+        9024
+      ],
+      "first_sentence": "舒适度指标",
+      "line_start": 540,
+      "parent_title": "运行平稳性评定",
+      "parent_first_sentence": "运行平稳性评定"
+    },
+    "10.3.2.1": {
+      "clause_no": "10.3.2.1",
+      "node_type": "clause",
+      "title": "舒适度指标 NMv在最高运营速度 ~mopr范围内评定,测量和数据处理方法见附录 F",
+      "page_start": 12,
+      "page_end": 12,
+      "parent": "10.3.2",
+      "children": [],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9024,
+        9077
+      ],
+      "own_text_span": [
+        9024,
+        9077
+      ],
+      "first_sentence": "舒适度指标 NMv在最高运营速度 ~mopr范围内评定,测量和数据处理方法见附录 F。",
+      "line_start": 541,
+      "parent_title": "舒适度指标",
+      "parent_first_sentence": "舒适度指标"
+    },
+    "10.3.2.2": {
+      "clause_no": "10.3.2.2",
+      "node_type": "clause",
+      "title": "舒适度指标等级见表8",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10.3.2",
+      "children": [
+        "表８"
+      ],
+      "depth": 4,
+      "depth_uncertain": false,
+      "text_span": [
+        9077,
+        9386
+      ],
+      "own_text_span": [
+        9077,
+        9098
+      ],
+      "first_sentence": "舒适度指标等级见表8。",
+      "line_start": 542,
+      "parent_title": "舒适度指标",
+      "parent_first_sentence": "舒适度指标"
+    },
+    "表８": {
+      "clause_no": "表８",
+      "node_type": "table",
+      "title": "客车和动车组舒适度等级表| 舒适度等级 |  | 舒适度指标 |  | 评定 ||---|---|---|---|---||  | 1级 |  | NMv<1.",
+      "page_start": 12,
+      "page_end": 13,
+      "parent": "10.3.2.2",
+      "children": [],
+      "depth": 5,
+      "depth_uncertain": false,
+      "text_span": [
+        9098,
+        9386
+      ],
+      "own_text_span": [
+        9098,
+        9386
+      ],
+      "first_sentence": "客车和动车组舒适度等级表| 舒适度等级 |  | 舒适度指标 |  | 评定 ||---|---|---|---|---||  | 1级 |  | NMv<1.5 | 非常舒适 ||  | 2级 | 1.5<Nmv<2.5 |  | 舒适 ",
+      "line_start": 543,
+      "parent_title": "舒适度指标等级见表8",
+      "parent_first_sentence": "舒适度指标等级见表8。"
+    },
+    "11": {
+      "clause_no": "11",
+      "node_type": "chapter",
+      "title": "试验报告",
+      "page_start": 13,
+      "page_end": 14,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        9386,
+        9646
+      ],
+      "own_text_span": [
+        9386,
+        9646
+      ],
+      "first_sentence": "试验报告机车车辆动力学试验报告应包括对试验条件、试验方法和试验结果的描述，含以下内容：",
+      "line_start": 560,
+      "fixed_title": "试验报告",
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录A": {
+      "clause_no": "附录A",
+      "node_type": "appendix",
+      "title": "（规范性附录）相对摩擦系数测量方法A.1总则对带有摩擦式减振器转向架的车辆，试验前应测定转向架弹簧装置的相对摩擦系数YA.2试验方法可以在实车上进行测定，也可以",
+      "page_start": 14,
+      "page_end": 15,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        9646,
+        10079
+      ],
+      "own_text_span": [
+        9646,
+        10079
+      ],
+      "first_sentence": "（规范性附录）相对摩擦系数测量方法A.1总则对带有摩擦式减振器转向架的车辆，试验前应测定转向架弹簧装置的相对摩擦系数YA.2试验方法可以在实车上进行测定，也可以在转向架试验台上进行测定试验时对转向架心盘平稳地逐级施加垂向载荷，加至最大试验载",
+      "line_start": 581,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录B": {
+      "clause_no": "附录B",
+      "node_type": "appendix",
+      "title": "（规范性附录）测试系统B.1概述测试系统性能是影响测试结果精度的重要因素，为保证测试结果的合理精度，本附录给出了测试系统的基本特性要求",
+      "page_start": 15,
+      "page_end": 17,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10079,
+        10865
+      ],
+      "own_text_span": [
+        10079,
+        10865
+      ],
+      "first_sentence": "（规范性附录）测试系统B.1概述测试系统性能是影响测试结果精度的重要因素，为保证测试结果的合理精度，本附录给出了测试系统的基本特性要求。",
+      "line_start": 619,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录C": {
+      "clause_no": "附录C",
+      "node_type": "appendix",
+      "title": "（资料性附录）轮轨力测量C.1概述轮轨作用力用测力轮对进行测量",
+      "page_start": 17,
+      "page_end": 20,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        10865,
+        12082
+      ],
+      "own_text_span": [
+        10865,
+        12082
+      ],
+      "first_sentence": "（资料性附录）轮轨力测量C.1概述轮轨作用力用测力轮对进行测量。",
+      "line_start": 682,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录D": {
+      "clause_no": "附录D",
+      "node_type": "appendix",
+      "title": "(规范性附录)运行稳定性和运行品质数据统计处理方法D.1试验区段完整的机车车辆动力学试验一般应分别在不同线路区段进行，它们包括",
+      "page_start": 20,
+      "page_end": 21,
+      "parent": null,
+      "children": [],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        12082,
+        12790
+      ],
+      "own_text_span": [
+        12082,
+        12790
+      ],
+      "first_sentence": "(规范性附录)运行稳定性和运行品质数据统计处理方法D.1试验区段完整的机车车辆动力学试验一般应分别在不同线路区段进行，它们包括：",
+      "line_start": 793,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "附录E": {
+      "clause_no": "附录E",
+      "node_type": "appendix",
+      "title": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法",
+      "page_start": 21,
+      "page_end": 24,
+      "parent": null,
+      "children": [
+        "表E.1"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        12790,
+        14099
+      ],
+      "own_text_span": [
+        12790,
+        13137
+      ],
+      "first_sentence": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法。",
+      "line_start": 844,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "表E.1": {
+      "clause_no": "表E.1",
+      "node_type": "table",
+      "title": "频率修正系数表|  | 垂直振动 |  |  |  | 横向振动 |  ||---|---|---|---|---|---|---|| f/Hz |  | F(",
+      "page_start": 21,
+      "page_end": 24,
+      "parent": "附录E",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        13137,
+        14099
+      ],
+      "own_text_span": [
+        13137,
+        14099
+      ],
+      "first_sentence": "频率修正系数表|  | 垂直振动 |  |  |  | 横向振动 |  ||---|---|---|---|---|---|---|| f/Hz |  | F(f) |  | f/Hz |  | F(f) || 0.5<f<5.9 |  |",
+      "line_start": 875,
+      "parent_title": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法",
+      "parent_first_sentence": "(规范性附录）平稳性指标W的测量和数据处理方法E.1概述平稳性指标W是对在机车车辆上的旅客和乘员乘坐舒适性、运送货物完好性的度量方法。"
+    },
+    "附录F": {
+      "clause_no": "附录F",
+      "node_type": "appendix",
+      "title": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法",
+      "page_start": 24,
+      "page_end": 27,
+      "parent": null,
+      "children": [
+        "图6"
+      ],
+      "depth": 1,
+      "depth_uncertain": false,
+      "text_span": [
+        14099,
+        15321
+      ],
+      "own_text_span": [
+        14099,
+        14971
+      ],
+      "first_sentence": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法。",
+      "line_start": 954,
+      "parent_title": "",
+      "parent_first_sentence": ""
+    },
+    "图6": {
+      "clause_no": "图6",
+      "node_type": "figure",
+      "title": "的规定",
+      "page_start": 25,
+      "page_end": 27,
+      "parent": "附录F",
+      "children": [],
+      "depth": 2,
+      "depth_uncertain": false,
+      "text_span": [
+        14971,
+        15321
+      ],
+      "own_text_span": [
+        14971,
+        15321
+      ],
+      "first_sentence": "的规定。",
+      "line_start": 1022,
+      "parent_title": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法",
+      "parent_first_sentence": "（规范性附录）舒适度指标NMv的测量和数据处理方法F.1概述舒适度指标NMV是对在机车车辆上乘客和乘员平均舒适度的度量方法。"
+    }
+  }
+}
